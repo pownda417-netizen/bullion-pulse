@@ -19,6 +19,7 @@ import {
 import { runMonteCarloSync } from '../engines/monteCarlo';
 import { buildEventRiskSchedule, computeEwmaGarchVol } from '../../monitor/jump_diffusion.mjs';
 import { computeSpectralForecast } from '../../monitor/spectral_forecast.mjs';
+import { classifyDealerTags, haversineKm, parseOverpassDealers } from '../engines/dealerLocator';
 import { DEFAULT_FX_RATES } from '../utils/format';
 import { defaultSpaceWeather } from '../utils/security';
 import { BullionProvider } from '../context/BullionContext';
@@ -249,10 +250,13 @@ describe('Bullion Pulse React v60 — Full 5-View UI Integration', () => {
     fireEvent.click(document.getElementById('acc-chart-silver')!);
     expect(screen.getByText(/Daily Self-Learning Engine & Accuracy Replay · Silver/i)).toBeInTheDocument();
 
-    // Navigate to Trade -> Deal Grader
+    // Navigate to Trade -> Deal Grader & Local Dealers Locator
     fireEvent.click(document.getElementById('top-nav-trade')!);
     fireEvent.click(screen.getByRole('tab', { name: 'Deal Grader' }));
     expect(screen.getByText('Coin Shop & Online Deal Grader')).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('tab', { name: 'Dealers' }));
+    expect(document.getElementById('panel-local-dealers')).toBeInTheDocument();
+    expect(document.getElementById('dealer-location-input')).toBeInTheDocument();
 
     // Toggle Privacy Mode and check Stack redaction
     fireEvent.click(screen.getByLabelText(/Hide or show my stack balance/i));
@@ -506,5 +510,61 @@ describe('Bullion Pulse React v60 — Full 5-View UI Integration', () => {
     } finally {
       Object.defineProperty(window, 'innerWidth', { configurable: true, writable: true, value: origWidth });
     }
+  });
+
+  it('v64 Nearest Bullion Dealers Locator ranks coin/bullion shops first, filters noise, and sanitizes links', () => {
+    expect(haversineKm(30.2672, -97.7431, 30.2672, -97.7431)).toBeCloseTo(0, 4);
+    expect(haversineKm(30.2672, -97.7431, 30.3672, -97.7431)).toBeCloseTo(11.12, 1);
+
+    expect(classifyDealerTags({ name: 'Silver Coin Laundromat', shop: 'laundry' })).toBeNull();
+    expect(classifyDealerTags({ name: 'Austin Bullion & Coin Exchange', shop: 'collector' })?.tier).toBe('bullion');
+    expect(classifyDealerTags({ name: 'Costco', shop: 'wholesale' })?.tier).toBe('costco');
+    expect(classifyDealerTags({ name: 'Costco Tire Center', shop: 'tyres' })).toBeNull();
+    expect(classifyDealerTags({ name: 'Costco Gas', shop: 'fuel' })).toBeNull();
+    expect(classifyDealerTags({ name: 'Quick Cash Pawn', shop: 'pawnbroker' })?.tier).toBe('pawn');
+
+    const parsed = parseOverpassDealers(
+      [
+        {
+          type: 'node',
+          id: 1,
+          lat: 30.27,
+          lon: -97.74,
+          tags: { name: 'Metro Pawn', shop: 'pawnbroker', phone: '+1 (512) 555-0100' },
+        },
+        {
+          type: 'node',
+          id: 2,
+          lat: 30.31,
+          lon: -97.74,
+          tags: {
+            name: 'Capital Coin & Bullion',
+            shop: 'coins',
+            website: 'javascript:alert(1)',
+            'addr:housenumber': '100',
+            'addr:street': 'Congress Ave',
+            'addr:city': 'Austin',
+          },
+        },
+        {
+          type: 'node',
+          id: 3,
+          lat: 30.28,
+          lon: -97.74,
+          tags: { name: 'Gold Star Laundromat', shop: 'laundry' },
+        },
+      ],
+      30.2672,
+      -97.7431
+    );
+
+    expect(parsed).toHaveLength(2);
+    // Dedicated bullion/coin shop ranks BEFORE closer pawn shop
+    expect(parsed[0].name).toBe('Capital Coin & Bullion');
+    expect(parsed[0].tier).toBe('bullion');
+    expect(parsed[0].website).toBeNull(); // javascript: URL sanitized away!
+    expect(parsed[0].address).toContain('100 Congress Ave');
+    expect(parsed[1].name).toBe('Metro Pawn');
+    expect(parsed[1].phone).toBe('+1 (512) 555-0100');
   });
 });

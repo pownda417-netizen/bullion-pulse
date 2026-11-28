@@ -57,7 +57,7 @@ export const ALLOWED_NEURAL_VOICE_IDS = new Set<string>([
 
 const ALLOWED_MARKETS_SUB = new Set<MarketsSubView>(['live', 'global', 'charts', 'news']);
 const ALLOWED_OUTLOOK_SUB = new Set<OutlookSubView>(['forecast', 'drivers', 'vaults', 'sim']);
-const ALLOWED_TRADE_SUB = new Set<TradeSubView>(['swap', 'ladder', 'grader']);
+const ALLOWED_TRADE_SUB = new Set<TradeSubView>(['swap', 'ladder', 'grader', 'dealers']);
 const ALLOWED_STACK_SUB = new Set<StackSubView>(['overview', 'goals', 'lots']);
 const ALLOWED_ALERTS_SUB = new Set<AlertsSubView>(['display', 'rules', 'phone', 'setup']);
 

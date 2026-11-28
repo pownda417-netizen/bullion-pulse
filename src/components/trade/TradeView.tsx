@@ -5,11 +5,13 @@ import { useI18n } from '../../i18n/I18nContext';
 import { DEAL_PRESETS, formatMoney } from '../../utils/format';
 import { computeBuyTheDipLadder, evaluateDealGrade } from '../../engines/outlookEngine';
 import { SubNav, type SubTabOption } from '../layout/SubNav';
+import { LocalDealersTab } from './LocalDealersTab';
 
 const TRADE_TABS: readonly SubTabOption<TradeSubView>[] = [
   { id: 'swap', label: 'Ratio & Swap' },
   { id: 'ladder', label: 'Buy-the-Dip' },
   { id: 'grader', label: 'Deal Grader' },
+  { id: 'dealers', label: 'Dealers' },
 ];
 
 export const TradeView: React.FC<{ active: boolean }> = ({ active }) => {
@@ -396,6 +398,8 @@ export const TradeView: React.FC<{ active: boolean }> = ({ active }) => {
           <p className="panel-note">{dealResult.advice}</p>
         </section>
       )}
+
+      {sub === 'dealers' && <LocalDealersTab />}
     </section>
   );
 };

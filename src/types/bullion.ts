@@ -38,7 +38,7 @@ export type MainViewId = 'markets' | 'outlook' | 'trade' | 'stack' | 'alerts';
 
 export type MarketsSubView = 'live' | 'global' | 'charts' | 'news';
 export type OutlookSubView = 'forecast' | 'drivers' | 'vaults' | 'sim';
-export type TradeSubView = 'swap' | 'ladder' | 'grader';
+export type TradeSubView = 'swap' | 'ladder' | 'grader' | 'dealers';
 export type StackSubView = 'overview' | 'goals' | 'lots';
 export type AlertsSubView = 'display' | 'rules' | 'phone' | 'setup';
 
