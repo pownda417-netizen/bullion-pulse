@@ -1,5 +1,5 @@
 const CACHE_PREFIX = 'bullion-pulse-';
-const CACHE_NAME = 'bullion-pulse-react-v63';
+const CACHE_NAME = 'bullion-pulse-react-v63-1';
 const APP_SHELL = [
   './',
   './index.html',

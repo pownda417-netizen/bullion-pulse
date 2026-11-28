@@ -24,55 +24,57 @@ export const App: React.FC = () => {
   const isUltrawide = resolvedDeskLayout === 'ultrawide';
 
   return (
-    <div className="app-shell">
-      <TopBar />
+    <>
+      <div className="app-shell">
+        <TopBar />
 
-      <main className="main-content">
-        {alertBanner.visible && (
-          <section className="alert-banner" id="alert-banner" role="alert">
-            <div>
-              <div className="alert-banner-title">{alertBanner.title}</div>
-              <div className="alert-banner-body">{alertBanner.body}</div>
+        <main className="main-content">
+          {alertBanner.visible && (
+            <section className="alert-banner" id="alert-banner" role="alert">
+              <div>
+                <div className="alert-banner-title">{alertBanner.title}</div>
+                <div className="alert-banner-body">{alertBanner.body}</div>
+              </div>
+              <button
+                type="button"
+                className="alert-dismiss"
+                aria-label="Dismiss alert"
+                onClick={dismissBanner}
+              >
+                &times;
+              </button>
+            </section>
+          )}
+
+          <div className="desk-workspace" id="desk-workspace">
+            {isSplit && <SplitDeskLeft />}
+
+            <div className="desk-views-wrap" id="desk-views-wrap">
+              {isUltrawide ? (
+                <>
+                  <MarketsView active />
+                  <OutlookView active />
+                  {activeView === 'stack' ? (
+                    <StackView active />
+                  ) : activeView === 'alerts' ? (
+                    <SettingsView active />
+                  ) : (
+                    <TradeView active />
+                  )}
+                </>
+              ) : (
+                <>
+                  {activeView === 'markets' && <MarketsView active />}
+                  {activeView === 'outlook' && <OutlookView active />}
+                  {activeView === 'trade' && <TradeView active />}
+                  {activeView === 'stack' && <StackView active />}
+                  {activeView === 'alerts' && <SettingsView active />}
+                </>
+              )}
             </div>
-            <button
-              type="button"
-              className="alert-dismiss"
-              aria-label="Dismiss alert"
-              onClick={dismissBanner}
-            >
-              &times;
-            </button>
-          </section>
-        )}
-
-        <div className="desk-workspace" id="desk-workspace">
-          {isSplit && <SplitDeskLeft />}
-
-          <div className="desk-views-wrap" id="desk-views-wrap">
-            {isUltrawide ? (
-              <>
-                <MarketsView active />
-                <OutlookView active />
-                {activeView === 'stack' ? (
-                  <StackView active />
-                ) : activeView === 'alerts' ? (
-                  <SettingsView active />
-                ) : (
-                  <TradeView active />
-                )}
-              </>
-            ) : (
-              <>
-                {activeView === 'markets' && <MarketsView active />}
-                {activeView === 'outlook' && <OutlookView active />}
-                {activeView === 'trade' && <TradeView active />}
-                {activeView === 'stack' && <StackView active />}
-                {activeView === 'alerts' && <SettingsView active />}
-              </>
-            )}
           </div>
-        </div>
-      </main>
+        </main>
+      </div>
 
       {toastMsg && (
         <div id="display-toast" className="display-toast show" role="status" aria-live="polite">
@@ -81,7 +83,7 @@ export const App: React.FC = () => {
       )}
 
       <BottomNav />
-    </div>
+    </>
   );
 };
 

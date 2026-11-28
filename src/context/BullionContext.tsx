@@ -310,13 +310,13 @@ export const BullionProvider: React.FC<{ children: React.ReactNode }> = ({ child
     }
   }, [resolvedDeskLayout, activeView, settings.subViews.markets, updateSettings]);
 
-  // OLED Pixel-Shift burn-in protection
+  // OLED Pixel-Shift burn-in protection (applies via body.pixel-shift-on so .app-shell stays transform-free)
   useEffect(() => {
-    if (typeof document === 'undefined' || !settings.oledPixelShift) {
-      if (typeof document !== 'undefined') {
-        document.documentElement.style.setProperty('--oled-shift-x', '0px');
-        document.documentElement.style.setProperty('--oled-shift-y', '0px');
-      }
+    if (typeof document === 'undefined') return;
+    document.body?.classList.toggle('pixel-shift-on', Boolean(settings.oledPixelShift));
+    if (!settings.oledPixelShift) {
+      document.documentElement.style.setProperty('--oled-shift-x', '0px');
+      document.documentElement.style.setProperty('--oled-shift-y', '0px');
       return;
     }
     let step = 0;
@@ -328,6 +328,7 @@ export const BullionProvider: React.FC<{ children: React.ReactNode }> = ({ child
     }, 45_000);
     return () => {
       clearInterval(timer);
+      document.body?.classList.remove('pixel-shift-on');
       document.documentElement.style.setProperty('--oled-shift-x', '0px');
       document.documentElement.style.setProperty('--oled-shift-y', '0px');
     };
