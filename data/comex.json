@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T01:49:25.458Z",
+  "updatedAt": "2026-11-30T02:51:29.595Z",
   "liveFetched": true,
   "oiLive": true,
   "vaultLive": true,
@@ -52,6 +52,6 @@
     "jumpBoost": 0.121,
     "regime": "Elevated Paper Claims",
     "date": "2026-11-17",
-    "source": "CFTC Live OI + Public COMEX Mirror"
+    "source": "Public COMEX Mirror"
   }
 }
