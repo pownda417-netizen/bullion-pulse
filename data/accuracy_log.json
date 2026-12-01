@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T05:56:41.756Z",
+  "updatedAt": "2026-12-01T08:27:38.307Z",
   "scorecard": {
     "live7d": {
       "count": 4,
@@ -24,7 +24,7 @@
       "pending7dCount": 10,
       "pending30dCount": 14,
       "next7dInDays": 4,
-      "next30dInDays": 20
+      "next30dInDays": 19
     },
     "recentGrades": [
       {
