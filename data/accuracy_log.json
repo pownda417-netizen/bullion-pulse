@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-04T15:49:28.375Z",
+  "updatedAt": "2026-12-04T16:48:59.164Z",
   "scorecard": {
     "live7d": {
-      "count": 4,
-      "dirHitPct": 25,
-      "inConePct": 50,
-      "avgErrPct": 4.39,
-      "rmsePct": 4.71,
-      "conformalRadiusPct": 4.87,
-      "signedBiasPct": 4.39
+      "count": 6,
+      "dirHitPct": 50,
+      "inConePct": 67,
+      "avgErrPct": 3.96,
+      "rmsePct": 4.28,
+      "conformalRadiusPct": 4.07,
+      "signedBiasPct": 3.96
     },
     "live30d": {
       "count": 0,
@@ -19,14 +19,34 @@
       "conformalRadiusPct": null,
       "signedBiasPct": null
     },
-    "coneMultiplier": 1,
+    "coneMultiplier": 1.1,
     "pendingStatus": {
-      "pending7dCount": 16,
+      "pending7dCount": 14,
       "pending30dCount": 20,
       "next7dInDays": 1,
       "next30dInDays": 16
     },
     "recentGrades": [
+      {
+        "date": "2026-11-27",
+        "metal": "silver",
+        "signal": "Bullish",
+        "predictedPct": 1.16,
+        "actualPct": 5.21,
+        "absErrorPct": 4.05,
+        "directionCorrect": true,
+        "insideCone": true
+      },
+      {
+        "date": "2026-11-27",
+        "metal": "gold",
+        "signal": "Bullish",
+        "predictedPct": 0.5,
+        "actualPct": 2.66,
+        "absErrorPct": 2.16,
+        "directionCorrect": true,
+        "insideCone": true
+      },
       {
         "date": "2026-11-21",
         "metal": "silver",
@@ -322,7 +342,15 @@
           }
         ]
       },
-      "graded7d": null,
+      "graded7d": {
+        "actualSpot": 3751.61,
+        "actualPct": 2.66,
+        "directionCorrect": true,
+        "insideCone": true,
+        "signedErrorPct": 2.16,
+        "absErrorPct": 2.16,
+        "gradedAt": "2026-12-04T16:48:59.164Z"
+      },
       "graded30d": null
     },
     {
@@ -440,7 +468,15 @@
           }
         ]
       },
-      "graded7d": null,
+      "graded7d": {
+        "actualSpot": 45.88,
+        "actualPct": 5.21,
+        "directionCorrect": true,
+        "insideCone": true,
+        "signedErrorPct": 4.05,
+        "absErrorPct": 4.05,
+        "gradedAt": "2026-12-04T16:48:59.164Z"
+      },
       "graded30d": null
     },
     {
