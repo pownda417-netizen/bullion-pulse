@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T01:33:43.764Z",
+  "updatedAt": "2026-12-07T02:43:26.674Z",
   "liveFetched": true,
   "oiLive": true,
   "vaultLive": true,
@@ -27,7 +27,7 @@
     "jumpBoost": 0.1,
     "regime": "Balanced",
     "date": "2026-12-01",
-    "source": "CFTC Live OI + Public COMEX Mirror"
+    "source": "Public COMEX Mirror"
   },
   "silver": {
     "metal": "silver",
