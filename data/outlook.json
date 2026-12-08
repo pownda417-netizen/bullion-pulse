@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-08T17:27:56.387Z",
+  "generatedAt": "2026-12-08T18:23:41.117Z",
   "disclaimer": "Anonymous probabilistic scenario model combining global news (recency-weighted), FRED 10Y TIPS real yields, COMEX paper vs. registered vault contracts, CBOE ^GVZ implied volatility, GLD/SLV/PHYS/PSLV flows, Copper/USD-JPY cross-markets, COMEX EFP basis, Event-Risk calendar, Shanghai SGE premiums, Hurst regime detection, 5-model ensemble stacking (incl. DFT frequency-domain spectral cycles), empirical historical twins, daily 5:10 PM ET self-learning calibration, and event-aware Merton Jump-Diffusion simulations. Educational — not financial advice.",
   "confidence": 77,
   "coneMultiplier": 1.33,
-  "narrative": "Anonymous model signals a bullish tilt for Gold and bullish tilt for Silver across 119 deduplicated news clusters. Primary active drivers: Wars & Geopolitics and Central Banks & ETFs. Regime decomposition: Gold Consolidation / Neutral (40D/40S) and Silver Short Squeeze (36D/71S). US Dollar Index (DXY 104.69, strength 69/100 · Firm USD) implies −$3.26/oz 7d FX cost impact on Gold. COMEX paper claims stand at 2.53:1 for Gold (349,733 GC) and 6.86:1 for Silver (107,794 SI) vs. registered vaults. Next high-vol catalyst: FOMC Rate Decision in 1d (2026-12-09). Options ^GVZ implied vol is 30.28% (High Options Fear). 10Y TIPS real yield sits at 2.9% (+11 bps 5d). 10Y–2Y yield curve sits at +0.22% (2Y yield 4.79%, Flattening / Hawkish 2Y). S&P 500 / Gold capital-rotation ratio stands at 1.90 (-6.7% 5d vs 40m MA 2.01 / 80m MA 2.08, Capital Rotating to Gold). Producer breadth tracks 100% positive among Gold majors (NEM/AEM/B/WPM/FNV) and 100% among Silver peers (PAAS/HL/AG/CDE).",
+  "narrative": "Anonymous model signals a bullish tilt for Gold and bullish tilt for Silver across 120 deduplicated news clusters. Primary active drivers: Wars & Geopolitics and Central Banks & ETFs. Regime decomposition: Gold Consolidation / Neutral (40D/40S) and Silver Short Squeeze (36D/71S). US Dollar Index (DXY 104.73, strength 69/100 · Firm USD) implies −$3.26/oz 7d FX cost impact on Gold. COMEX paper claims stand at 2.53:1 for Gold (349,733 GC) and 6.86:1 for Silver (107,794 SI) vs. registered vaults. Next high-vol catalyst: FOMC Rate Decision in 1d (2026-12-09). Options ^GVZ implied vol is 30.28% (High Options Fear). 10Y TIPS real yield sits at 2.9% (+11 bps 5d). 10Y–2Y yield curve sits at +0.22% (2Y yield 4.79%, Flattening / Hawkish 2Y). S&P 500 / Gold capital-rotation ratio stands at 1.91 (-6.5% 5d vs 40m MA 2.01 / 80m MA 2.08, Capital Rotating to Gold). Producer breadth tracks 100% positive among Gold majors (NEM/AEM/B/WPM/FNV) and 100% among Silver peers (PAAS/HL/AG/CDE).",
   "gold": {
-    "spot": 3776.47,
+    "spot": 3775.84,
     "score": 26,
     "signal": "Bullish",
     "regime": {
@@ -16,11 +16,11 @@
       "key": "neutral",
       "isBackwardation": false,
       "components": {
-        "ratesUsd": -0.604,
-        "shanghaiSge": -0.001,
-        "centralBanksInflation": 0.48,
-        "miners": 0.556,
-        "trend": -0.359,
+        "ratesUsd": -0.63,
+        "shanghaiSge": 0.007,
+        "centralBanksInflation": 0.476,
+        "miners": 0.564,
+        "trend": -0.37,
         "comexPts": 5.1,
         "basisPts": 0,
         "cotPts": 21.8,
@@ -28,7 +28,7 @@
       }
     },
     "hurst": 0.48,
-    "leadLagAlpha": 0.14,
+    "leadLagAlpha": 0.146,
     "spectral": {
       "available": true,
       "samples": 252,
@@ -78,7 +78,7 @@
           "ampPct": 0.08,
           "powerSharePct": 27,
           "snr": 3.17,
-          "phaseDeg": 228,
+          "phaseDeg": 227,
           "phaseLabel": "Ascending",
           "direction": "rising",
           "daysToPeak": 1.9,
@@ -288,7 +288,7 @@
         },
         {
           "period": 28.9,
-          "powerNorm": 0.467,
+          "powerNorm": 0.466,
           "isPeak": false
         },
         {
@@ -383,7 +383,7 @@
         },
         {
           "period": 73.9,
-          "powerNorm": 0.542,
+          "powerNorm": 0.541,
           "isPeak": false
         },
         {
@@ -403,7 +403,7 @@
         },
         {
           "period": 90,
-          "powerNorm": 0.416,
+          "powerNorm": 0.415,
           "isPeak": false
         }
       ],
@@ -411,7 +411,7 @@
         {
           "offset": -44,
           "actualPct": 1.55,
-          "fitPct": -2.5
+          "fitPct": -2.49
         },
         {
           "offset": -43,
@@ -450,7 +450,7 @@
         },
         {
           "offset": -36,
-          "actualPct": 2.08,
+          "actualPct": 2.09,
           "fitPct": -2.01
         },
         {
@@ -495,7 +495,7 @@
         },
         {
           "offset": -27,
-          "actualPct": -0.8,
+          "actualPct": -0.79,
           "fitPct": -0.12
         },
         {
@@ -545,7 +545,7 @@
         },
         {
           "offset": -17,
-          "actualPct": -3.64,
+          "actualPct": -3.63,
           "fitPct": 2.78
         },
         {
@@ -565,7 +565,7 @@
         },
         {
           "offset": -13,
-          "actualPct": -7.06,
+          "actualPct": -7.05,
           "fitPct": 2.63
         },
         {
@@ -576,7 +576,7 @@
         {
           "offset": -11,
           "actualPct": -13.13,
-          "fitPct": 3.07
+          "fitPct": 3.06
         },
         {
           "offset": -10,
@@ -590,7 +590,7 @@
         },
         {
           "offset": -8,
-          "actualPct": -12.3,
+          "actualPct": -12.29,
           "fitPct": 3.57
         },
         {
@@ -630,7 +630,7 @@
         },
         {
           "offset": 0,
-          "actualPct": -4.44,
+          "actualPct": -4.52,
           "fitPct": 0.34
         }
       ],
@@ -640,176 +640,176 @@
           "dayApprox": 0,
           "cyclePct": 0.34,
           "deltaCyclePct": 0,
-          "price": 3798.7
+          "price": 3795.8
         },
         {
           "step": 1,
           "dayApprox": 1,
           "cyclePct": 0.36,
           "deltaCyclePct": 0.02,
-          "price": 3798.65
+          "price": 3795.75
         },
         {
           "step": 2,
           "dayApprox": 3,
           "cyclePct": 0.36,
           "deltaCyclePct": 0.02,
-          "price": 3797.64
+          "price": 3794.75
         },
         {
           "step": 3,
           "dayApprox": 4,
-          "cyclePct": 0.31,
+          "cyclePct": 0.3,
           "deltaCyclePct": -0.03,
-          "price": 3794.9
+          "price": 3792.01
         },
         {
           "step": 4,
           "dayApprox": 6,
           "cyclePct": 0.22,
           "deltaCyclePct": -0.12,
-          "price": 3790.93
+          "price": 3788.05
         },
         {
           "step": 5,
           "dayApprox": 7,
           "cyclePct": 0.12,
           "deltaCyclePct": -0.22,
-          "price": 3786.36
+          "price": 3783.47
         },
         {
           "step": 6,
           "dayApprox": 9,
           "cyclePct": 0,
           "deltaCyclePct": -0.33,
-          "price": 3781.35
+          "price": 3778.47
         },
         {
           "step": 7,
           "dayApprox": 10,
           "cyclePct": -0.12,
           "deltaCyclePct": -0.46,
-          "price": 3776.02
+          "price": 3773.15
         },
         {
           "step": 8,
           "dayApprox": 11,
-          "cyclePct": -0.24,
+          "cyclePct": -0.25,
           "deltaCyclePct": -0.58,
-          "price": 3770.88
+          "price": 3768.01
         },
         {
           "step": 9,
           "dayApprox": 13,
-          "cyclePct": -0.34,
+          "cyclePct": -0.35,
           "deltaCyclePct": -0.68,
-          "price": 3766.6
+          "price": 3763.73
         },
         {
           "step": 10,
           "dayApprox": 14,
           "cyclePct": -0.41,
           "deltaCyclePct": -0.75,
-          "price": 3763.61
+          "price": 3760.74
         },
         {
           "step": 11,
           "dayApprox": 16,
           "cyclePct": -0.45,
           "deltaCyclePct": -0.78,
-          "price": 3761.82
+          "price": 3758.95
         },
         {
           "step": 12,
           "dayApprox": 17,
-          "cyclePct": -0.46,
+          "cyclePct": -0.47,
           "deltaCyclePct": -0.8,
-          "price": 3760.86
+          "price": 3757.99
         },
         {
           "step": 13,
           "dayApprox": 19,
           "cyclePct": -0.47,
           "deltaCyclePct": -0.8,
-          "price": 3760.4
+          "price": 3757.53
         },
         {
           "step": 14,
           "dayApprox": 20,
-          "cyclePct": -0.46,
+          "cyclePct": -0.47,
           "deltaCyclePct": -0.8,
-          "price": 3760.23
+          "price": 3757.37
         },
         {
           "step": 15,
           "dayApprox": 21,
           "cyclePct": -0.46,
           "deltaCyclePct": -0.79,
-          "price": 3760.21
+          "price": 3757.34
         },
         {
           "step": 16,
           "dayApprox": 23,
           "cyclePct": -0.45,
           "deltaCyclePct": -0.79,
-          "price": 3760.18
+          "price": 3757.31
         },
         {
           "step": 17,
           "dayApprox": 24,
           "cyclePct": -0.45,
           "deltaCyclePct": -0.78,
-          "price": 3760.04
+          "price": 3757.17
         },
         {
           "step": 18,
           "dayApprox": 26,
           "cyclePct": -0.45,
           "deltaCyclePct": -0.78,
-          "price": 3759.83
+          "price": 3756.97
         },
         {
           "step": 19,
           "dayApprox": 27,
           "cyclePct": -0.45,
           "deltaCyclePct": -0.78,
-          "price": 3759.7
+          "price": 3756.84
         },
         {
           "step": 20,
           "dayApprox": 29,
           "cyclePct": -0.44,
           "deltaCyclePct": -0.78,
-          "price": 3759.82
+          "price": 3756.95
         },
         {
           "step": 21,
           "dayApprox": 30,
           "cyclePct": -0.43,
           "deltaCyclePct": -0.76,
-          "price": 3760.28
+          "price": 3757.42
         }
       ],
       "nextPeakStep": 1,
-      "nextTroughStep": 13,
+      "nextTroughStep": 12,
       "summary": "Dominant 12.5d Bi-Weekly Macro cycle is ascending (232°, next crest ~4.4d, trough ~10.7d) · SNR 5.2× · Weak / Drift-Dominated."
     },
     "horizon7d": {
-      "bear": 3581.71,
-      "base": 3803.47,
-      "bull": 4025.24,
+      "bear": 3580.96,
+      "base": 3802.69,
+      "bull": 4024.42,
       "bearPct": -5.16,
-      "expectedPct": 0.72,
-      "bullPct": 6.59
+      "expectedPct": 0.71,
+      "bullPct": 6.58
     },
     "horizon30d": {
-      "bear": 3319.88,
-      "base": 3777.11,
-      "bull": 4176.94,
-      "bearPct": -12.09,
-      "expectedPct": 0.02,
-      "bullPct": 10.6,
-      "unit30d": 0.003,
+      "bear": 3318.81,
+      "base": 3775.96,
+      "bull": 4175.54,
+      "bearPct": -12.1,
+      "expectedPct": 0,
+      "bullPct": 10.59,
+      "unit30d": 0.001,
       "score30d": 0,
       "probHigherPct": 50,
       "agreementPct": 40,
@@ -817,11 +817,11 @@
       "hurst": 0.48,
       "hurstLabel": "Balanced",
       "leadLag": {
-        "score": 0.14,
+        "score": 0.146,
         "label": "Lead Signals Balanced",
         "components": {
-          "minersLead": 0.556,
-          "shanghaiLead": -0.083,
+          "minersLead": 0.564,
+          "shanghaiLead": -0.068,
           "backwardationLead": 0,
           "physicalPremLead": 0.006,
           "aiDatacenterLead": -0.078,
@@ -836,8 +836,8 @@
       },
       "historicalTwins": {
         "count": 4,
-        "matchPct": 85,
-        "avgReturnPct": -4.65,
+        "matchPct": 86,
+        "avgReturnPct": -4.64,
         "upPct": 0,
         "unitTilt": -0.35
       },
@@ -890,7 +890,7 @@
             "ampPct": 0.08,
             "powerSharePct": 27,
             "snr": 3.17,
-            "phaseDeg": 228,
+            "phaseDeg": 227,
             "phaseLabel": "Ascending",
             "direction": "rising",
             "daysToPeak": 1.9,
@@ -1100,7 +1100,7 @@
           },
           {
             "period": 28.9,
-            "powerNorm": 0.467,
+            "powerNorm": 0.466,
             "isPeak": false
           },
           {
@@ -1195,7 +1195,7 @@
           },
           {
             "period": 73.9,
-            "powerNorm": 0.542,
+            "powerNorm": 0.541,
             "isPeak": false
           },
           {
@@ -1215,7 +1215,7 @@
           },
           {
             "period": 90,
-            "powerNorm": 0.416,
+            "powerNorm": 0.415,
             "isPeak": false
           }
         ],
@@ -1223,7 +1223,7 @@
           {
             "offset": -44,
             "actualPct": 1.55,
-            "fitPct": -2.5
+            "fitPct": -2.49
           },
           {
             "offset": -43,
@@ -1262,7 +1262,7 @@
           },
           {
             "offset": -36,
-            "actualPct": 2.08,
+            "actualPct": 2.09,
             "fitPct": -2.01
           },
           {
@@ -1307,7 +1307,7 @@
           },
           {
             "offset": -27,
-            "actualPct": -0.8,
+            "actualPct": -0.79,
             "fitPct": -0.12
           },
           {
@@ -1357,7 +1357,7 @@
           },
           {
             "offset": -17,
-            "actualPct": -3.64,
+            "actualPct": -3.63,
             "fitPct": 2.78
           },
           {
@@ -1377,7 +1377,7 @@
           },
           {
             "offset": -13,
-            "actualPct": -7.06,
+            "actualPct": -7.05,
             "fitPct": 2.63
           },
           {
@@ -1388,7 +1388,7 @@
           {
             "offset": -11,
             "actualPct": -13.13,
-            "fitPct": 3.07
+            "fitPct": 3.06
           },
           {
             "offset": -10,
@@ -1402,7 +1402,7 @@
           },
           {
             "offset": -8,
-            "actualPct": -12.3,
+            "actualPct": -12.29,
             "fitPct": 3.57
           },
           {
@@ -1442,7 +1442,7 @@
           },
           {
             "offset": 0,
-            "actualPct": -4.44,
+            "actualPct": -4.52,
             "fitPct": 0.34
           }
         ],
@@ -1452,193 +1452,193 @@
             "dayApprox": 0,
             "cyclePct": 0.34,
             "deltaCyclePct": 0,
-            "price": 3798.7
+            "price": 3795.8
           },
           {
             "step": 1,
             "dayApprox": 1,
             "cyclePct": 0.36,
             "deltaCyclePct": 0.02,
-            "price": 3798.65
+            "price": 3795.75
           },
           {
             "step": 2,
             "dayApprox": 3,
             "cyclePct": 0.36,
             "deltaCyclePct": 0.02,
-            "price": 3797.64
+            "price": 3794.75
           },
           {
             "step": 3,
             "dayApprox": 4,
-            "cyclePct": 0.31,
+            "cyclePct": 0.3,
             "deltaCyclePct": -0.03,
-            "price": 3794.9
+            "price": 3792.01
           },
           {
             "step": 4,
             "dayApprox": 6,
             "cyclePct": 0.22,
             "deltaCyclePct": -0.12,
-            "price": 3790.93
+            "price": 3788.05
           },
           {
             "step": 5,
             "dayApprox": 7,
             "cyclePct": 0.12,
             "deltaCyclePct": -0.22,
-            "price": 3786.36
+            "price": 3783.47
           },
           {
             "step": 6,
             "dayApprox": 9,
             "cyclePct": 0,
             "deltaCyclePct": -0.33,
-            "price": 3781.35
+            "price": 3778.47
           },
           {
             "step": 7,
             "dayApprox": 10,
             "cyclePct": -0.12,
             "deltaCyclePct": -0.46,
-            "price": 3776.02
+            "price": 3773.15
           },
           {
             "step": 8,
             "dayApprox": 11,
-            "cyclePct": -0.24,
+            "cyclePct": -0.25,
             "deltaCyclePct": -0.58,
-            "price": 3770.88
+            "price": 3768.01
           },
           {
             "step": 9,
             "dayApprox": 13,
-            "cyclePct": -0.34,
+            "cyclePct": -0.35,
             "deltaCyclePct": -0.68,
-            "price": 3766.6
+            "price": 3763.73
           },
           {
             "step": 10,
             "dayApprox": 14,
             "cyclePct": -0.41,
             "deltaCyclePct": -0.75,
-            "price": 3763.61
+            "price": 3760.74
           },
           {
             "step": 11,
             "dayApprox": 16,
             "cyclePct": -0.45,
             "deltaCyclePct": -0.78,
-            "price": 3761.82
+            "price": 3758.95
           },
           {
             "step": 12,
             "dayApprox": 17,
-            "cyclePct": -0.46,
+            "cyclePct": -0.47,
             "deltaCyclePct": -0.8,
-            "price": 3760.86
+            "price": 3757.99
           },
           {
             "step": 13,
             "dayApprox": 19,
             "cyclePct": -0.47,
             "deltaCyclePct": -0.8,
-            "price": 3760.4
+            "price": 3757.53
           },
           {
             "step": 14,
             "dayApprox": 20,
-            "cyclePct": -0.46,
+            "cyclePct": -0.47,
             "deltaCyclePct": -0.8,
-            "price": 3760.23
+            "price": 3757.37
           },
           {
             "step": 15,
             "dayApprox": 21,
             "cyclePct": -0.46,
             "deltaCyclePct": -0.79,
-            "price": 3760.21
+            "price": 3757.34
           },
           {
             "step": 16,
             "dayApprox": 23,
             "cyclePct": -0.45,
             "deltaCyclePct": -0.79,
-            "price": 3760.18
+            "price": 3757.31
           },
           {
             "step": 17,
             "dayApprox": 24,
             "cyclePct": -0.45,
             "deltaCyclePct": -0.78,
-            "price": 3760.04
+            "price": 3757.17
           },
           {
             "step": 18,
             "dayApprox": 26,
             "cyclePct": -0.45,
             "deltaCyclePct": -0.78,
-            "price": 3759.83
+            "price": 3756.97
           },
           {
             "step": 19,
             "dayApprox": 27,
             "cyclePct": -0.45,
             "deltaCyclePct": -0.78,
-            "price": 3759.7
+            "price": 3756.84
           },
           {
             "step": 20,
             "dayApprox": 29,
             "cyclePct": -0.44,
             "deltaCyclePct": -0.78,
-            "price": 3759.82
+            "price": 3756.95
           },
           {
             "step": 21,
             "dayApprox": 30,
             "cyclePct": -0.43,
             "deltaCyclePct": -0.76,
-            "price": 3760.28
+            "price": 3757.42
           }
         ],
         "nextPeakStep": 1,
-        "nextTroughStep": 13,
+        "nextTroughStep": 12,
         "summary": "Dominant 12.5d Bi-Weekly Macro cycle is ascending (232°, next crest ~4.4d, trough ~10.7d) · SNR 5.2× · Weak / Drift-Dominated."
       },
       "milestones": [
         {
           "day": 7,
           "label": "Day 7",
-          "pct": 0.47,
-          "price": 3794.22,
+          "pct": 0.46,
+          "price": 3793.21,
           "note": "Near-term flow"
         },
         {
           "day": 14,
           "label": "Day 14",
-          "pct": 0.26,
-          "price": 3786.29,
+          "pct": 0.25,
+          "price": 3785.28,
           "note": "Mid-month balance"
         },
         {
           "day": 21,
           "label": "Day 21",
-          "pct": 0.1,
-          "price": 3780.25,
+          "pct": 0.09,
+          "price": 3779.24,
           "note": "Structural macro build"
         },
         {
           "day": 30,
           "label": "Day 30",
-          "pct": 0.02,
-          "price": 3777.23,
+          "pct": 0,
+          "price": 3775.84,
           "note": "Seasonal Tailwind"
         }
       ],
       "topDrivers30d": [
-        "Geopolitics",
-        "Real Yields"
+        "Real Yields",
+        "Geopolitics"
       ],
       "modelVotes": [
         {
@@ -1653,14 +1653,14 @@
           "label": "Lead-Lag Alpha",
           "weight": 0.204,
           "dir": "up",
-          "score": 14
+          "score": 15
         },
         {
           "id": "hurst",
           "label": "Hurst & RSI",
           "weight": 0.148,
           "dir": "down",
-          "score": -25
+          "score": -26
         },
         {
           "id": "seasonal",
@@ -1681,9 +1681,9 @@
     "jumpParams": {
       "diffVol": 0.01918,
       "lambda": 0.2342,
-      "jumpMean": 0.00181,
+      "jumpMean": 0.0018,
       "jumpSigma": 0.04126,
-      "dailyDrift": 0.00098,
+      "dailyDrift": 0.00097,
       "expectedJumpsPerMonth": 4.9,
       "skewRegime": "Balanced Tails",
       "exhaustionRisk": false,
@@ -1692,13 +1692,13 @@
     "jumpDiffusion7d": {
       "paths": 1500,
       "tradingDays": 5,
-      "spot": 3776.47,
-      "p10": 3457.64,
-      "p25": 3614.77,
-      "p50": 3774.72,
-      "p75": 3946.05,
-      "p90": 4130.33,
-      "p10Pct": -8.44,
+      "spot": 3775.84,
+      "p10": 3456.94,
+      "p25": 3614.04,
+      "p50": 3773.85,
+      "p75": 3945.23,
+      "p90": 4129.45,
+      "p10Pct": -8.45,
       "p50Pct": -0.05,
       "p90Pct": 9.37,
       "probFinishHigherPct": 50,
@@ -1720,198 +1720,198 @@
       },
       "curves": {
         "p10": [
-          3776.47,
-          3593.71,
-          3545.34,
-          3515.79,
-          3485.92,
-          3457.64
+          3775.84,
+          3593.03,
+          3544.71,
+          3515.1,
+          3485.12,
+          3456.94
         ],
         "p25": [
-          3776.47,
-          3684.48,
-          3654.64,
-          3635.6,
-          3620.41,
-          3614.77
+          3775.84,
+          3683.85,
+          3653.96,
+          3634.89,
+          3619.67,
+          3614.04
         ],
         "p50": [
-          3776.47,
-          3773.09,
-          3771.8,
-          3772.79,
-          3775.68,
-          3774.72
+          3775.84,
+          3772.45,
+          3771.11,
+          3772.03,
+          3774.87,
+          3773.85
         ],
         "p75": [
-          3776.47,
-          3860.81,
-          3897.84,
-          3908.4,
-          3932.19,
-          3946.05
+          3775.84,
+          3860.15,
+          3897.12,
+          3907.67,
+          3931.37,
+          3945.23
         ],
         "p90": [
-          3776.47,
-          3968.49,
-          4030.98,
-          4075.37,
-          4098.28,
-          4130.33
+          3775.84,
+          3967.78,
+          4030.26,
+          4074.53,
+          4097.4,
+          4129.45
         ]
       },
       "samplePaths": [
         [
-          3776.47,
-          3698.79,
-          3717.69,
-          3709.83,
-          3789.81,
-          3776.3
+          3775.84,
+          3698.15,
+          3717.03,
+          3709.14,
+          3789.08,
+          3775.46
         ],
         [
-          3776.47,
-          3826.74,
-          3745.26,
-          3762.51,
-          3737.56,
-          3660.03
+          3775.84,
+          3826.09,
+          3744.55,
+          3761.78,
+          3736.8,
+          3659.22
         ],
         [
-          3776.47,
-          3741.02,
-          3657.42,
-          3704.38,
-          3731.52,
-          3729.28
+          3775.84,
+          3740.38,
+          3656.77,
+          3703.7,
+          3730.8,
+          3728.45
         ],
         [
-          3776.47,
-          3910.16,
-          3801.83,
-          3776.29,
-          3620.75,
-          3686.61
+          3775.84,
+          3909.49,
+          3801.12,
+          3775.55,
+          3620.01,
+          3685.8
         ],
         [
-          3776.47,
-          3960.23,
-          3883.05,
-          3916.98,
-          3936.1,
-          3873.7
+          3775.84,
+          3959.55,
+          3882.36,
+          3916.25,
+          3935.3,
+          3872.89
         ],
         [
-          3776.47,
-          4000.7,
-          4122.7,
-          4234.95,
-          4537.41,
-          4545.93
+          3775.84,
+          4000.02,
+          4121.96,
+          4234.16,
+          4536.49,
+          4544.97
         ],
         [
-          3776.47,
-          3649.55,
-          3645.34,
-          3637.85,
-          3693.57,
-          3654.94
+          3775.84,
+          3648.93,
+          3644.69,
+          3637.18,
+          3692.86,
+          3654.17
         ],
         [
-          3776.47,
-          3550.91,
-          3667.84,
-          3523.26,
-          3562.51,
-          3690.08
+          3775.84,
+          3550.27,
+          3667.07,
+          3522.46,
+          3561.68,
+          3689.16
         ],
         [
-          3776.47,
-          3683.78,
-          3806.66,
-          3833.17,
-          3765.34,
-          3598.06
+          3775.84,
+          3683.12,
+          3805.91,
+          3832.38,
+          3764.54,
+          3597.27
         ],
         [
-          3776.47,
-          3784.78,
-          3791.02,
-          3753.28,
-          3825.51,
-          3931.93
+          3775.84,
+          3784.13,
+          3790.35,
+          3752.59,
+          3824.77,
+          3931.14
         ],
         [
-          3776.47,
-          3748.15,
-          3795.24,
-          3910.11,
-          3971.86,
-          3914.21
+          3775.84,
+          3747.51,
+          3794.56,
+          3909.39,
+          3971.1,
+          3913.42
         ],
         [
-          3776.47,
-          3785.46,
-          3935.73,
-          3950.52,
-          3721.58,
-          3750.14
+          3775.84,
+          3784.81,
+          3935.03,
+          3949.79,
+          3720.86,
+          3749.35
         ],
         [
-          3776.47,
-          3852.57,
-          3939.37,
-          3893.3,
-          3924.72,
-          3966.8
+          3775.84,
+          3851.87,
+          3938.63,
+          3892.53,
+          3923.88,
+          3965.92
         ],
         [
-          3776.47,
-          3874.59,
-          3809.9,
-          3877.79,
-          3697.01,
-          3689.14
+          3775.84,
+          3873.93,
+          3809.22,
+          3877.07,
+          3696.26,
+          3688.37
         ],
         [
-          3776.47,
-          3745.61,
-          3821.22,
-          4097.57,
-          3990.09,
-          3999.16
+          3775.84,
+          3744.97,
+          3820.54,
+          4096.77,
+          3989.28,
+          3998.28
         ],
         [
-          3776.47,
-          3849.81,
-          3473.15,
-          3457.15,
-          3275.05,
-          3280
+          3775.84,
+          3849.15,
+          3472.5,
+          3456.47,
+          3274.32,
+          3279.25
         ]
       ]
     },
     "jumpDiffusion30d": {
       "paths": 1500,
       "tradingDays": 21,
-      "spot": 3776.47,
-      "p10": 3192,
-      "p25": 3426.13,
-      "p50": 3728.46,
-      "p75": 4108.05,
-      "p90": 4435.35,
-      "p10Pct": -15.48,
-      "p50Pct": -1.27,
-      "p90Pct": 17.45,
+      "spot": 3775.84,
+      "p10": 3190.79,
+      "p25": 3424.96,
+      "p50": 3727.08,
+      "p75": 4106.46,
+      "p90": 4433.74,
+      "p10Pct": -15.49,
+      "p50Pct": -1.29,
+      "p90Pct": 17.42,
       "probFinishHigherPct": 47,
       "probTouchUp5Pct": 59,
-      "probTouchDown5Pct": 62,
+      "probTouchDown5Pct": 63,
       "milestones": {
         "upside": {
           "target": 4000,
           "direction": "above",
           "touchPct": 54,
-          "finishPct": 32
+          "finishPct": 31
         },
         "downside": {
           "target": 3600,
@@ -1922,516 +1922,516 @@
       },
       "curves": {
         "p10": [
-          3776.47,
-          3585.82,
-          3527.14,
-          3495.17,
-          3478.2,
-          3466.35,
-          3446.39,
-          3414,
-          3392.53,
-          3385.63,
-          3369.01,
-          3349.59,
-          3314.09,
-          3299,
-          3281,
-          3280.15,
-          3261.7,
-          3224.5,
-          3207.65,
-          3191.63,
-          3179.47,
-          3192
+          3775.84,
+          3585.17,
+          3526.51,
+          3494.49,
+          3477.46,
+          3465.65,
+          3445.6,
+          3413.22,
+          3391.69,
+          3384.79,
+          3368.16,
+          3348.7,
+          3313.17,
+          3298.02,
+          3279.96,
+          3279.08,
+          3260.74,
+          3223.46,
+          3206.65,
+          3190.47,
+          3178.2,
+          3190.79
         ],
         "p25": [
-          3776.47,
-          3686.04,
-          3652.02,
-          3628.67,
-          3624.55,
-          3608.65,
-          3596.62,
-          3581.42,
-          3569.24,
-          3551.21,
-          3549.29,
-          3555.35,
-          3529.83,
-          3513.01,
-          3517.68,
-          3489.1,
-          3478.97,
-          3459.83,
-          3451,
-          3444.51,
-          3428.92,
-          3426.13
+          3775.84,
+          3685.4,
+          3651.35,
+          3627.95,
+          3623.8,
+          3607.84,
+          3595.82,
+          3580.52,
+          3568.31,
+          3550.32,
+          3548.4,
+          3554.44,
+          3528.89,
+          3511.92,
+          3516.57,
+          3487.97,
+          3477.81,
+          3458.69,
+          3449.81,
+          3443.3,
+          3427.78,
+          3424.96
         ],
         "p50": [
-          3776.47,
-          3781.51,
-          3776.57,
-          3777.37,
-          3772.16,
-          3777.27,
-          3778.68,
-          3778.2,
-          3773.15,
-          3767,
-          3767.21,
-          3758.36,
-          3744.01,
-          3745,
-          3734.12,
-          3732.33,
-          3736.67,
-          3732.46,
-          3740.2,
-          3748.56,
-          3739.51,
-          3728.46
+          3775.84,
+          3780.86,
+          3775.86,
+          3776.64,
+          3771.41,
+          3776.42,
+          3777.82,
+          3777.32,
+          3772.25,
+          3766.05,
+          3766.23,
+          3757.3,
+          3742.99,
+          3743.9,
+          3732.97,
+          3731.21,
+          3735.46,
+          3731.29,
+          3738.97,
+          3747.25,
+          3738.13,
+          3727.08
         ],
         "p75": [
-          3776.47,
-          3874.05,
-          3901.3,
-          3916.78,
-          3929.68,
-          3944.47,
-          3952.93,
-          3966.64,
-          3973.81,
-          3984.26,
-          3993.66,
-          4005.77,
-          4019.09,
-          4024.91,
-          4041.7,
-          4043.18,
-          4056.6,
-          4084.15,
-          4108.06,
-          4098.2,
-          4104.42,
-          4108.05
+          3775.84,
+          3873.38,
+          3900.58,
+          3916.02,
+          3928.82,
+          3943.63,
+          3952.03,
+          3965.65,
+          3972.79,
+          3983.23,
+          3992.56,
+          4004.71,
+          4017.89,
+          4023.61,
+          4040.44,
+          4041.91,
+          4055.38,
+          4082.82,
+          4106.72,
+          4096.68,
+          4102.91,
+          4106.46
         ],
         "p90": [
-          3776.47,
-          3976.39,
-          4037.71,
-          4066.12,
-          4092.88,
-          4119.8,
-          4166.33,
-          4172.93,
-          4204.91,
-          4231.67,
-          4251.75,
-          4276.38,
-          4321.02,
-          4346.63,
-          4349.83,
-          4370.81,
-          4381.87,
-          4410.59,
-          4396.93,
-          4435.68,
-          4426.65,
-          4435.35
+          3775.84,
+          3975.71,
+          4036.99,
+          4065.33,
+          4092.08,
+          4118.87,
+          4165.37,
+          4171.91,
+          4203.8,
+          4230.52,
+          4250.48,
+          4275.23,
+          4319.67,
+          4345.36,
+          4348.44,
+          4369.28,
+          4380.37,
+          4409.09,
+          4395.37,
+          4434.14,
+          4424.96,
+          4433.74
         ]
       },
       "samplePaths": [
         [
-          3776.47,
-          3511.43,
-          3574.87,
-          3372.09,
-          3419.54,
-          3550.8,
-          3531.35,
-          3557.27,
-          3552.93,
-          3541.91,
-          3416.95,
-          3512.7,
-          3472.38,
-          3408.12,
-          3623.52,
-          3469.77,
-          3508.19,
-          3302.62,
-          3252.3,
-          3293.43,
-          3341.74,
-          3318.23
+          3775.84,
+          3510.79,
+          3574.17,
+          3371.37,
+          3418.78,
+          3549.97,
+          3530.51,
+          3556.39,
+          3552.03,
+          3540.99,
+          3416.03,
+          3511.65,
+          3471.33,
+          3407.06,
+          3622.33,
+          3468.57,
+          3506.95,
+          3301.36,
+          3251.04,
+          3292.13,
+          3340.39,
+          3316.87
         ],
         [
-          3776.47,
-          3557.25,
-          3215.51,
-          3101.28,
-          3053.31,
-          3092.17,
-          3010.52,
-          3129.08,
-          3132.81,
-          3194.52,
-          3164.39,
-          3108.5,
-          3148.79,
-          3172.41,
-          3167.46,
-          3160.36,
-          3156.08,
-          3042.71,
-          2944.5,
-          2985.76,
-          2935.84,
-          2701.33
+          3775.84,
+          3556.6,
+          3214.88,
+          3100.64,
+          3052.66,
+          3091.49,
+          3009.83,
+          3128.31,
+          3132.01,
+          3193.69,
+          3163.54,
+          3107.64,
+          3147.9,
+          3171.49,
+          3166.52,
+          3159.39,
+          3155.09,
+          3041.74,
+          2943.51,
+          2984.74,
+          2934.81,
+          2700.33
         ],
         [
-          3776.47,
-          3820.9,
-          4024.3,
-          3938.54,
-          3933.3,
-          3850.68,
-          3922.22,
-          3585.21,
-          3643.24,
-          3379.92,
-          3294.42,
-          3372.77,
-          3507.18,
-          3493.42,
-          3610.42,
-          3625.93,
-          3711.12,
-          3650.51,
-          3547.84,
-          3548.28,
-          3596.21,
-          3789.84
+          3775.84,
+          3820.25,
+          4023.55,
+          3937.77,
+          3932.5,
+          3849.86,
+          3921.37,
+          3584.36,
+          3642.35,
+          3379,
+          3293.5,
+          3371.8,
+          3506.15,
+          3492.37,
+          3609.3,
+          3624.79,
+          3709.92,
+          3649.31,
+          3546.61,
+          3547.02,
+          3594.91,
+          3788.4
         ],
         [
-          3776.47,
-          3447.45,
-          3534.27,
-          3578.34,
-          3531.7,
-          3453.31,
-          3370.68,
-          3273.97,
-          3253.67,
-          3415.27,
-          3322.43,
-          3421.45,
-          3667.68,
-          3652.34,
-          3632.47,
-          3700.48,
-          3758.08,
-          3879.41,
-          4415.14,
-          4386.43,
-          4422.35,
-          4313.87
+          3775.84,
+          3446.83,
+          3533.61,
+          3577.64,
+          3530.98,
+          3452.58,
+          3369.94,
+          3273.19,
+          3252.88,
+          3414.41,
+          3321.53,
+          3420.5,
+          3666.6,
+          3651.17,
+          3631.28,
+          3699.23,
+          3756.79,
+          3878.05,
+          4413.52,
+          4384.79,
+          4420.66,
+          4312.14
         ],
         [
-          3776.47,
-          4114.63,
-          4063.97,
-          4198.82,
-          4309.05,
-          4220.87,
-          4199.42,
-          4167.34,
-          4266.62,
-          4275.88,
-          4281.41,
-          4064.15,
-          4179.28,
-          4184.88,
-          4091.49,
-          4116.24,
-          4024.83,
-          3847.07,
-          3823.68,
-          3711.56,
-          3743.15,
-          3774.12
+          3775.84,
+          4113.88,
+          4063.21,
+          4198,
+          4308.18,
+          4219.98,
+          4198.51,
+          4166.36,
+          4265.58,
+          4274.8,
+          4280.3,
+          4063.03,
+          4178.01,
+          4183.58,
+          4090.19,
+          4114.9,
+          4023.48,
+          3845.76,
+          3822.35,
+          3710.25,
+          3741.8,
+          3772.73
         ],
         [
-          3776.47,
-          3700.91,
-          3973.61,
-          4077.89,
-          4257.31,
-          4259.61,
-          4214,
-          4205.64,
-          4123.2,
-          4132.06,
-          4147.88,
-          4110.38,
-          4082.1,
-          4159.86,
-          4184.4,
-          4089.1,
-          3987.37,
-          4174.72,
-          4159.96,
-          4175.52,
-          4145.84,
-          4163.33
+          3775.84,
+          3700.24,
+          3972.83,
+          4077.05,
+          4256.36,
+          4258.62,
+          4212.99,
+          4204.61,
+          4122.15,
+          4130.98,
+          4146.76,
+          4109.24,
+          4080.94,
+          4158.61,
+          4183.11,
+          4087.77,
+          3986.04,
+          4173.31,
+          4158.51,
+          4174.04,
+          4144.34,
+          4161.79
         ],
         [
-          3776.47,
-          3847.67,
-          3899.34,
-          3843.45,
-          3797.7,
-          3752.18,
-          3745.98,
-          3561.41,
-          3629.91,
-          3680.81,
-          3691.57,
-          3735.45,
-          3681.05,
-          3764.62,
-          3922.87,
-          4021.45,
-          3768.27,
-          3808.45,
-          3717.21,
-          3859.42,
-          3898.06,
-          4088.77
+          3775.84,
+          3847.01,
+          3898.65,
+          3842.74,
+          3796.96,
+          3751.42,
+          3745.19,
+          3560.6,
+          3629.02,
+          3679.88,
+          3690.61,
+          3734.45,
+          3680.05,
+          3763.56,
+          3921.74,
+          4020.26,
+          3767.05,
+          3807.16,
+          3715.92,
+          3858.01,
+          3896.61,
+          4087.09
         ],
         [
-          3776.47,
-          3947.36,
+          3775.84,
+          3946.64,
+          4025.3,
+          4019.71,
+          4011.16,
+          4093.67,
+          3982.33,
+          3907.96,
+          3935.05,
+          3911.7,
+          3972.57,
+          4031.71,
+          4006.2,
+          3948.32,
+          4151.35,
+          4278.23,
+          4298.55,
+          4311.89,
+          4285.69,
+          3903.04,
+          3874.16,
+          3869.59
+        ],
+        [
+          3775.84,
+          3595.69,
+          3527.96,
+          3692.09,
+          3692.84,
+          3560.36,
+          3818.15,
+          3905.6,
+          3921.79,
+          3789,
+          3676.33,
+          3744.89,
+          3787.6,
+          3765.7,
+          3874.63,
+          4091.55,
+          4493.23,
+          4643.61,
+          4562.37,
+          4647.27,
+          4666.69,
+          4734.11
+        ],
+        [
+          3775.84,
+          3948.62,
+          3980.8,
+          4337.33,
+          4296.6,
+          4260.78,
+          4212.31,
+          4345.75,
+          4282.75,
+          4246.33,
+          4293.4,
+          4238.48,
+          4133.5,
+          4097.15,
+          4212.09,
+          4170.57,
+          4158.39,
+          4453.21,
+          4692.54,
+          4432.85,
+          4426.15,
+          4481.22
+        ],
+        [
+          3775.84,
+          3957.38,
+          4001.49,
+          4020.38,
+          3893.17,
+          3907.35,
+          3891.91,
+          3908.17,
+          3908.03,
+          3918.88,
+          3838.55,
+          3801.12,
+          3872.36,
+          3805.64,
+          3512.45,
+          3511.45,
+          3650.45,
+          3675.12,
+          3662.92,
+          3636.73,
+          3715.71,
+          3732.27
+        ],
+        [
+          3775.84,
+          3805.72,
+          3969.1,
+          3929.33,
+          4013.14,
+          4135.92,
           4026.05,
-          4020.49,
-          4011.97,
-          4094.53,
-          3983.21,
-          3908.85,
-          3935.98,
-          3912.73,
-          3973.64,
-          4032.83,
-          4007.33,
-          3949.47,
-          4152.64,
-          4279.59,
-          4299.94,
-          4313.3,
-          4287.13,
-          3904.42,
-          3875.56,
-          3871.02
+          3882.61,
+          4040.47,
+          4042.63,
+          4072.45,
+          4002.02,
+          4101.16,
+          4056.87,
+          4113.56,
+          4211.77,
+          4269.35,
+          4322.37,
+          4226.26,
+          4135.02,
+          4381.82,
+          4424.18
         ],
         [
-          3776.47,
-          3596.34,
-          3528.62,
-          3692.82,
-          3693.59,
-          3561.11,
-          3819.02,
-          3906.52,
-          3922.74,
-          3789.96,
-          3677.29,
-          3745.92,
-          3788.67,
-          3766.8,
-          3875.79,
-          4092.84,
-          4494.73,
-          4645.18,
-          4563.95,
-          4648.96,
-          4668.48,
-          4735.95
+          3775.84,
+          3676.14,
+          3629.06,
+          3506.78,
+          3491.95,
+          3355.33,
+          3113,
+          3344.98,
+          3297.14,
+          3321.39,
+          3382.69,
+          3402.18,
+          3372.76,
+          3398.12,
+          3677.78,
+          3659.28,
+          3608.28,
+          3758.86,
+          3799.42,
+          3769.54,
+          3757.5,
+          3857.03
         ],
         [
-          3776.47,
-          3949.38,
-          3981.63,
-          4338.31,
-          4297.64,
-          4261.85,
-          4213.4,
-          4346.9,
-          4283.93,
-          4247.52,
-          4294.64,
-          4239.74,
-          4134.75,
-          4098.42,
-          4213.43,
-          4171.93,
-          4159.78,
-          4454.81,
-          4694.26,
-          4434.55,
-          4427.88,
-          4483.01
+          3775.84,
+          3816.56,
+          3692.4,
+          3796.79,
+          3661.31,
+          3733.18,
+          3691.24,
+          3689.04,
+          3593.92,
+          3636.05,
+          3529.79,
+          3479.11,
+          3468.53,
+          3487.08,
+          3546.12,
+          3563.05,
+          3496.7,
+          3563.87,
+          3668.14,
+          3683.07,
+          3735.93,
+          3749.87
         ],
         [
-          3776.47,
-          3958.1,
-          4002.24,
-          4021.2,
-          3894,
-          3908.22,
-          3892.8,
-          3909.13,
-          3909.02,
-          3919.94,
-          3839.66,
-          3802.28,
-          3873.61,
-          3806.9,
-          3513.67,
-          3512.7,
-          3651.81,
-          3676.51,
-          3664.33,
-          3638.17,
-          3717.21,
-          3733.8
+          3775.84,
+          3842.32,
+          3893.85,
+          3837.54,
+          3823.64,
+          3921.43,
+          3831.42,
+          4014.46,
+          3947.73,
+          3915.23,
+          3904.6,
+          4001.42,
+          4214.6,
+          4344.65,
+          4313.94,
+          4239.8,
+          4197.89,
+          4186.83,
+          4174.74,
+          4137.67,
+          4061.28,
+          4011.61
         ],
         [
-          3776.47,
-          3806.37,
-          3969.8,
-          3930.06,
-          4013.91,
-          4136.79,
-          4026.93,
-          3883.49,
-          4041.42,
-          4043.61,
-          4073.51,
-          4003.09,
-          4102.28,
-          4058.01,
-          4114.74,
-          4213.01,
-          4270.65,
-          4323.71,
-          4227.6,
-          4136.36,
-          4383.32,
-          4425.73
-        ],
-        [
-          3776.47,
-          3676.84,
-          3629.82,
-          3507.57,
-          3492.76,
-          3356.17,
-          3113.84,
-          3345.97,
-          3298.14,
-          3322.42,
-          3383.77,
-          3403.29,
-          3373.89,
-          3399.28,
-          3679.1,
-          3660.62,
-          3609.62,
-          3760.32,
-          3800.93,
-          3771.07,
-          3759.04,
-          3858.69
-        ],
-        [
-          3776.47,
-          3817.29,
-          3693.17,
-          3797.61,
-          3662.12,
-          3734.04,
-          3692.13,
-          3689.95,
-          3594.83,
-          3637,
-          3530.74,
-          3480.08,
-          3469.51,
-          3488.1,
-          3547.17,
-          3564.14,
-          3497.8,
-          3565.01,
-          3669.37,
-          3684.34,
-          3737.25,
-          3751.22
-        ],
-        [
-          3776.47,
-          3843.02,
-          3894.58,
-          3838.33,
-          3824.49,
-          3922.33,
-          3832.34,
-          4015.45,
-          3948.74,
-          3916.26,
-          3905.69,
-          4002.57,
-          4215.88,
-          4346.04,
-          4315.4,
-          4241.27,
-          4199.38,
-          4188.38,
-          4176.32,
-          4139.26,
-          4062.87,
-          4013.25
-        ],
-        [
-          3776.47,
-          4081.64,
-          4079.44,
-          4171.33,
-          4525.87,
-          4593.97,
-          4652.84,
-          4702.54,
-          4706.42,
-          4709.61,
-          4850.53,
-          4964.99,
-          4842.96,
-          4845.74,
-          4773.5,
-          4800.38,
-          4791.2,
-          4869.91,
-          4951.48,
-          5157.13,
-          5230.29,
-          5214.36
+          3775.84,
+          4080.91,
+          4078.67,
+          4170.51,
+          4524.9,
+          4592.96,
+          4651.78,
+          4701.43,
+          4705.27,
+          4708.43,
+          4849.28,
+          4963.62,
+          4841.59,
+          4844.33,
+          4772.08,
+          4798.91,
+          4789.69,
+          4868.35,
+          4949.86,
+          5155.36,
+          5228.45,
+          5212.49
         ]
       ]
     }
   },
   "silver": {
-    "spot": 45.14,
+    "spot": 45.26,
     "score": 28,
     "signal": "Bullish",
     "regime": {
@@ -2442,11 +2442,11 @@
       "key": "squeeze",
       "isBackwardation": false,
       "components": {
-        "ratesUsd": -0.619,
-        "shanghaiSge": -0.089,
+        "ratesUsd": -0.621,
+        "shanghaiSge": -0.094,
         "centralBanksInflation": 0.504,
-        "miners": 0.464,
-        "trend": -1,
+        "miners": 0.458,
+        "trend": -0.996,
         "comexPts": 23.1,
         "basisPts": 7.5,
         "cotPts": 24,
@@ -2454,7 +2454,7 @@
       }
     },
     "hurst": 0.49,
-    "leadLagAlpha": 0.171,
+    "leadLagAlpha": 0.166,
     "spectral": {
       "available": true,
       "samples": 252,
@@ -2504,7 +2504,7 @@
           "ampPct": 0.43,
           "powerSharePct": 20,
           "snr": 2.68,
-          "phaseDeg": 18,
+          "phaseDeg": 17,
           "phaseLabel": "Crest / Peaking",
           "direction": "falling",
           "daysToPeak": 7.6,
@@ -2799,49 +2799,49 @@
         },
         {
           "period": 66.9,
-          "powerNorm": 0.845,
+          "powerNorm": 0.846,
           "isPeak": false
         },
         {
           "period": 70.3,
-          "powerNorm": 0.921,
+          "powerNorm": 0.922,
           "isPeak": true
         },
         {
           "period": 73.9,
-          "powerNorm": 0.945,
+          "powerNorm": 0.946,
           "isPeak": true
         },
         {
           "period": 77.6,
-          "powerNorm": 0.921,
+          "powerNorm": 0.922,
           "isPeak": true
         },
         {
           "period": 81.5,
-          "powerNorm": 0.863,
+          "powerNorm": 0.864,
           "isPeak": false
         },
         {
           "period": 85.7,
-          "powerNorm": 0.784,
+          "powerNorm": 0.785,
           "isPeak": false
         },
         {
           "period": 90,
-          "powerNorm": 0.697,
+          "powerNorm": 0.698,
           "isPeak": false
         }
       ],
       "historicalWave": [
         {
           "offset": -44,
-          "actualPct": 7.48,
-          "fitPct": 2.96
+          "actualPct": 7.47,
+          "fitPct": 2.95
         },
         {
           "offset": -43,
-          "actualPct": 5.59,
+          "actualPct": 5.58,
           "fitPct": 1.7
         },
         {
@@ -2851,12 +2851,12 @@
         },
         {
           "offset": -41,
-          "actualPct": 7.28,
+          "actualPct": 7.27,
           "fitPct": -1.09
         },
         {
           "offset": -40,
-          "actualPct": 6.61,
+          "actualPct": 6.6,
           "fitPct": -2.55
         },
         {
@@ -2871,18 +2871,18 @@
         },
         {
           "offset": -37,
-          "actualPct": 1.58,
+          "actualPct": 1.57,
           "fitPct": -5.47
         },
         {
           "offset": -36,
           "actualPct": 2.06,
-          "fitPct": -5.5
+          "fitPct": -5.51
         },
         {
           "offset": -35,
           "actualPct": 2.23,
-          "fitPct": -5.18
+          "fitPct": -5.19
         },
         {
           "offset": -34,
@@ -2901,8 +2901,8 @@
         },
         {
           "offset": -31,
-          "actualPct": -2.84,
-          "fitPct": -6.52
+          "actualPct": -2.85,
+          "fitPct": -6.53
         },
         {
           "offset": -30,
@@ -2911,8 +2911,8 @@
         },
         {
           "offset": -29,
-          "actualPct": -1.35,
-          "fitPct": -9.51
+          "actualPct": -1.36,
+          "fitPct": -9.52
         },
         {
           "offset": -28,
@@ -2926,7 +2926,7 @@
         },
         {
           "offset": -26,
-          "actualPct": -10.79,
+          "actualPct": -10.8,
           "fitPct": -11.06
         },
         {
@@ -2956,8 +2956,8 @@
         },
         {
           "offset": -20,
-          "actualPct": -2.73,
-          "fitPct": -7.75
+          "actualPct": -2.74,
+          "fitPct": -7.76
         },
         {
           "offset": -19,
@@ -2971,7 +2971,7 @@
         },
         {
           "offset": -17,
-          "actualPct": -7.17,
+          "actualPct": -7.18,
           "fitPct": -7.42
         },
         {
@@ -2982,11 +2982,11 @@
         {
           "offset": -15,
           "actualPct": -13.35,
-          "fitPct": -7.92
+          "fitPct": -7.91
         },
         {
           "offset": -14,
-          "actualPct": -12.07,
+          "actualPct": -12.08,
           "fitPct": -7.87
         },
         {
@@ -3006,13 +3006,13 @@
         },
         {
           "offset": -10,
-          "actualPct": -20.41,
+          "actualPct": -20.42,
           "fitPct": -2.33
         },
         {
           "offset": -9,
           "actualPct": -25.9,
-          "fitPct": -0.57
+          "fitPct": -0.56
         },
         {
           "offset": -8,
@@ -3036,7 +3036,7 @@
         },
         {
           "offset": -4,
-          "actualPct": -16.68,
+          "actualPct": -16.69,
           "fitPct": 1.26
         },
         {
@@ -3046,174 +3046,174 @@
         },
         {
           "offset": -2,
-          "actualPct": -13.05,
+          "actualPct": -13.06,
           "fitPct": 2.33
         },
         {
           "offset": -1,
           "actualPct": -15.17,
-          "fitPct": 3.35
+          "fitPct": 3.36
         },
         {
           "offset": 0,
-          "actualPct": -13.68,
-          "fitPct": 4.54
+          "actualPct": -13.45,
+          "fitPct": 4.55
         }
       ],
       "projectionWave": [
         {
           "step": 0,
           "dayApprox": 0,
-          "cyclePct": 4.54,
+          "cyclePct": 4.55,
           "deltaCyclePct": 0,
-          "price": 45.21
+          "price": 45.31
         },
         {
           "step": 1,
           "dayApprox": 1,
-          "cyclePct": 5.1,
+          "cyclePct": 5.11,
           "deltaCyclePct": 0.56,
-          "price": 45.44
+          "price": 45.54
         },
         {
           "step": 2,
           "dayApprox": 3,
           "cyclePct": 5.63,
           "deltaCyclePct": 1.09,
-          "price": 45.65
+          "price": 45.76
         },
         {
           "step": 3,
           "dayApprox": 4,
           "cyclePct": 6.1,
           "deltaCyclePct": 1.57,
-          "price": 45.84
+          "price": 45.95
         },
         {
           "step": 4,
           "dayApprox": 6,
           "cyclePct": 6.49,
           "deltaCyclePct": 1.97,
-          "price": 46
+          "price": 46.11
         },
         {
           "step": 5,
           "dayApprox": 7,
           "cyclePct": 6.77,
           "deltaCyclePct": 2.25,
-          "price": 46.11
+          "price": 46.21
         },
         {
           "step": 6,
           "dayApprox": 9,
           "cyclePct": 6.9,
-          "deltaCyclePct": 2.39,
-          "price": 46.15
+          "deltaCyclePct": 2.38,
+          "price": 46.26
         },
         {
           "step": 7,
           "dayApprox": 10,
           "cyclePct": 6.9,
           "deltaCyclePct": 2.38,
-          "price": 46.13
+          "price": 46.24
         },
         {
           "step": 8,
           "dayApprox": 11,
           "cyclePct": 6.8,
           "deltaCyclePct": 2.28,
-          "price": 46.07
+          "price": 46.18
         },
         {
           "step": 9,
           "dayApprox": 13,
-          "cyclePct": 6.67,
+          "cyclePct": 6.68,
           "deltaCyclePct": 2.15,
-          "price": 46
+          "price": 46.1
         },
         {
           "step": 10,
           "dayApprox": 14,
-          "cyclePct": 6.58,
+          "cyclePct": 6.59,
           "deltaCyclePct": 2.06,
-          "price": 45.94
+          "price": 46.05
         },
         {
           "step": 11,
           "dayApprox": 16,
           "cyclePct": 6.56,
           "deltaCyclePct": 2.04,
-          "price": 45.92
+          "price": 46.03
         },
         {
           "step": 12,
           "dayApprox": 17,
           "cyclePct": 6.61,
           "deltaCyclePct": 2.09,
-          "price": 45.93
+          "price": 46.04
         },
         {
           "step": 13,
           "dayApprox": 19,
           "cyclePct": 6.7,
           "deltaCyclePct": 2.18,
-          "price": 45.96
+          "price": 46.07
         },
         {
           "step": 14,
           "dayApprox": 20,
-          "cyclePct": 6.78,
+          "cyclePct": 6.79,
           "deltaCyclePct": 2.26,
-          "price": 45.99
+          "price": 46.1
         },
         {
           "step": 15,
           "dayApprox": 21,
-          "cyclePct": 6.81,
+          "cyclePct": 6.82,
           "deltaCyclePct": 2.3,
-          "price": 46
+          "price": 46.1
         },
         {
           "step": 16,
           "dayApprox": 23,
           "cyclePct": 6.77,
           "deltaCyclePct": 2.25,
-          "price": 45.97
+          "price": 46.08
         },
         {
           "step": 17,
           "dayApprox": 24,
           "cyclePct": 6.64,
           "deltaCyclePct": 2.12,
-          "price": 45.9
+          "price": 46.01
         },
         {
           "step": 18,
           "dayApprox": 26,
-          "cyclePct": 6.44,
+          "cyclePct": 6.45,
           "deltaCyclePct": 1.92,
-          "price": 45.81
+          "price": 45.91
         },
         {
           "step": 19,
           "dayApprox": 27,
-          "cyclePct": 6.2,
+          "cyclePct": 6.21,
           "deltaCyclePct": 1.67,
-          "price": 45.69
+          "price": 45.8
         },
         {
           "step": 20,
           "dayApprox": 29,
           "cyclePct": 5.94,
           "deltaCyclePct": 1.41,
-          "price": 45.57
+          "price": 45.67
         },
         {
           "step": 21,
           "dayApprox": 30,
-          "cyclePct": 5.67,
+          "cyclePct": 5.68,
           "deltaCyclePct": 1.14,
-          "price": 45.44
+          "price": 45.55
         }
       ],
       "nextPeakStep": 6,
@@ -3221,37 +3221,37 @@
       "summary": "Dominant 12.5d Bi-Weekly Macro cycle is ascending (220°, next crest ~4.8d, trough ~11.1d) · SNR 5.6× · Moderate Cycle."
     },
     "horizon7d": {
-      "bear": 41.07,
-      "base": 45.75,
-      "bull": 50.44,
-      "bearPct": -9.01,
-      "expectedPct": 1.36,
-      "bullPct": 11.73
+      "bear": 41.18,
+      "base": 45.88,
+      "bull": 50.58,
+      "bearPct": -9.02,
+      "expectedPct": 1.37,
+      "bullPct": 11.76
     },
     "horizon30d": {
-      "bear": 35.46,
-      "base": 45.07,
-      "bull": 54.47,
-      "bearPct": -21.45,
-      "expectedPct": -0.14,
-      "bullPct": 20.66,
-      "unit30d": -0.014,
-      "score30d": -1,
-      "probHigherPct": 50,
+      "bear": 35.52,
+      "base": 45.16,
+      "bull": 54.6,
+      "bearPct": -21.52,
+      "expectedPct": -0.21,
+      "bullPct": 20.63,
+      "unit30d": -0.021,
+      "score30d": -2,
+      "probHigherPct": 49,
       "agreementPct": 60,
       "agreeCount": 3,
       "hurst": 0.49,
       "hurstLabel": "Balanced",
       "leadLag": {
-        "score": 0.171,
+        "score": 0.166,
         "label": "Lead Signals Balanced",
         "components": {
-          "minersLead": 0.464,
-          "shanghaiLead": -0.214,
+          "minersLead": 0.458,
+          "shanghaiLead": -0.229,
           "backwardationLead": 0.28,
-          "physicalPremLead": 0.276,
+          "physicalPremLead": 0.275,
           "aiDatacenterLead": -0.217,
-          "ratioLead": 0.365
+          "ratioLead": 0.353
         }
       },
       "seasonality": {
@@ -3263,7 +3263,7 @@
       "historicalTwins": {
         "count": 4,
         "matchPct": 95,
-        "avgReturnPct": -9.73,
+        "avgReturnPct": -9.74,
         "upPct": 25,
         "unitTilt": -0.35
       },
@@ -3316,7 +3316,7 @@
             "ampPct": 0.43,
             "powerSharePct": 20,
             "snr": 2.68,
-            "phaseDeg": 18,
+            "phaseDeg": 17,
             "phaseLabel": "Crest / Peaking",
             "direction": "falling",
             "daysToPeak": 7.6,
@@ -3611,49 +3611,49 @@
           },
           {
             "period": 66.9,
-            "powerNorm": 0.845,
+            "powerNorm": 0.846,
             "isPeak": false
           },
           {
             "period": 70.3,
-            "powerNorm": 0.921,
+            "powerNorm": 0.922,
             "isPeak": true
           },
           {
             "period": 73.9,
-            "powerNorm": 0.945,
+            "powerNorm": 0.946,
             "isPeak": true
           },
           {
             "period": 77.6,
-            "powerNorm": 0.921,
+            "powerNorm": 0.922,
             "isPeak": true
           },
           {
             "period": 81.5,
-            "powerNorm": 0.863,
+            "powerNorm": 0.864,
             "isPeak": false
           },
           {
             "period": 85.7,
-            "powerNorm": 0.784,
+            "powerNorm": 0.785,
             "isPeak": false
           },
           {
             "period": 90,
-            "powerNorm": 0.697,
+            "powerNorm": 0.698,
             "isPeak": false
           }
         ],
         "historicalWave": [
           {
             "offset": -44,
-            "actualPct": 7.48,
-            "fitPct": 2.96
+            "actualPct": 7.47,
+            "fitPct": 2.95
           },
           {
             "offset": -43,
-            "actualPct": 5.59,
+            "actualPct": 5.58,
             "fitPct": 1.7
           },
           {
@@ -3663,12 +3663,12 @@
           },
           {
             "offset": -41,
-            "actualPct": 7.28,
+            "actualPct": 7.27,
             "fitPct": -1.09
           },
           {
             "offset": -40,
-            "actualPct": 6.61,
+            "actualPct": 6.6,
             "fitPct": -2.55
           },
           {
@@ -3683,18 +3683,18 @@
           },
           {
             "offset": -37,
-            "actualPct": 1.58,
+            "actualPct": 1.57,
             "fitPct": -5.47
           },
           {
             "offset": -36,
             "actualPct": 2.06,
-            "fitPct": -5.5
+            "fitPct": -5.51
           },
           {
             "offset": -35,
             "actualPct": 2.23,
-            "fitPct": -5.18
+            "fitPct": -5.19
           },
           {
             "offset": -34,
@@ -3713,8 +3713,8 @@
           },
           {
             "offset": -31,
-            "actualPct": -2.84,
-            "fitPct": -6.52
+            "actualPct": -2.85,
+            "fitPct": -6.53
           },
           {
             "offset": -30,
@@ -3723,8 +3723,8 @@
           },
           {
             "offset": -29,
-            "actualPct": -1.35,
-            "fitPct": -9.51
+            "actualPct": -1.36,
+            "fitPct": -9.52
           },
           {
             "offset": -28,
@@ -3738,7 +3738,7 @@
           },
           {
             "offset": -26,
-            "actualPct": -10.79,
+            "actualPct": -10.8,
             "fitPct": -11.06
           },
           {
@@ -3768,8 +3768,8 @@
           },
           {
             "offset": -20,
-            "actualPct": -2.73,
-            "fitPct": -7.75
+            "actualPct": -2.74,
+            "fitPct": -7.76
           },
           {
             "offset": -19,
@@ -3783,7 +3783,7 @@
           },
           {
             "offset": -17,
-            "actualPct": -7.17,
+            "actualPct": -7.18,
             "fitPct": -7.42
           },
           {
@@ -3794,11 +3794,11 @@
           {
             "offset": -15,
             "actualPct": -13.35,
-            "fitPct": -7.92
+            "fitPct": -7.91
           },
           {
             "offset": -14,
-            "actualPct": -12.07,
+            "actualPct": -12.08,
             "fitPct": -7.87
           },
           {
@@ -3818,13 +3818,13 @@
           },
           {
             "offset": -10,
-            "actualPct": -20.41,
+            "actualPct": -20.42,
             "fitPct": -2.33
           },
           {
             "offset": -9,
             "actualPct": -25.9,
-            "fitPct": -0.57
+            "fitPct": -0.56
           },
           {
             "offset": -8,
@@ -3848,7 +3848,7 @@
           },
           {
             "offset": -4,
-            "actualPct": -16.68,
+            "actualPct": -16.69,
             "fitPct": 1.26
           },
           {
@@ -3858,174 +3858,174 @@
           },
           {
             "offset": -2,
-            "actualPct": -13.05,
+            "actualPct": -13.06,
             "fitPct": 2.33
           },
           {
             "offset": -1,
             "actualPct": -15.17,
-            "fitPct": 3.35
+            "fitPct": 3.36
           },
           {
             "offset": 0,
-            "actualPct": -13.68,
-            "fitPct": 4.54
+            "actualPct": -13.45,
+            "fitPct": 4.55
           }
         ],
         "projectionWave": [
           {
             "step": 0,
             "dayApprox": 0,
-            "cyclePct": 4.54,
+            "cyclePct": 4.55,
             "deltaCyclePct": 0,
-            "price": 45.21
+            "price": 45.31
           },
           {
             "step": 1,
             "dayApprox": 1,
-            "cyclePct": 5.1,
+            "cyclePct": 5.11,
             "deltaCyclePct": 0.56,
-            "price": 45.44
+            "price": 45.54
           },
           {
             "step": 2,
             "dayApprox": 3,
             "cyclePct": 5.63,
             "deltaCyclePct": 1.09,
-            "price": 45.65
+            "price": 45.76
           },
           {
             "step": 3,
             "dayApprox": 4,
             "cyclePct": 6.1,
             "deltaCyclePct": 1.57,
-            "price": 45.84
+            "price": 45.95
           },
           {
             "step": 4,
             "dayApprox": 6,
             "cyclePct": 6.49,
             "deltaCyclePct": 1.97,
-            "price": 46
+            "price": 46.11
           },
           {
             "step": 5,
             "dayApprox": 7,
             "cyclePct": 6.77,
             "deltaCyclePct": 2.25,
-            "price": 46.11
+            "price": 46.21
           },
           {
             "step": 6,
             "dayApprox": 9,
             "cyclePct": 6.9,
-            "deltaCyclePct": 2.39,
-            "price": 46.15
+            "deltaCyclePct": 2.38,
+            "price": 46.26
           },
           {
             "step": 7,
             "dayApprox": 10,
             "cyclePct": 6.9,
             "deltaCyclePct": 2.38,
-            "price": 46.13
+            "price": 46.24
           },
           {
             "step": 8,
             "dayApprox": 11,
             "cyclePct": 6.8,
             "deltaCyclePct": 2.28,
-            "price": 46.07
+            "price": 46.18
           },
           {
             "step": 9,
             "dayApprox": 13,
-            "cyclePct": 6.67,
+            "cyclePct": 6.68,
             "deltaCyclePct": 2.15,
-            "price": 46
+            "price": 46.1
           },
           {
             "step": 10,
             "dayApprox": 14,
-            "cyclePct": 6.58,
+            "cyclePct": 6.59,
             "deltaCyclePct": 2.06,
-            "price": 45.94
+            "price": 46.05
           },
           {
             "step": 11,
             "dayApprox": 16,
             "cyclePct": 6.56,
             "deltaCyclePct": 2.04,
-            "price": 45.92
+            "price": 46.03
           },
           {
             "step": 12,
             "dayApprox": 17,
             "cyclePct": 6.61,
             "deltaCyclePct": 2.09,
-            "price": 45.93
+            "price": 46.04
           },
           {
             "step": 13,
             "dayApprox": 19,
             "cyclePct": 6.7,
             "deltaCyclePct": 2.18,
-            "price": 45.96
+            "price": 46.07
           },
           {
             "step": 14,
             "dayApprox": 20,
-            "cyclePct": 6.78,
+            "cyclePct": 6.79,
             "deltaCyclePct": 2.26,
-            "price": 45.99
+            "price": 46.1
           },
           {
             "step": 15,
             "dayApprox": 21,
-            "cyclePct": 6.81,
+            "cyclePct": 6.82,
             "deltaCyclePct": 2.3,
-            "price": 46
+            "price": 46.1
           },
           {
             "step": 16,
             "dayApprox": 23,
             "cyclePct": 6.77,
             "deltaCyclePct": 2.25,
-            "price": 45.97
+            "price": 46.08
           },
           {
             "step": 17,
             "dayApprox": 24,
             "cyclePct": 6.64,
             "deltaCyclePct": 2.12,
-            "price": 45.9
+            "price": 46.01
           },
           {
             "step": 18,
             "dayApprox": 26,
-            "cyclePct": 6.44,
+            "cyclePct": 6.45,
             "deltaCyclePct": 1.92,
-            "price": 45.81
+            "price": 45.91
           },
           {
             "step": 19,
             "dayApprox": 27,
-            "cyclePct": 6.2,
+            "cyclePct": 6.21,
             "deltaCyclePct": 1.67,
-            "price": 45.69
+            "price": 45.8
           },
           {
             "step": 20,
             "dayApprox": 29,
             "cyclePct": 5.94,
             "deltaCyclePct": 1.41,
-            "price": 45.57
+            "price": 45.67
           },
           {
             "step": 21,
             "dayApprox": 30,
-            "cyclePct": 5.67,
+            "cyclePct": 5.68,
             "deltaCyclePct": 1.14,
-            "price": 45.44
+            "price": 45.55
           }
         ],
         "nextPeakStep": 6,
@@ -4036,29 +4036,29 @@
         {
           "day": 7,
           "label": "Day 7",
-          "pct": 0.84,
-          "price": 45.52,
+          "pct": 0.83,
+          "price": 45.64,
           "note": "Near-term flow"
         },
         {
           "day": 14,
           "label": "Day 14",
-          "pct": 0.39,
-          "price": 45.32,
+          "pct": 0.36,
+          "price": 45.42,
           "note": "Mid-month balance"
         },
         {
           "day": 21,
           "label": "Day 21",
-          "pct": 0.04,
-          "price": 45.16,
+          "pct": -0.01,
+          "price": 45.26,
           "note": "Structural macro build"
         },
         {
           "day": 30,
           "label": "Day 30",
-          "pct": -0.14,
-          "price": 45.08,
+          "pct": -0.21,
+          "price": 45.16,
           "note": "Seasonal Tailwind"
         }
       ],
@@ -4072,7 +4072,7 @@
           "label": "Macro & Vaults",
           "weight": 0.418,
           "dir": "up",
-          "score": 28
+          "score": 27
         },
         {
           "id": "leadlag",
@@ -4093,7 +4093,7 @@
           "label": "Seasonal & Twins",
           "weight": 0.145,
           "dir": "up",
-          "score": 10
+          "score": 9
         },
         {
           "id": "spectral",
@@ -4105,11 +4105,11 @@
       ]
     },
     "jumpParams": {
-      "diffVol": 0.03388,
+      "diffVol": 0.03393,
       "lambda": 0.3,
-      "jumpMean": 0.00855,
+      "jumpMean": 0.00857,
       "jumpSigma": 0.0836,
-      "dailyDrift": 0.00186,
+      "dailyDrift": 0.00187,
       "expectedJumpsPerMonth": 6.3,
       "skewRegime": "Right-Tail Squeeze Skew",
       "exhaustionRisk": false,
@@ -4118,15 +4118,15 @@
     "jumpDiffusion7d": {
       "paths": 1500,
       "tradingDays": 5,
-      "spot": 45.14,
-      "p10": 37.04,
-      "p25": 40.66,
-      "p50": 44.85,
-      "p75": 49.18,
-      "p90": 54.13,
-      "p10Pct": -17.94,
-      "p50Pct": -0.64,
-      "p90Pct": 19.92,
+      "spot": 45.26,
+      "p10": 37.13,
+      "p25": 40.77,
+      "p50": 44.98,
+      "p75": 49.31,
+      "p90": 54.28,
+      "p10Pct": -17.96,
+      "p50Pct": -0.62,
+      "p90Pct": 19.93,
       "probFinishHigherPct": 48,
       "probTouchUp5Pct": 46,
       "probTouchDown5Pct": 53,
@@ -4140,197 +4140,197 @@
         "downside": {
           "target": 40,
           "direction": "below",
-          "touchPct": 29,
+          "touchPct": 28,
           "finishPct": 22
         }
       },
       "curves": {
         "p10": [
-          45.14,
-          40.67,
-          39.6,
-          38.61,
-          37.98,
-          37.04
+          45.26,
+          40.77,
+          39.71,
+          38.72,
+          38.08,
+          37.13
         ],
         "p25": [
-          45.14,
-          42.65,
-          41.94,
-          41.7,
-          41.06,
-          40.66
+          45.26,
+          42.76,
+          42.05,
+          41.8,
+          41.17,
+          40.77
         ],
         "p50": [
-          45.14,
-          44.73,
-          44.67,
-          44.81,
-          44.72,
-          44.85
+          45.26,
+          44.85,
+          44.79,
+          44.93,
+          44.83,
+          44.98
         ],
         "p75": [
-          45.14,
-          47.2,
-          47.94,
-          48.37,
-          48.99,
-          49.18
+          45.26,
+          47.32,
+          48.07,
+          48.5,
+          49.13,
+          49.31
         ],
         "p90": [
-          45.14,
-          50.27,
-          51.76,
-          52.42,
-          53.55,
-          54.13
+          45.26,
+          50.41,
+          51.9,
+          52.57,
+          53.7,
+          54.28
         ]
       },
       "samplePaths": [
         [
-          45.14,
-          51.04,
-          49.82,
-          49.48,
-          49.03,
-          46.31
+          45.26,
+          51.17,
+          49.95,
+          49.61,
+          49.16,
+          46.42
         ],
         [
-          45.14,
-          39.51,
-          40.18,
-          37.68,
-          36.58,
-          36.73
+          45.26,
+          39.61,
+          40.28,
+          37.78,
+          36.67,
+          36.83
         ],
         [
-          45.14,
-          52.59,
-          53.19,
-          50.27,
-          50.97,
-          62.8
+          45.26,
+          52.74,
+          53.34,
+          50.4,
+          51.1,
+          62.98
         ],
         [
-          45.14,
-          44.7,
-          45.97,
-          46.2,
-          46.16,
-          46.11
+          45.26,
+          44.82,
+          46.09,
+          46.32,
+          46.29,
+          46.24
         ],
         [
-          45.14,
-          38.14,
-          38.96,
-          37.31,
-          38.2,
-          37.65
+          45.26,
+          38.25,
+          39.07,
+          37.41,
+          38.31,
+          37.75
         ],
         [
-          45.14,
-          45.46,
-          44.87,
-          45.18,
-          45.59,
-          43.99
-        ],
-        [
-          45.14,
-          43.34,
-          43.01,
-          43.58,
-          40.17,
-          39.41
-        ],
-        [
-          45.14,
-          46.55,
-          45.78,
-          44.67,
-          43.79,
-          43.78
-        ],
-        [
-          45.14,
-          48.87,
-          47.75,
-          47.88,
-          48.43,
-          47.41
-        ],
-        [
-          45.14,
-          49.3,
-          47.44,
-          49.14,
-          49.27,
-          50.46
-        ],
-        [
-          45.14,
+          45.26,
           45.58,
-          44,
-          42.63,
-          40.85,
-          40.42
+          44.99,
+          45.3,
+          45.71,
+          44.1
         ],
         [
-          45.14,
-          40.67,
-          37.65,
-          38.74,
-          39.82,
-          39.55
+          45.26,
+          43.45,
+          43.12,
+          43.7,
+          40.28,
+          39.51
         ],
         [
-          45.14,
-          38.06,
-          40.34,
-          41.95,
-          41.87,
-          39.66
+          45.26,
+          46.67,
+          45.9,
+          44.79,
+          43.9,
+          43.89
         ],
         [
-          45.14,
-          43.52,
-          45.47,
-          47.43,
-          46.62,
-          47.43
+          45.26,
+          49.01,
+          47.88,
+          48.02,
+          48.57,
+          47.54
         ],
         [
-          45.14,
-          54.26,
-          53.42,
-          49.78,
-          51.7,
-          55.82
+          45.26,
+          49.43,
+          47.57,
+          49.27,
+          49.41,
+          50.6
         ],
         [
-          45.14,
-          53.6,
-          57.73,
-          56.32,
-          55.11,
-          60.06
+          45.26,
+          45.71,
+          44.12,
+          42.74,
+          40.96,
+          40.52
+        ],
+        [
+          45.26,
+          40.78,
+          37.74,
+          38.83,
+          39.92,
+          39.65
+        ],
+        [
+          45.26,
+          38.16,
+          40.45,
+          42.07,
+          41.98,
+          39.76
+        ],
+        [
+          45.26,
+          43.63,
+          45.6,
+          47.56,
+          46.74,
+          47.56
+        ],
+        [
+          45.26,
+          54.4,
+          53.57,
+          49.91,
+          51.84,
+          55.97
+        ],
+        [
+          45.26,
+          53.75,
+          57.9,
+          56.48,
+          55.26,
+          60.23
         ]
       ]
     },
     "jumpDiffusion30d": {
       "paths": 1500,
       "tradingDays": 21,
-      "spot": 45.14,
-      "p10": 30.46,
-      "p25": 35.84,
-      "p50": 43.6,
-      "p75": 52.31,
-      "p90": 62.16,
-      "p10Pct": -32.52,
-      "p50Pct": -3.41,
-      "p90Pct": 37.7,
+      "spot": 45.26,
+      "p10": 30.5,
+      "p25": 35.89,
+      "p50": 43.67,
+      "p75": 52.39,
+      "p90": 62.28,
+      "p10Pct": -32.61,
+      "p50Pct": -3.51,
+      "p90Pct": 37.6,
       "probFinishHigherPct": 45,
-      "probTouchUp5Pct": 70,
+      "probTouchUp5Pct": 69,
       "probTouchDown5Pct": 77,
       "milestones": {
         "upside": {
@@ -4348,510 +4348,510 @@
       },
       "curves": {
         "p10": [
-          45.14,
-          40.61,
-          39.48,
-          38.89,
-          38.07,
-          37.66,
-          36.88,
-          36.07,
-          35.73,
-          35.37,
-          35.13,
-          34.63,
-          33.69,
-          33.1,
-          32.85,
-          32.33,
-          31.58,
-          31.5,
-          31.34,
-          31.01,
-          30.6,
-          30.46
+          45.26,
+          40.72,
+          39.57,
+          38.98,
+          38.16,
+          37.75,
+          36.97,
+          36.15,
+          35.8,
+          35.45,
+          35.2,
+          34.7,
+          33.75,
+          33.17,
+          32.91,
+          32.39,
+          31.62,
+          31.54,
+          31.38,
+          31.05,
+          30.64,
+          30.5
         ],
         "p25": [
-          45.14,
-          42.74,
-          41.99,
-          41.63,
-          41.24,
-          40.74,
-          40.48,
-          40.29,
-          40.02,
-          39.5,
-          39.22,
-          38.89,
-          38.24,
-          38.1,
-          37.78,
-          37.44,
-          37.03,
-          36.7,
-          36.27,
-          36.35,
-          36.26,
-          35.84
+          45.26,
+          42.86,
+          42.1,
+          41.74,
+          41.34,
+          40.84,
+          40.58,
+          40.38,
+          40.11,
+          39.58,
+          39.31,
+          38.98,
+          38.32,
+          38.17,
+          37.85,
+          37.51,
+          37.09,
+          36.75,
+          36.33,
+          36.41,
+          36.32,
+          35.89
         ],
         "p50": [
-          45.14,
-          44.76,
-          44.67,
-          44.69,
-          44.61,
-          44.74,
+          45.26,
+          44.88,
+          44.78,
           44.8,
-          44.71,
-          44.46,
-          44.37,
-          44.43,
-          44.33,
-          44.04,
-          44.18,
-          44.35,
-          44.23,
-          44.06,
-          44.03,
-          43.88,
-          43.87,
-          43.75,
-          43.6
+          44.72,
+          44.85,
+          44.9,
+          44.81,
+          44.55,
+          44.48,
+          44.53,
+          44.41,
+          44.12,
+          44.26,
+          44.44,
+          44.32,
+          44.14,
+          44.1,
+          43.95,
+          43.92,
+          43.82,
+          43.67
         ],
         "p75": [
-          45.14,
-          47.14,
-          47.68,
-          48.11,
-          48.42,
-          48.78,
-          49.25,
-          49.42,
-          49.79,
-          49.98,
-          50.55,
-          50.68,
-          50.47,
-          50.68,
-          51.06,
+          45.26,
+          47.26,
+          47.81,
+          48.24,
+          48.54,
+          48.9,
+          49.36,
+          49.54,
+          49.91,
+          50.09,
+          50.66,
+          50.79,
+          50.59,
+          50.79,
+          51.17,
+          51.62,
+          51.6,
           51.5,
-          51.5,
-          51.4,
-          51.69,
-          51.64,
-          52.47,
-          52.31
+          51.78,
+          51.73,
+          52.57,
+          52.39
         ],
         "p90": [
-          45.14,
-          49.73,
-          50.93,
-          52.09,
-          52.57,
-          53.59,
-          54.18,
-          54.94,
-          55.84,
-          55.72,
-          56.14,
-          56.95,
-          57.61,
+          45.26,
+          49.86,
+          51.07,
+          52.23,
+          52.7,
+          53.73,
+          54.33,
+          55.09,
+          55.96,
+          55.86,
+          56.26,
+          57.08,
+          57.73,
+          58.74,
           58.61,
-          58.5,
-          59.42,
-          60.14,
-          60.96,
-          60.99,
-          61.77,
-          61.5,
-          62.16
+          59.54,
+          60.25,
+          61.06,
+          61.1,
+          61.85,
+          61.6,
+          62.28
         ]
       },
       "samplePaths": [
         [
-          45.14,
-          45.86,
-          44.89,
-          46.38,
-          46.64,
-          51.54,
-          47.11,
-          48.66,
-          50.99,
-          49.25,
-          48,
-          48.33,
-          50.23,
-          53.92,
-          50.98,
-          51.2,
-          50.72,
-          42.23,
-          38.79,
-          42.23,
-          43.13,
-          42.55
-        ],
-        [
-          45.14,
-          40.69,
-          40.81,
-          40.8,
-          41.27,
-          41.57,
-          39.89,
-          40.7,
-          40.28,
-          40.57,
-          42.87,
-          41.68,
-          37.23,
-          34.88,
-          33.29,
-          35.06,
-          36,
-          32.33,
-          31.96,
-          33.54,
-          32.05,
-          33.36
-        ],
-        [
-          45.14,
-          46.47,
-          44.41,
-          45.62,
-          47.12,
-          48.52,
-          50.16,
-          48.46,
-          49.56,
-          51.03,
-          53.72,
-          53.06,
-          48.46,
-          49.98,
-          49.45,
-          50.24,
-          51.8,
-          51.25,
-          45.63,
-          45.63,
-          45.59,
-          51.26
-        ],
-        [
-          45.14,
-          52.47,
-          48.59,
-          53.1,
-          53.43,
-          52.26,
-          49.37,
-          51.83,
-          49.92,
-          49.64,
-          53.52,
-          54.94,
-          53.81,
-          47.17,
-          46.11,
-          43.89,
-          42.67,
-          41.78,
-          37,
-          35.24,
-          34.9,
-          35.37
-        ],
-        [
-          45.14,
-          43.5,
-          49.53,
-          54.54,
-          56.48,
-          54.68,
-          56.95,
-          59.71,
-          60.65,
-          61.98,
-          62.66,
-          61.08,
-          59.64,
-          57.12,
-          56.72,
-          62.12,
-          59.91,
-          60.9,
-          63.41,
-          64.9,
-          61.48,
-          59.29
-        ],
-        [
-          45.14,
-          45.41,
-          43.68,
-          48.17,
-          48.97,
-          49.71,
-          53.81,
-          54.26,
-          64,
-          60.55,
-          58.67,
-          56.75,
-          52.12,
-          53.88,
-          54.95,
-          56.49,
-          70.05,
-          71.51,
-          68.93,
-          63.45,
-          63.33,
-          70.44
-        ],
-        [
-          45.14,
-          44.56,
-          39.53,
-          41.55,
-          42.46,
-          47.08,
-          51.04,
-          44.76,
-          42.13,
-          40.81,
-          42.09,
-          40.85,
-          41.34,
-          40.89,
-          40.1,
-          38.47,
-          39.75,
-          39.99,
-          40.84,
-          40.77,
-          40.98,
-          48.95
-        ],
-        [
-          45.14,
+          45.26,
           45.98,
-          49.66,
-          48.27,
-          46.98,
+          45.01,
+          46.5,
+          46.76,
+          51.66,
           47.22,
-          44.96,
-          41.25,
-          38.85,
-          37.78,
-          38.35,
-          39.47,
-          39.56,
-          39.61,
-          37.7,
-          39.44,
-          40.27,
-          46.38,
-          44.73,
-          45.08,
-          48.85,
-          50.55
-        ],
-        [
-          45.14,
-          56.15,
-          57.94,
-          56.57,
-          55.91,
-          51.16,
-          52.45,
-          51.95,
-          49.53,
-          48.47,
-          56.11,
-          61.01,
-          54.54,
-          57.1,
-          58.26,
-          56.77,
-          59.75,
-          49.83,
-          49.87,
-          51.17,
-          46.57,
-          45.29
-        ],
-        [
-          45.14,
-          45.39,
-          43.32,
-          43.32,
-          42.52,
-          39.55,
-          41.74,
-          43.51,
-          42.16,
-          37.59,
-          40.84,
-          43.45,
-          44.37,
-          43.86,
-          44.43,
-          48.51,
-          48.74,
-          55.96,
-          55.3,
-          49.38,
-          49.11,
-          49.72
-        ],
-        [
-          45.14,
-          41.73,
-          42.35,
-          44.03,
-          43.37,
-          45.42,
-          49.74,
-          49.92,
-          44.63,
-          39.9,
-          40.39,
-          41.53,
-          40.79,
-          40.42,
-          43.9,
-          44.08,
-          45.02,
-          41.84,
-          40.62,
-          36.83,
-          37.51,
-          40.09
-        ],
-        [
-          45.14,
-          48,
-          47.46,
-          47.33,
-          47.01,
-          48.18,
-          45.86,
-          44.56,
-          42.32,
-          43.43,
-          43.07,
-          43.44,
-          40.61,
-          42.83,
-          45.54,
-          45.25,
-          44.41,
-          51.01,
-          49.4,
-          47.22,
-          46.79,
-          46.16
-        ],
-        [
-          45.14,
-          43.37,
-          42.88,
-          46.7,
-          44.28,
-          44.31,
-          47.4,
-          47.17,
-          46.53,
-          46.86,
-          47.35,
-          40.18,
-          37.61,
-          38.74,
-          38.34,
-          40.49,
-          39.11,
-          34.08,
-          35.49,
-          37.9,
-          38,
-          32.34
-        ],
-        [
-          45.14,
-          47.35,
-          46,
-          47.3,
-          46.44,
-          49.79,
-          52.82,
-          52.91,
-          49.92,
-          47.38,
-          39.94,
-          38.65,
-          36.27,
-          35.8,
-          32.98,
-          32.25,
-          34,
-          34.95,
-          31.17,
-          30.6,
-          32.22,
-          32.88
-        ],
-        [
-          45.14,
-          45.51,
-          45.38,
-          45.81,
-          46.99,
-          49.2,
-          47.3,
-          43.17,
-          43.76,
-          45.6,
-          46.31,
-          46.84,
-          47.19,
-          46.34,
-          46.4,
-          44.26,
-          46.94,
-          43.99,
-          41.89,
+          48.77,
+          51.1,
+          49.35,
+          48.09,
+          48.43,
+          50.33,
+          54.03,
+          51.08,
+          51.3,
+          50.81,
+          42.3,
+          38.84,
+          42.29,
           43.19,
-          42.78,
-          41.67
+          42.6
         ],
         [
-          45.14,
-          44.79,
-          45.29,
-          41.31,
-          40.4,
-          40.38,
+          45.26,
+          40.79,
+          40.91,
+          40.9,
           41.37,
-          40.81,
-          45.83,
-          45.58,
-          47.2,
-          48.71,
-          41.96,
-          40.36,
-          39.95,
-          41.14,
-          45.52,
-          44.38,
-          44.35,
+          41.67,
+          39.98,
+          40.8,
+          40.37,
+          40.67,
+          42.97,
+          41.78,
+          37.32,
+          34.95,
+          33.35,
+          35.13,
+          36.07,
+          32.39,
+          32.02,
+          33.6,
+          32.11,
+          33.42
+        ],
+        [
+          45.26,
+          46.59,
+          44.53,
+          45.75,
+          47.24,
+          48.65,
+          50.29,
+          48.58,
+          49.69,
+          51.16,
+          53.86,
+          53.2,
+          48.58,
+          50.1,
+          49.56,
+          50.34,
+          51.91,
+          51.36,
+          45.72,
+          45.71,
+          45.67,
+          51.34
+        ],
+        [
+          45.26,
+          52.6,
+          48.7,
+          53.22,
+          53.55,
+          52.37,
+          49.47,
+          51.94,
+          50.02,
+          49.72,
+          53.61,
+          55.03,
+          53.89,
+          47.23,
+          46.17,
+          43.95,
+          42.72,
+          41.82,
+          37.03,
+          35.27,
+          34.92,
+          35.39
+        ],
+        [
+          45.26,
+          43.61,
+          49.65,
+          54.67,
+          56.62,
+          54.81,
+          57.09,
+          59.85,
+          60.79,
+          62.13,
+          62.81,
+          61.22,
+          59.78,
+          57.25,
+          56.84,
+          62.25,
+          60.03,
+          61.02,
+          63.54,
+          65.03,
+          61.59,
+          59.38
+        ],
+        [
+          45.26,
+          45.53,
           43.79,
-          42.13,
-          42.57
+          48.29,
+          49.1,
+          49.84,
+          53.94,
+          54.4,
+          64.15,
+          60.69,
+          58.8,
+          56.88,
+          52.23,
+          53.99,
+          55.06,
+          56.61,
+          70.19,
+          71.65,
+          69.06,
+          63.55,
+          63.43,
+          70.56
+        ],
+        [
+          45.26,
+          44.68,
+          39.64,
+          41.65,
+          42.57,
+          47.21,
+          51.18,
+          44.87,
+          42.23,
+          40.91,
+          42.19,
+          40.94,
+          41.43,
+          40.98,
+          40.18,
+          38.55,
+          39.84,
+          40.07,
+          40.92,
+          40.85,
+          41.06,
+          49.04
+        ],
+        [
+          45.26,
+          46.1,
+          49.8,
+          48.4,
+          47.1,
+          47.34,
+          45.08,
+          41.35,
+          38.94,
+          37.87,
+          38.43,
+          39.55,
+          39.65,
+          39.7,
+          37.78,
+          39.52,
+          40.35,
+          46.48,
+          44.82,
+          45.17,
+          48.94,
+          50.65
+        ],
+        [
+          45.26,
+          56.3,
+          58.09,
+          56.71,
+          56.05,
+          51.28,
+          52.57,
+          52.07,
+          49.64,
+          48.58,
+          56.23,
+          61.14,
+          54.64,
+          57.2,
+          58.35,
+          56.86,
+          59.85,
+          49.9,
+          49.94,
+          51.24,
+          46.63,
+          45.34
+        ],
+        [
+          45.26,
+          45.51,
+          43.43,
+          43.43,
+          42.62,
+          39.64,
+          41.84,
+          43.61,
+          42.26,
+          37.67,
+          40.93,
+          43.54,
+          44.45,
+          43.94,
+          44.52,
+          48.61,
+          48.83,
+          56.06,
+          55.4,
+          49.46,
+          49.19,
+          49.79
+        ],
+        [
+          45.26,
+          41.84,
+          42.46,
+          44.14,
+          43.48,
+          45.54,
+          49.86,
+          50.04,
+          44.73,
+          39.99,
+          40.48,
+          41.62,
+          40.87,
+          40.51,
+          43.99,
+          44.18,
+          45.12,
+          41.93,
+          40.7,
+          36.9,
+          37.58,
+          40.16
+        ],
+        [
+          45.26,
+          48.12,
+          47.58,
+          47.45,
+          47.13,
+          48.3,
+          45.98,
+          44.67,
+          42.42,
+          43.53,
+          43.17,
+          43.54,
+          40.7,
+          42.92,
+          45.64,
+          45.35,
+          44.51,
+          51.12,
+          49.5,
+          47.31,
+          46.88,
+          46.25
+        ],
+        [
+          45.26,
+          43.48,
+          42.99,
+          46.82,
+          44.39,
+          44.42,
+          47.52,
+          47.28,
+          46.64,
+          46.97,
+          47.46,
+          40.27,
+          37.69,
+          38.82,
+          38.42,
+          40.57,
+          39.19,
+          34.14,
+          35.56,
+          37.97,
+          38.06,
+          32.38
+        ],
+        [
+          45.26,
+          47.47,
+          46.12,
+          47.42,
+          46.55,
+          49.92,
+          52.95,
+          53.03,
+          50.03,
+          47.48,
+          40.01,
+          38.72,
+          36.34,
+          35.86,
+          33.03,
+          32.29,
+          34.05,
+          35,
+          31.21,
+          30.63,
+          32.26,
+          32.91
+        ],
+        [
+          45.26,
+          45.63,
+          45.5,
+          45.93,
+          47.11,
+          49.33,
+          47.42,
+          43.27,
+          43.86,
+          45.72,
+          46.42,
+          46.95,
+          47.31,
+          46.45,
+          46.51,
+          44.36,
+          47.04,
+          44.08,
+          41.97,
+          43.27,
+          42.86,
+          41.75
+        ],
+        [
+          45.26,
+          44.9,
+          45.4,
+          41.4,
+          40.48,
+          40.46,
+          41.45,
+          40.89,
+          45.92,
+          45.66,
+          47.28,
+          48.8,
+          42.03,
+          40.43,
+          40.01,
+          41.2,
+          45.59,
+          44.44,
+          44.41,
+          43.86,
+          42.19,
+          42.62
         ]
       ]
     }
@@ -4865,11 +4865,11 @@
       "key": "neutral",
       "isBackwardation": false,
       "components": {
-        "ratesUsd": -0.604,
-        "shanghaiSge": -0.001,
-        "centralBanksInflation": 0.48,
-        "miners": 0.556,
-        "trend": -0.359,
+        "ratesUsd": -0.63,
+        "shanghaiSge": 0.007,
+        "centralBanksInflation": 0.476,
+        "miners": 0.564,
+        "trend": -0.37,
         "comexPts": 5.1,
         "basisPts": 0,
         "cotPts": 21.8,
@@ -4884,11 +4884,11 @@
       "key": "squeeze",
       "isBackwardation": false,
       "components": {
-        "ratesUsd": -0.619,
-        "shanghaiSge": -0.089,
+        "ratesUsd": -0.621,
+        "shanghaiSge": -0.094,
         "centralBanksInflation": 0.504,
-        "miners": 0.464,
-        "trend": -1,
+        "miners": 0.458,
+        "trend": -0.996,
         "comexPts": 23.1,
         "basisPts": 7.5,
         "cotPts": 24,
@@ -4913,7 +4913,7 @@
       "tf": "1d",
       "gaps": [
         {
-          "idx": 67,
+          "idx": 56,
           "t": 1796684400000,
           "prevT": 1796680500000,
           "dir": "down",
@@ -4927,19 +4927,19 @@
           "zoneHigh": 45.45,
           "fillPct": 100,
           "isFilled": true,
-          "filledAtIdx": 67,
-          "holdingBeyond": true,
+          "filledAtIdx": 56,
+          "holdingBeyond": false,
           "ageDays": 0.8,
           "freshness": 0,
           "isBreakawayAged": false,
-          "moveToFillUsd": 0.31,
-          "moveToFillPct": 0.69,
+          "moveToFillUsd": 0.19,
+          "moveToFillPct": 0.42,
           "signal": 0,
           "predictionBoost": 0
         }
       ],
       "primary": {
-        "idx": 67,
+        "idx": 56,
         "t": 1796684400000,
         "prevT": 1796680500000,
         "dir": "down",
@@ -4953,13 +4953,13 @@
         "zoneHigh": 45.45,
         "fillPct": 100,
         "isFilled": true,
-        "filledAtIdx": 67,
-        "holdingBeyond": true,
+        "filledAtIdx": 56,
+        "holdingBeyond": false,
         "ageDays": 0.8,
         "freshness": 0,
         "isBreakawayAged": false,
-        "moveToFillUsd": 0.31,
-        "moveToFillPct": 0.69,
+        "moveToFillUsd": 0.19,
+        "moveToFillPct": 0.42,
         "signal": 0,
         "predictionBoost": 0
       },
@@ -4974,8 +4974,8 @@
     "overallStatus": "Silver Physical Squeeze ↑",
     "gold": {
       "metal": "gold",
-      "spot": 3776.47,
-      "meltPerGram": 121.42,
+      "spot": 3775.84,
+      "meltPerGram": 121.4,
       "compositePremPct": 3.8,
       "normalRangeLabel": "2–5%",
       "status": "Normal Retail Spread",
@@ -4992,11 +4992,11 @@
           "id": "gold_eagle",
           "name": "1 oz Gold Eagle",
           "oz": 1,
-          "meltPrice": 3776.47,
-          "streetPrice": 3950.86,
-          "premiumUsd": 174.39,
+          "meltPrice": 3775.84,
+          "streetPrice": 3950.29,
+          "premiumUsd": 174.45,
           "premiumPct": 4.62,
-          "buybackPrice": 3708.49,
+          "buybackPrice": 3707.87,
           "buybackVsSpotPct": -1.8,
           "buybackAboveSpot": false,
           "isUserQuote": false
@@ -5005,11 +5005,11 @@
           "id": "gold_buffalo",
           "name": "1 oz Gold Buffalo",
           "oz": 1,
-          "meltPrice": 3776.47,
-          "streetPrice": 3970.36,
-          "premiumUsd": 193.89,
-          "premiumPct": 5.13,
-          "buybackPrice": 3716.05,
+          "meltPrice": 3775.84,
+          "streetPrice": 3969.8,
+          "premiumUsd": 193.96,
+          "premiumPct": 5.14,
+          "buybackPrice": 3715.43,
           "buybackVsSpotPct": -1.6,
           "buybackAboveSpot": false,
           "isUserQuote": false
@@ -5018,11 +5018,11 @@
           "id": "gold_bar_1oz",
           "name": "1 oz Gold Bar",
           "oz": 1,
-          "meltPrice": 3776.47,
-          "streetPrice": 3874.04,
-          "premiumUsd": 97.57,
+          "meltPrice": 3775.84,
+          "streetPrice": 3873.44,
+          "premiumUsd": 97.6,
           "premiumPct": 2.58,
-          "buybackPrice": 3723.6,
+          "buybackPrice": 3722.98,
           "buybackVsSpotPct": -1.4,
           "buybackAboveSpot": false,
           "isUserQuote": false
@@ -5031,9 +5031,9 @@
     },
     "silver": {
       "metal": "silver",
-      "spot": 45.14,
-      "meltPerGram": 1.45,
-      "compositePremPct": 15.71,
+      "spot": 45.26,
+      "meltPerGram": 1.46,
+      "compositePremPct": 15.65,
       "normalRangeLabel": "8–15%",
       "status": "Elevated Retail Demand ↑",
       "tone": "bullish",
@@ -5041,19 +5041,19 @@
       "hasUserOverride": false,
       "barSavingsPct": 7.8,
       "buybackAboveSpot": false,
-      "signal": 0.276,
-      "predictionBoost": 0.0387,
-      "advice": "Physical premiums (19.43% on 1 oz Silver Eagle) are running above normal 8–15% — rising retail buying adds bullish support. 1 oz Generic Round (10.13%) saves ~7.8% in markup.",
+      "signal": 0.275,
+      "predictionBoost": 0.0385,
+      "advice": "Physical premiums (19.35% on 1 oz Silver Eagle) are running above normal 8–15% — rising retail buying adds bullish support. 1 oz Generic Round (10.09%) saves ~7.8% in markup.",
       "products": [
         {
           "id": "silver_eagle",
           "name": "1 oz Silver Eagle",
           "oz": 1,
-          "meltPrice": 45.14,
-          "streetPrice": 53.91,
-          "premiumUsd": 8.77,
-          "premiumPct": 19.43,
-          "buybackPrice": 42.66,
+          "meltPrice": 45.26,
+          "streetPrice": 54.02,
+          "premiumUsd": 8.76,
+          "premiumPct": 19.35,
+          "buybackPrice": 42.77,
           "buybackVsSpotPct": -5.5,
           "buybackAboveSpot": false,
           "isUserQuote": false
@@ -5062,11 +5062,11 @@
           "id": "silver_bar_10oz",
           "name": "10 oz Silver Bar",
           "oz": 10,
-          "meltPrice": 451.4,
-          "streetPrice": 501.62,
-          "premiumUsd": 50.22,
-          "premiumPct": 11.12,
-          "buybackPrice": 429.73,
+          "meltPrice": 452.6,
+          "streetPrice": 502.75,
+          "premiumUsd": 50.15,
+          "premiumPct": 11.08,
+          "buybackPrice": 430.88,
           "buybackVsSpotPct": -4.8,
           "buybackAboveSpot": false,
           "isUserQuote": false
@@ -5075,11 +5075,11 @@
           "id": "silver_round_1oz",
           "name": "1 oz Generic Round",
           "oz": 1,
-          "meltPrice": 45.14,
-          "streetPrice": 49.71,
+          "meltPrice": 45.26,
+          "streetPrice": 49.83,
           "premiumUsd": 4.57,
-          "premiumPct": 10.13,
-          "buybackPrice": 42.88,
+          "premiumPct": 10.09,
+          "buybackPrice": 43,
           "buybackVsSpotPct": -5,
           "buybackAboveSpot": false,
           "isUserQuote": false
@@ -5093,11 +5093,11 @@
       "sessionFlow": {
         "asiaPct": 0.03,
         "londonPct": -0.25,
-        "nyPct": 0.64,
-        "eastMinusWestPct": -0.87,
+        "nyPct": 0.62,
+        "eastMinusWestPct": -0.84,
         "regime": "NY Paper Chase / Asia Selling ↓",
-        "signal": -0.642,
-        "note": "NY futures chased higher (+0.64%) while Asia/London sold into strength (-0.23%) — rally prone to fade."
+        "signal": -0.623,
+        "note": "NY futures chased higher (+0.62%) while Asia/London sold into strength (-0.23%) — rally prone to fade."
       },
       "currencyBreadth": {
         "nearHighCount": 16,
@@ -5109,24 +5109,24 @@
         "signal": 0.67
       },
       "springCoiling": {
-        "coilingScore": 51,
-        "volRatio": 0.66,
+        "coilingScore": 52,
+        "volRatio": 0.65,
         "breakoutEnergyMult": 1,
         "regime": "Normal Range Energy",
-        "note": "Short-term swings are 0.66× normal — balanced energy."
+        "note": "Short-term swings are 0.65× normal — balanced energy."
       },
       "liquidityCompass": {
         "regime": "Balanced Cross-Asset Flow",
-        "goldOilRatio": 46.6,
-        "cu5d": 1.35,
-        "pt5d": 2.68,
-        "signal": 0.169,
-        "note": "Gold/Oil 46.6:1 (miner energy margin) · Copper +1.4% · Platinum +2.7%"
+        "goldOilRatio": 46.4,
+        "cu5d": 1.31,
+        "pt5d": 2.67,
+        "signal": 0.165,
+        "note": "Gold/Oil 46.4:1 (miner energy margin) · Copper +1.3% · Platinum +2.7%"
       },
       "crowdingBrake": {
         "crowdingScore": 48,
         "newsBullPct": 83,
-        "bullHeadlines": 68,
+        "bullHeadlines": 69,
         "bearHeadlines": 14,
         "regime": "Healthy Positioning",
         "contrarianNudge": 0,
@@ -5134,14 +5134,14 @@
       },
       "opexMagnet": {
         "magnetStrike": 3800,
-        "distToMagnetPct": 0.62,
+        "distToMagnetPct": 0.64,
         "daysToOpex": -13,
         "phase": "Open Trend Window",
         "pinStrength": 0,
         "signal": 0,
         "note": "Nearest major round strike: $3,800 (13d post-OpEx)."
       },
-      "netBoost": 0.0062,
+      "netBoost": 0.0069,
       "netPts": 1
     },
     "silver": {
@@ -5149,40 +5149,40 @@
       "sessionFlow": {
         "asiaPct": 1,
         "londonPct": -0.63,
-        "nyPct": 0.13,
-        "eastMinusWestPct": 0.25,
-        "regime": "Balanced Global Flow",
-        "signal": 0.043,
-        "note": "Asia +1.00% · London −0.63% · NY +0.13%"
+        "nyPct": 0.64,
+        "eastMinusWestPct": -0.26,
+        "regime": "Synchronized Global Buying ↑",
+        "signal": 0.277,
+        "note": "Asia, London & NY are all bidding higher together — clean global trend confirmation."
       },
       "currencyBreadth": {
         "nearHighCount": 16,
         "totalCurrencies": 16,
         "breadthPct": 100,
-        "usdPctOfHigh": 98.1,
+        "usdPctOfHigh": 98.4,
         "stealthBull": true,
         "regime": "Stealth Global Breakout ↑",
         "signal": 0.75
       },
       "springCoiling": {
-        "coilingScore": 55,
-        "volRatio": 0.73,
+        "coilingScore": 54,
+        "volRatio": 0.74,
         "breakoutEnergyMult": 1.12,
         "regime": "Tightening Coil · Watch Breakout",
-        "note": "Price range is narrowing (0.73× baseline) — energy storing up for next leg."
+        "note": "Price range is narrowing (0.74× baseline) — energy storing up for next leg."
       },
       "liquidityCompass": {
         "regime": "Balanced Cross-Asset Flow",
-        "goldOilRatio": 46.6,
-        "cu5d": 1.35,
-        "pt5d": 2.68,
-        "signal": 0.196,
-        "note": "Gold/Oil 46.6:1 (miner energy margin) · Copper +1.4% · Platinum +2.7%"
+        "goldOilRatio": 46.4,
+        "cu5d": 1.31,
+        "pt5d": 2.67,
+        "signal": 0.192,
+        "note": "Gold/Oil 46.4:1 (miner energy margin) · Copper +1.3% · Platinum +2.7%"
       },
       "crowdingBrake": {
         "crowdingScore": 45,
         "newsBullPct": 83,
-        "bullHeadlines": 68,
+        "bullHeadlines": 69,
         "bearHeadlines": 14,
         "regime": "Healthy Positioning",
         "contrarianNudge": 0,
@@ -5190,15 +5190,15 @@
       },
       "opexMagnet": {
         "magnetStrike": 45,
-        "distToMagnetPct": -0.31,
+        "distToMagnetPct": -0.57,
         "daysToOpex": -13,
         "phase": "Open Trend Window",
         "pinStrength": 0,
         "signal": 0,
         "note": "Nearest major round strike: $45 (13d post-OpEx)."
       },
-      "netBoost": 0.048,
-      "netPts": 5
+      "netBoost": 0.0601,
+      "netPts": 6
     },
     "summaryLine": "Stealth Global Currency Breakout (100% of world FX near highs)"
   },
@@ -5219,9 +5219,9 @@
           "name": "NVIDIA",
           "region": "US",
           "role": "AI GPUs & Interconnects",
-          "price": 130.1,
-          "pct5d": -16.96,
-          "pct20d": -27.18
+          "price": 130.63,
+          "pct5d": -16.62,
+          "pct20d": -26.89
         },
         {
           "key": "googl",
@@ -5229,9 +5229,9 @@
           "name": "Google",
           "region": "US",
           "role": "TPU Hyperscale & Power",
-          "price": 286.25,
-          "pct5d": -4.58,
-          "pct20d": -0.66
+          "price": 286.8,
+          "pct5d": -4.4,
+          "pct20d": -0.47
         },
         {
           "key": "msft",
@@ -5239,9 +5239,9 @@
           "name": "Microsoft",
           "region": "US",
           "role": "Azure AI Campuses",
-          "price": 469.86,
-          "pct5d": -1.18,
-          "pct20d": -13.81
+          "price": 472.92,
+          "pct5d": -0.54,
+          "pct20d": -13.26
         },
         {
           "key": "meta",
@@ -5249,9 +5249,9 @@
           "name": "Meta",
           "region": "US",
           "role": "AI Training Clusters",
-          "price": 663.23,
-          "pct5d": 2.36,
-          "pct20d": 3.41
+          "price": 665.67,
+          "pct5d": 2.73,
+          "pct20d": 3.79
         },
         {
           "key": "amzn",
@@ -5259,9 +5259,9 @@
           "name": "Amazon",
           "region": "US",
           "role": "AWS Cloud Buildout",
-          "price": 258.87,
-          "pct5d": -1.38,
-          "pct20d": -3.02
+          "price": 260.44,
+          "pct5d": -0.78,
+          "pct20d": -2.43
         },
         {
           "key": "tsla",
@@ -5269,9 +5269,9 @@
           "name": "Tesla",
           "region": "US",
           "role": "EVs, Dojo AI & Megapacks",
-          "price": 356.46,
-          "pct5d": -16.02,
-          "pct20d": -5.71
+          "price": 358.25,
+          "pct5d": -15.6,
+          "pct20d": -5.24
         },
         {
           "key": "tsm",
@@ -5279,9 +5279,9 @@
           "name": "TSMC",
           "region": "TW",
           "role": "Wafer & Wire Bonding",
-          "price": 340.39,
-          "pct5d": -10.03,
-          "pct20d": -12.41
+          "price": 339.26,
+          "pct5d": -10.32,
+          "pct20d": -12.7
         },
         {
           "key": "avgo",
@@ -5289,13 +5289,13 @@
           "name": "Broadcom",
           "region": "US",
           "role": "AI Silicon & Networking",
-          "price": 306.52,
-          "pct5d": -10.34,
-          "pct20d": -4.06
+          "price": 307.46,
+          "pct5d": -10.06,
+          "pct20d": -3.76
         }
       ],
-      "avg5dPct": -7.26,
-      "avg20dPct": -7.93,
+      "avg5dPct": -6.95,
+      "avg20dPct": -7.62,
       "risingCount": 1,
       "trackedCount": 8,
       "totalCount": 8,
@@ -5309,9 +5309,9 @@
           "name": "Alibaba",
           "region": "CN",
           "role": "Qwen AI & Cloud CapEx",
-          "price": 86.89,
-          "pct5d": -1.87,
-          "pct20d": -17.55
+          "price": 86.94,
+          "pct5d": -1.82,
+          "pct20d": -17.5
         },
         {
           "key": "tencent",
@@ -5329,9 +5329,9 @@
           "name": "Baidu",
           "region": "CN",
           "role": "Ernie AI & Robotaxis",
-          "price": 62.83,
-          "pct5d": -4.03,
-          "pct20d": -22.46
+          "price": 62.9,
+          "pct5d": -3.93,
+          "pct20d": -22.37
         },
         {
           "key": "smic",
@@ -5369,9 +5369,9 @@
           "name": "Li Auto",
           "region": "CN",
           "role": "High-Voltage EVs",
-          "price": 10.75,
-          "pct5d": -11.3,
-          "pct20d": -12.88
+          "price": 10.76,
+          "pct5d": -11.22,
+          "pct20d": -12.8
         },
         {
           "key": "xpev",
@@ -5380,12 +5380,12 @@
           "region": "CN",
           "role": "AI Smart EVs & Robotics",
           "price": 7.97,
-          "pct5d": -9.59,
-          "pct20d": -22.06
+          "pct5d": -9.48,
+          "pct20d": -21.97
         }
       ],
-      "avg5dPct": -6.81,
-      "avg20dPct": -15.44,
+      "avg5dPct": -6.76,
+      "avg20dPct": -15.4,
       "risingCount": 0,
       "trackedCount": 8,
       "totalCount": 8,
@@ -5399,9 +5399,9 @@
           "name": "ASML",
           "region": "EU",
           "role": "EUV Lithography (Netherlands)",
-          "price": 1329.95,
-          "pct5d": -0.19,
-          "pct20d": -12.11
+          "price": 1331.78,
+          "pct5d": -0.05,
+          "pct20d": -11.99
         },
         {
           "key": "schneider",
@@ -5519,9 +5519,9 @@
           "name": "Celestica",
           "region": "CA",
           "role": "Hyperscale AI Servers & 800G (Canada)",
-          "price": 185.69,
-          "pct5d": -19.37,
-          "pct20d": -16.7
+          "price": 188.01,
+          "pct5d": -18.36,
+          "pct20d": -15.66
         },
         {
           "key": "brookfield",
@@ -5529,9 +5529,9 @@
           "name": "Brookfield",
           "region": "CA",
           "role": "Global Multi-GW Data Centers (Canada)",
-          "price": 47.41,
-          "pct5d": 4.08,
-          "pct20d": 19.51
+          "price": 47.45,
+          "pct5d": 4.17,
+          "pct20d": 19.61
         },
         {
           "key": "weg",
@@ -5539,9 +5539,9 @@
           "name": "WEG",
           "region": "SA",
           "role": "Grid Transformers & EV Motors (Brazil)",
-          "price": 49.46,
-          "pct5d": -0.1,
-          "pct20d": -2.52
+          "price": 49.09,
+          "pct5d": -0.85,
+          "pct20d": -3.25
         },
         {
           "key": "meli",
@@ -5549,9 +5549,9 @@
           "name": "MercadoLibre",
           "region": "SA",
           "role": "LatAm Cloud & AI Tech (South America)",
-          "price": 1447.78,
-          "pct5d": -6.66,
-          "pct20d": -5.54
+          "price": 1451.82,
+          "pct5d": -6.4,
+          "pct20d": -5.28
         },
         {
           "key": "reliance",
@@ -5564,8 +5564,8 @@
           "pct20d": 0.54
         }
       ],
-      "avg5dPct": -2.3,
-      "avg20dPct": -3.03,
+      "avg5dPct": -2.26,
+      "avg20dPct": -2.98,
       "risingCount": 5,
       "trackedCount": 17,
       "totalCount": 17,
@@ -5579,9 +5579,9 @@
           "name": "Vertiv",
           "region": "US",
           "role": "Switchgear, Busbars & UPS",
-          "price": 173.27,
-          "pct5d": -14.5,
-          "pct20d": -13.57
+          "price": 175.82,
+          "pct5d": -13.24,
+          "pct20d": -12.3
         },
         {
           "key": "etn",
@@ -5589,9 +5589,9 @@
           "name": "Eaton",
           "region": "US",
           "role": "Breakers, Relays & Grid",
-          "price": 322.07,
-          "pct5d": -8.34,
-          "pct20d": -10.36
+          "price": 324.47,
+          "pct5d": -7.65,
+          "pct20d": -9.69
         },
         {
           "key": "ceg",
@@ -5599,13 +5599,13 @@
           "name": "Constellation",
           "region": "US",
           "role": "24/7 Hyperscale Power",
-          "price": 238.35,
-          "pct5d": -5.95,
-          "pct20d": -13.67
+          "price": 238.64,
+          "pct5d": -5.84,
+          "pct20d": -13.57
         }
       ],
-      "avg5dPct": -9.59,
-      "avg20dPct": -12.53,
+      "avg5dPct": -8.91,
+      "avg20dPct": -11.85,
       "risingCount": 0,
       "trackedCount": 3,
       "totalCount": 3,
@@ -5630,7 +5630,7 @@
       {
         "id": "deepseek",
         "name": "DeepSeek",
-        "mentions": 6
+        "mentions": 5
       },
       {
         "id": "huawei",
@@ -5649,22 +5649,22 @@
       }
     ],
     "news": {
-      "bullHits": 33,
-      "bearHits": 3,
-      "net": 30,
+      "bullHits": 31,
+      "bearHits": 4,
+      "net": 27,
       "newsScore": 0.9,
       "labMentions": {
         "openai": 1,
         "anthropic": 0,
         "spacex": 3,
-        "deepseek": 6,
+        "deepseek": 5,
         "huawei": 7,
         "catl": 0,
         "mistral": 1
       },
       "matchedTitles": [
         "Texas Instruments: Each Nvidia Gigawatt Is Worth $200 Million - Seeking Alpha",
-        "Nvidia chip sellers favor U.S. data center deals as China curbs hit, sources tell CNBC - CNBC",
+        "Nvidia chip sellers target U.S. data center deals as China curbs hit - CNBC",
         "SpaceX Wins $93M Space Force Contract for Falcon 9 Military Satellite Launch - BASENOR",
         "BYD Megawatt Chargers Work in Extreme Cold - GreenCars"
       ]
@@ -5685,7 +5685,7 @@
   },
   "spaceWeather": {
     "source": "NOAA SWPC Live",
-    "updatedAt": "2026-12-08 17:25:00",
+    "updatedAt": "2026-12-08 18:21:00",
     "gScale": 0,
     "sScale": 0,
     "rScale": 0,
@@ -5701,11 +5701,11 @@
   "worldSpacePulse": {
     "activityScore": 82,
     "regime": "High-Velocity Catalyst Surge",
-    "breakingCount": 26,
-    "fresh24hCount": 53,
+    "breakingCount": 25,
+    "fresh24hCount": 54,
     "spaceWeather": {
       "source": "NOAA SWPC Live",
-      "updatedAt": "2026-12-08 17:25:00",
+      "updatedAt": "2026-12-08 18:21:00",
       "gScale": 0,
       "sScale": 0,
       "rScale": 0,
@@ -5727,8 +5727,8 @@
       "impact": "high",
       "daysUntil": 1
     },
-    "goldDynamicBoost": 0.1381,
-    "silverDynamicBoost": 0.1479,
+    "goldDynamicBoost": 0.1479,
+    "silverDynamicBoost": 0.1615,
     "topCatalyst": "Tesla battery chief leaves EV maker, Bloomberg News reports - Reuters"
   },
   "setupQuality": {
@@ -5739,8 +5739,8 @@
       "tone": "neutral",
       "summary": "Mixed macro and physical forces — scale patiently near support or wait for regime breakout.",
       "support": 3627,
-      "resistance": 3939,
-      "rsi14": 48.8
+      "resistance": 3938,
+      "rsi14": 48.6
     },
     "silver": {
       "metal": "silver",
@@ -5748,30 +5748,30 @@
       "score": 57,
       "tone": "hybrid",
       "summary": "High squeeze tension (71S) favors explosive upside spikes, but avoid chasing green candles — prefer pullbacks toward support.",
-      "support": 41.99,
-      "resistance": 48.56,
-      "rsi14": 44.3
+      "support": 42.1,
+      "resistance": 48.7,
+      "rsi14": 44.6
     }
   },
   "ratioAnalytics": {
-    "current": 83.66,
+    "current": 83.43,
     "mean5y": 78.3,
     "std5y": 9.8,
-    "zScore": 0.55,
+    "zScore": 0.52,
     "percentile5y": 63,
     "regime": "Silver Discount Zone",
     "swapBias": "Rotate Gold → Silver",
     "tone": "bullish"
   },
   "dollarStrength": {
-    "dxy": 104.69,
-    "dxy5dPct": -0.03,
-    "dxy20dPct": 2.99,
-    "dxyVsSma20Pct": 0.7,
-    "dxyVsSma50Pct": 1.88,
+    "dxy": 104.73,
+    "dxy5dPct": 0.01,
+    "dxy20dPct": 3.03,
+    "dxyVsSma20Pct": 0.73,
+    "dxyVsSma50Pct": 1.92,
     "score": 69,
     "regime": "Firm USD",
-    "unitBias": -0.373,
+    "unitBias": -0.383,
     "goldVsDxyCorr": -0.07,
     "silverVsDxyCorr": 0.02,
     "impact7d": {
@@ -5792,8 +5792,8 @@
       "id": "inflation",
       "label": "Inflation & Currency",
       "shortLabel": "Inflation",
-      "gold": 0.09,
-      "silver": 0.09,
+      "gold": 0.089,
+      "silver": 0.089,
       "headlineCount": 3
     },
     {
@@ -5802,54 +5802,54 @@
       "shortLabel": "Geopolitics",
       "gold": 1,
       "silver": 1,
-      "headlineCount": 11
+      "headlineCount": 12
     },
     {
       "id": "rates_usd",
       "label": "Real Yields (TIPS) & USD",
       "shortLabel": "Real Yields",
-      "gold": -0.604,
-      "silver": -0.619,
+      "gold": -0.63,
+      "silver": -0.621,
       "headlineCount": 11
     },
     {
       "id": "equities",
       "label": "Stock Markets & Risk",
       "shortLabel": "Equities",
-      "gold": 0.303,
-      "silver": 0.151,
-      "headlineCount": 2
+      "gold": 0.273,
+      "silver": 0.009,
+      "headlineCount": 1
     },
     {
       "id": "mining_supply",
       "label": "Mining & Industrial",
       "shortLabel": "Mining / Supply",
-      "gold": 0.274,
-      "silver": 0.498,
-      "headlineCount": 80
+      "gold": 0.299,
+      "silver": 0.494,
+      "headlineCount": 81
     },
     {
       "id": "central_banks",
       "label": "Central Banks & ETFs",
       "shortLabel": "Central Banks",
-      "gold": 0.719,
-      "silver": 0.757,
+      "gold": 0.714,
+      "silver": 0.758,
       "headlineCount": 10
     },
     {
       "id": "shanghai_sge",
       "label": "Shanghai Physical (SGE)",
       "shortLabel": "Shanghai SGE",
-      "gold": -0.001,
-      "silver": -0.089,
+      "gold": 0.007,
+      "silver": -0.094,
       "headlineCount": 1
     },
     {
       "id": "positioning_miners",
       "label": "COT Crowding & Miners",
       "shortLabel": "COT / Miners",
-      "gold": 0.608,
-      "silver": 0.566,
+      "gold": 0.611,
+      "silver": 0.564,
       "headlineCount": 0
     },
     {
@@ -5862,37 +5862,37 @@
     }
   ],
   "macroSnapshot": {
-    "dxy": 104.69,
-    "dxy5dPct": -0.03,
-    "dxy20dPct": 2.99,
-    "dxyVsSma20Pct": 0.7,
-    "dxyVsSma50Pct": 1.88,
+    "dxy": 104.73,
+    "dxy5dPct": 0.01,
+    "dxy20dPct": 3.03,
+    "dxyVsSma20Pct": 0.73,
+    "dxyVsSma50Pct": 1.92,
     "dxyStrengthScore": 69,
     "dxyRegime": "Firm USD",
-    "spx": 7232.1,
-    "spx5dPct": -2.32,
+    "spx": 7245.1,
+    "spx5dPct": -2.15,
     "tnx": 4.98,
-    "tnx5dPct": -1.4,
+    "tnx5dPct": -1.37,
     "copper": 5.58,
-    "cu5dPct": 1.35,
-    "platinum": 1329.5,
-    "platinum5dPct": 2.68,
-    "oil": 81.51,
-    "btc": 46651,
-    "dow": 50505,
-    "vix": 22.4,
-    "goldRsi14": 48.8,
-    "silverRsi14": 44.3,
+    "cu5dPct": 1.31,
+    "platinum": 1329.4,
+    "platinum5dPct": 2.67,
+    "oil": 81.88,
+    "btc": 47357,
+    "dow": 50580,
+    "vix": 21.9,
+    "goldRsi14": 48.6,
+    "silverRsi14": 44.6,
     "goldVolAnnPct": 30.9,
-    "silverVolAnnPct": 50.4,
+    "silverVolAnnPct": 50.5,
     "goldVsDxyCorr": -0.07,
     "silverVsDxyCorr": 0.02,
     "goldVsSpxCorr": 0.52
   },
-  "goldSilverRatio": 83.66,
+  "goldSilverRatio": 83.43,
   "shanghai": {
     "source": "Shanghai Gold Exchange (SGE)",
-    "updatedAt": "2026-12-08T17:27:47.412Z",
+    "updatedAt": "2026-12-08T18:23:37.746Z",
     "usdCny": 6.6618,
     "gold": {
       "contract": "Au99.99",
@@ -5900,23 +5900,23 @@
       "openCnyPerG": 812.1,
       "pct": -0.36,
       "usdPerOz": 3778,
-      "premiumUsdOz": 1.53,
-      "premiumPct": 0.04
+      "premiumUsdOz": 2.16,
+      "premiumPct": 0.06
     },
     "silver": {
       "contract": "Ag(T+D)",
-      "cnyPerKg": 10744,
+      "cnyPerKg": 10761,
       "openCnyPerKg": 10865,
-      "pct": -1.11,
-      "usdPerOz": 50.16,
-      "exVatUsdPerOz": 44.39,
-      "spreadUsdOz": 5.02,
-      "exVatPremiumUsdOz": -0.75
+      "pct": -0.96,
+      "usdPerOz": 50.24,
+      "exVatUsdPerOz": 44.46,
+      "spreadUsdOz": 4.98,
+      "exVatPremiumUsdOz": -0.8
     },
     "benchmarks": null
   },
   "comex": {
-    "updatedAt": "2026-12-08T17:27:50.902Z",
+    "updatedAt": "2026-12-08T18:23:40.938Z",
     "liveFetched": true,
     "oiLive": true,
     "vaultLive": true,
@@ -5999,16 +5999,16 @@
     },
     "spxGoldRatio": {
       "asOf": "2026-12",
-      "ratio": 1.904,
-      "chg5dPct": -6.72,
-      "ma40m": 2.012,
+      "ratio": 1.909,
+      "chg5dPct": -6.48,
+      "ma40m": 2.013,
       "ma80m": 2.081,
-      "vsMa40mPct": -5.39,
-      "vsMa80mPct": -8.53,
-      "goldMa40m": 3059.13,
-      "goldVsMa40mPct": 24.18,
-      "goldSignal": 0.365,
-      "silverSignal": 0.305,
+      "vsMa40mPct": -5.16,
+      "vsMa80mPct": -8.3,
+      "goldMa40m": 3058.97,
+      "goldVsMa40mPct": 24.09,
+      "goldSignal": 0.357,
+      "silverSignal": 0.298,
       "regime": "Capital Rotating to Gold",
       "history48m": [
         {
@@ -6243,13 +6243,13 @@
         },
         {
           "ym": "2026-12",
-          "ratio": 1.921,
+          "ratio": 1.922,
           "ma40m": 2.019
         },
         {
           "ym": "2026-12",
-          "ratio": 1.903,
-          "ma40m": 2.012
+          "ratio": 1.909,
+          "ma40m": 2.013
         }
       ]
     },
@@ -6274,12 +6274,12 @@
       }
     },
     "miners": {
-      "gdxLast": 81.93,
-      "silLast": 73.55,
-      "gdxVsGold10dPct": 8.5,
-      "silVsSilver10dPct": 9.82,
-      "goldPeers5dPct": 4.88,
-      "silverPeers5dPct": 2.69,
+      "gdxLast": 81.97,
+      "silLast": 73.58,
+      "gdxVsGold10dPct": 8.64,
+      "silVsSilver10dPct": 9.62,
+      "goldPeers5dPct": 5.03,
+      "silverPeers5dPct": 2.73,
       "goldBreadthPct": 100,
       "silverBreadthPct": 100,
       "sectorLeaders": [
@@ -6287,9 +6287,9 @@
           "symbol": "NEM",
           "name": "Newmont",
           "metal": "gold",
-          "last": 111.85,
-          "pct1d": -0.6,
-          "pct5d": 5.45,
+          "last": 111.96,
+          "pct1d": -0.5,
+          "pct5d": 5.55,
           "high14": 114.43,
           "low14": 94.68,
           "spark": [
@@ -6306,16 +6306,16 @@
             110.84,
             114.43,
             112.52,
-            111.85
+            111.96
           ]
         },
         {
           "symbol": "AEM",
           "name": "Agnico Eagle",
           "metal": "gold",
-          "last": 180.96,
-          "pct1d": 0.72,
-          "pct5d": 6.69,
+          "last": 180.84,
+          "pct1d": 0.65,
+          "pct5d": 6.62,
           "high14": 182.71,
           "low14": 151.3,
           "spark": [
@@ -6332,16 +6332,16 @@
             178.79,
             182.71,
             179.67,
-            180.96
+            180.84
           ]
         },
         {
           "symbol": "B",
           "name": "Barrick Mining",
           "metal": "gold",
-          "last": 36.06,
-          "pct1d": -1.35,
-          "pct5d": 0.43,
+          "last": 36.19,
+          "pct1d": -1,
+          "pct5d": 0.79,
           "high14": 37.96,
           "low14": 31.54,
           "spark": [
@@ -6358,17 +6358,17 @@
             37.04,
             37.96,
             36.55,
-            36.06
+            36.19
           ]
         },
         {
           "symbol": "WPM",
           "name": "Wheaton Precious",
           "metal": "gold",
-          "last": 139.26,
-          "pct1d": 0.37,
-          "pct5d": 7.45,
-          "high14": 139.29,
+          "last": 139.49,
+          "pct1d": 0.54,
+          "pct5d": 7.63,
+          "high14": 139.49,
           "low14": 109.91,
           "spark": [
             120.27,
@@ -6384,16 +6384,16 @@
             136.73,
             139.29,
             138.74,
-            139.26
+            139.49
           ]
         },
         {
           "symbol": "FNV",
           "name": "Franco-Nevada",
           "metal": "gold",
-          "last": 266.72,
-          "pct1d": -0.11,
-          "pct5d": 4.4,
+          "last": 267.09,
+          "pct1d": 0.03,
+          "pct5d": 4.55,
           "high14": 269.09,
           "low14": 223.21,
           "spark": [
@@ -6410,17 +6410,17 @@
             262.46,
             269.09,
             267.01,
-            266.72
+            267.09
           ]
         },
         {
           "symbol": "PAAS",
           "name": "Pan American",
           "metal": "silver",
-          "last": 35.87,
-          "pct1d": 0.34,
-          "pct5d": 2.43,
-          "high14": 35.87,
+          "last": 35.86,
+          "pct1d": 0.31,
+          "pct5d": 2.4,
+          "high14": 35.86,
           "low14": 30.6,
           "spark": [
             33.66,
@@ -6436,16 +6436,16 @@
             35.57,
             35.81,
             35.75,
-            35.87
+            35.86
           ]
         },
         {
           "symbol": "HL",
           "name": "Hecla Mining",
           "metal": "silver",
-          "last": 13.03,
-          "pct1d": -0.69,
-          "pct5d": 4.24,
+          "last": 13.04,
+          "pct1d": -0.61,
+          "pct5d": 4.32,
           "high14": 13.12,
           "low14": 10.52,
           "spark": [
@@ -6462,16 +6462,16 @@
             12.89,
             13,
             13.12,
-            13.03
+            13.04
           ]
         },
         {
           "symbol": "AG",
           "name": "First Majestic",
           "metal": "silver",
-          "last": 12.7,
-          "pct1d": -0.47,
-          "pct5d": 3.5,
+          "last": 12.69,
+          "pct1d": -0.55,
+          "pct5d": 3.42,
           "high14": 12.76,
           "low14": 10.76,
           "spark": [
@@ -6488,16 +6488,16 @@
             12.61,
             12.62,
             12.76,
-            12.7
+            12.69
           ]
         },
         {
           "symbol": "CDE",
           "name": "Coeur Mining",
           "metal": "silver",
-          "last": 13.28,
-          "pct1d": -1.01,
-          "pct5d": 0.57,
+          "last": 13.31,
+          "pct1d": -0.82,
+          "pct5d": 0.76,
           "high14": 13.42,
           "low14": 10.68,
           "spark": [
@@ -6514,12 +6514,12 @@
             13.12,
             13.38,
             13.42,
-            13.28
+            13.31
           ]
         }
       ],
-      "goldSignal": 0.556,
-      "silverSignal": 0.464,
+      "goldSignal": 0.564,
+      "silverSignal": 0.458,
       "regime": "Miners Leading (Confirmed)"
     }
   },
@@ -6670,33 +6670,33 @@
       "regime": "High Options Fear"
     },
     "etfFlows": {
-      "goldSignal": 0.438,
-      "silverSignal": 0.558,
-      "gldVolRatio": 0.86,
+      "goldSignal": 0.427,
+      "silverSignal": 0.56,
+      "gldVolRatio": 0.87,
       "slvVolRatio": 0.75,
-      "gldRet5dPct": 4.63,
-      "slvRet5dPct": 4.37,
-      "physVsGld10dPct": 0.03,
-      "pslvVsSlv10dPct": 1.89,
+      "gldRet5dPct": 4.59,
+      "slvRet5dPct": 4.54,
+      "physVsGld10dPct": 0,
+      "pslvVsSlv10dPct": 1.97,
       "regime": "Positive Inflows"
     },
     "crossMarket": {
       "copperLast": 5.58,
-      "cu5dPct": 1.35,
-      "cu20dPct": -11.85,
-      "usdjpyLast": 160.67,
-      "jpy5dPct": 0.66,
-      "goldSignal": -0.263,
-      "silverSignal": -0.322,
+      "cu5dPct": 1.31,
+      "cu20dPct": -11.89,
+      "usdjpyLast": 160.74,
+      "jpy5dPct": 0.71,
+      "goldSignal": -0.279,
+      "silverSignal": -0.332,
       "jumpBoost": 0,
       "regime": "Balanced Cross-Markets"
     },
     "basis": {
       "gold": {
-        "spot": 3776.47,
-        "futures": 3798.7,
-        "basisUsd": 22.23,
-        "basisPct": 0.589,
+        "spot": 3775.84,
+        "futures": 3795.8,
+        "basisUsd": 19.96,
+        "basisPct": 0.529,
         "isBackwardation": false,
         "curveSlope": "Upward-Sloping (Contango)",
         "priceDiscoveryBoost": 0,
@@ -6705,10 +6705,10 @@
         "state": "Normal Contango"
       },
       "silver": {
-        "spot": 45.14,
-        "futures": 45.21,
-        "basisUsd": 0.07,
-        "basisPct": 0.155,
+        "spot": 45.26,
+        "futures": 45.31,
+        "basisUsd": 0.05,
+        "basisPct": 0.11,
         "isBackwardation": false,
         "curveSlope": "Flat / Compressed EFP",
         "priceDiscoveryBoost": 0.025,
@@ -7511,7 +7511,7 @@
         "avgErrPct": 3.21,
         "rmsePct": 3.97,
         "conformalRadiusPct": 4.36,
-        "pinballSkillPct": -0.3,
+        "pinballSkillPct": -0.2,
         "recentCheckpoints": [
           {
             "barIdx": 224,
@@ -7604,8 +7604,8 @@
           {
             "barIdx": 246,
             "predPct": -1.26,
-            "actualPct": 4.71,
-            "absErrPct": 5.98,
+            "actualPct": 4.63,
+            "absErrPct": 5.9,
             "dirHit": false,
             "inCone": false
           }
@@ -7712,8 +7712,8 @@
           {
             "barIdx": 246,
             "predPct": -1.81,
-            "actualPct": 5.64,
-            "absErrPct": 7.45,
+            "actualPct": 5.88,
+            "absErrPct": 7.7,
             "dirHit": false,
             "inCone": true
           }
@@ -7820,8 +7820,8 @@
           {
             "barIdx": 250,
             "predPct": -0.16,
-            "actualPct": 0.37,
-            "absErrPct": 0.53,
+            "actualPct": 0.29,
+            "absErrPct": 0.45,
             "dirHit": false,
             "inCone": true
           }
@@ -7928,8 +7928,8 @@
           {
             "barIdx": 250,
             "predPct": -0.47,
-            "actualPct": 1.29,
-            "absErrPct": 1.76,
+            "actualPct": 1.53,
+            "absErrPct": 1.99,
             "dirHit": false,
             "inCone": true
           }
@@ -8203,8 +8203,8 @@
   ],
   "topicCoverage": {
     "tech_solar_ai": 63,
-    "miners_supply": 15,
-    "geo_space": 18,
+    "miners_supply": 14,
+    "geo_space": 20,
     "central_banks": 10,
     "macro_debt": 10,
     "asia_retail": 2,
@@ -8221,11 +8221,11 @@
       "topic": "miners_supply",
       "topicLabel": "Mines & Energy",
       "sentiment": "bearish",
-      "goldImpact": -0.425,
-      "silverImpact": -0.818,
+      "goldImpact": -0.423,
+      "silverImpact": -0.814,
       "sourceTier": 2,
-      "recencyWeight": 0.977,
-      "weight": 0.977,
+      "recencyWeight": 0.972,
+      "weight": 0.972,
       "clusterCount": 1,
       "noveltyMult": 1
     },
@@ -8239,11 +8239,11 @@
       "topic": "tech_solar_ai",
       "topicLabel": "Solar, AI & EV Tech",
       "sentiment": "bullish",
-      "goldImpact": 0.275,
-      "silverImpact": 0.785,
+      "goldImpact": 0.273,
+      "silverImpact": 0.781,
       "sourceTier": 2,
-      "recencyWeight": 0.976,
-      "weight": 0.976,
+      "recencyWeight": 0.971,
+      "weight": 0.971,
       "clusterCount": 1,
       "noveltyMult": 1
     },
@@ -8257,31 +8257,13 @@
       "topic": "miners_supply",
       "topicLabel": "Mines & Energy",
       "sentiment": "bullish",
-      "goldImpact": 0.796,
-      "silverImpact": 0.52,
+      "goldImpact": 0.793,
+      "silverImpact": 0.518,
       "sourceTier": 2,
-      "recencyWeight": 0.919,
-      "weight": 0.919,
+      "recencyWeight": 0.915,
+      "weight": 0.915,
       "clusterCount": 2,
       "noveltyMult": 1.125
-    },
-    {
-      "title": "First Quantum eyes Panama restart by mid-2027: report - Mining.com",
-      "source": "Mining.com",
-      "publishedAt": "2026-12-08T00:42:31.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYjQ5Q3NjeTRGb2pIa3N0ajBZNEFETFFvNXo4VVdCZnlpelUtR3BRYU5RUlBzRFE3dVcxc1dqWUxfcmdibWZWWm9kZkFCU2gtbUR6RXAxMktmdE9GZmpOVXJQUWZsZUtwQXpqeEpXdm0xbVJsUWttN1pUb3dMWDJmUEdB?oc=5",
-      "driver": "mining_supply",
-      "driverLabel": "Mining / Supply",
-      "topic": "miners_supply",
-      "topicLabel": "Mines & Energy",
-      "sentiment": "bearish",
-      "goldImpact": -0.395,
-      "silverImpact": -0.76,
-      "sourceTier": 2,
-      "recencyWeight": 0.908,
-      "weight": 0.908,
-      "clusterCount": 1,
-      "noveltyMult": 1
     },
     {
       "title": "SpaceX Wins $93M Space Force Contract for Falcon 9 Military Satellite Launch - BASENOR",
@@ -8293,11 +8275,29 @@
       "topic": "geo_space",
       "topicLabel": "World & Space",
       "sentiment": "bullish",
-      "goldImpact": 0.43,
-      "silverImpact": 0.744,
+      "goldImpact": 0.428,
+      "silverImpact": 0.74,
       "sourceTier": 3,
-      "recencyWeight": 0.992,
-      "weight": 0.744,
+      "recencyWeight": 0.987,
+      "weight": 0.74,
+      "clusterCount": 1,
+      "noveltyMult": 1
+    },
+    {
+      "title": "Nio, XPeng, Li Auto Chip Work Exposed as TSMC, Samsung Pause Orders: Report - Electric Vehicles",
+      "source": "Electric Vehicles",
+      "publishedAt": "2026-12-08T15:36:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYXVfMmpmc2J4dEVyOWlnZUhFUFBiUmNmSkd0Z20tZHhkcXYta3F5NTFPZnI1VnZYeXg2dkx1a3lXcFBOWmxHbnM3Y0xtTW51NDU2dHkzUFl5SktSbzJKYVRBMkRjSjFOeWxEZW1OaVB4LXFuR0pfTWg4R0laS2xXLXQzSzIta2pCb3IyWjdnMkdPWjZmN3hSWVR1RUJKdVMzNlpobUVwRjk5UnM?oc=5",
+      "driver": "mining_supply",
+      "driverLabel": "Mining / Supply",
+      "topic": "tech_solar_ai",
+      "topicLabel": "Solar, AI & EV Tech",
+      "sentiment": "bearish",
+      "goldImpact": -0.276,
+      "silverImpact": -0.738,
+      "sourceTier": 3,
+      "recencyWeight": 0.984,
+      "weight": 0.738,
       "clusterCount": 1,
       "noveltyMult": 1
     },
@@ -8311,29 +8311,11 @@
       "topic": "tech_solar_ai",
       "topicLabel": "Solar, AI & EV Tech",
       "sentiment": "bullish",
-      "goldImpact": 0.234,
-      "silverImpact": 0.668,
-      "sourceTier": 3,
-      "recencyWeight": 0.985,
-      "weight": 0.739,
-      "clusterCount": 2,
-      "noveltyMult": 1.125
-    },
-    {
-      "title": "Tesla's Megapacks Are Nearly Sold Out for 2027 — and AI Data Center Battery Demand Is Set to More Than Double - Benzinga",
-      "source": "Benzinga",
-      "publishedAt": "2026-12-08T14:32:13.000Z",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLUUybDlEV2xPbkt0LXZISU5NaHN5a1V1Q01DZGVoQUU0NDk3cklSVTRZaWJYRDVQekxtQ1owa3hRNzQ0R2J1d3M2WXN4LWdIUERZbWdCQzhLZndpZ3JtUGotSDBqcng1QUpHSUlzQThDMklHbURjUXFLcERBeWZwSlhiVFJfV0ZfTzBOUE9TandYZEtrMmJNWUNxX1FFYjUw?oc=5",
-      "driver": "mining_supply",
-      "driverLabel": "Mining / Supply",
-      "topic": "tech_solar_ai",
-      "topicLabel": "Solar, AI & EV Tech",
-      "sentiment": "bullish",
       "goldImpact": 0.233,
-      "silverImpact": 0.667,
+      "silverImpact": 0.665,
       "sourceTier": 3,
-      "recencyWeight": 0.983,
-      "weight": 0.737,
+      "recencyWeight": 0.98,
+      "weight": 0.735,
       "clusterCount": 2,
       "noveltyMult": 1.125
     },
@@ -8347,29 +8329,47 @@
       "topic": "tech_solar_ai",
       "topicLabel": "Solar, AI & EV Tech",
       "sentiment": "bullish",
-      "goldImpact": 0.209,
-      "silverImpact": 0.598,
+      "goldImpact": 0.208,
+      "silverImpact": 0.595,
       "sourceTier": 3,
-      "recencyWeight": 0.992,
-      "weight": 0.744,
+      "recencyWeight": 0.987,
+      "weight": 0.74,
       "clusterCount": 1,
       "noveltyMult": 1
     },
     {
-      "title": "Qatar blames Iran for LNG tanker attack in Strait of Hormuz as exports lag - Al-Monitor",
-      "source": "Al-Monitor",
-      "publishedAt": "2026-12-08T16:59:28.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMFc4NUREZFhocE5XamtTR2JCVE9HS210NGZIc2h1Wlh4ZTJNeHY5UTlUMHA5QzVrS1J0N1Q5dExwaU41ZXNpZU5Md0tTc2ZQdEZkc3JHVEhPZEl2akNZNFN3WDJNLTlkN0VHU2N2Mk4xVVJFQlVRb3llU1VpVk5CTGVmNlowSERES0FobDVROVFBcUhrYUR0aGxFcUs1bzkxNjR0YjloemFndw?oc=5",
-      "driver": "geopolitics",
-      "driverLabel": "Geopolitics",
-      "topic": "geo_space",
-      "topicLabel": "World & Space",
+      "title": "Xiaomi Sets Monthly Sales Record of 51,254 in November as SkyNomad Leads - Electric Vehicles",
+      "source": "Electric Vehicles",
+      "publishedAt": "2026-12-08T16:08:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQT21mZ0RYd3pnelNxNHFpZDJIUG1SaWlLUHR0NEp4bXVZXzhTS2xLeWk3dEdqUG0yUTdqemg0TkdjQ3ZSZkx6TmZmcmRTUjNySmpNNEQyMWk4V25FRjA5VW9GNHBRVUNWWi1ibTRjTjFQVWhIM0pJVmVkUXRLekF5RGlrRkt5TGhtbUxzbUdkRkFILWZnLUNOdHVkRmNER3QtRnc1Z2Zha1pmYmVF?oc=5",
+      "driver": "mining_supply",
+      "driverLabel": "Mining / Supply",
+      "topic": "tech_solar_ai",
+      "topicLabel": "Solar, AI & EV Tech",
       "sentiment": "bullish",
-      "goldImpact": 0.575,
-      "silverImpact": 0.375,
+      "goldImpact": 0.208,
+      "silverImpact": 0.595,
       "sourceTier": 3,
-      "recencyWeight": 0.995,
-      "weight": 0.746,
+      "recencyWeight": 0.987,
+      "weight": 0.74,
+      "clusterCount": 1,
+      "noveltyMult": 1
+    },
+    {
+      "title": "Tesla's Megapacks Are Nearly Sold Out for 2027 — and AI Data Center Battery Demand Is Set to More Than Double - Benzinga",
+      "source": "Benzinga",
+      "publishedAt": "2026-12-08T14:32:13.000Z",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLUUybDlEV2xPbkt0LXZISU5NaHN5a1V1Q01DZGVoQUU0NDk3cklSVTRZaWJYRDVQekxtQ1owa3hRNzQ0R2J1d3M2WXN4LWdIUERZbWdCQzhLZndpZ3JtUGotSDBqcng1QUpHSUlzQThDMklHbURjUXFLcERBeWZwSlhiVFJfV0ZfTzBOUE9TandYZEtrMmJNWUNxX1FFYjUw?oc=5",
+      "driver": "mining_supply",
+      "driverLabel": "Mining / Supply",
+      "topic": "tech_solar_ai",
+      "topicLabel": "Solar, AI & EV Tech",
+      "sentiment": "bullish",
+      "goldImpact": 0.207,
+      "silverImpact": 0.59,
+      "sourceTier": 3,
+      "recencyWeight": 0.978,
+      "weight": 0.734,
       "clusterCount": 1,
       "noveltyMult": 1
     },
@@ -8383,11 +8383,11 @@
       "topic": "tech_solar_ai",
       "topicLabel": "Solar, AI & EV Tech",
       "sentiment": "bullish",
-      "goldImpact": 0.205,
-      "silverImpact": 0.587,
+      "goldImpact": 0.204,
+      "silverImpact": 0.584,
       "sourceTier": 3,
-      "recencyWeight": 0.973,
-      "weight": 0.73,
+      "recencyWeight": 0.968,
+      "weight": 0.726,
       "clusterCount": 1,
       "noveltyMult": 1
     },
@@ -8401,11 +8401,11 @@
       "topic": "tech_solar_ai",
       "topicLabel": "Solar, AI & EV Tech",
       "sentiment": "bearish",
-      "goldImpact": -0.205,
-      "silverImpact": -0.585,
+      "goldImpact": -0.203,
+      "silverImpact": -0.581,
       "sourceTier": 3,
-      "recencyWeight": 0.969,
-      "weight": 0.727,
+      "recencyWeight": 0.964,
+      "weight": 0.723,
       "clusterCount": 1,
       "noveltyMult": 1
     },
@@ -8419,11 +8419,29 @@
       "topic": "central_banks",
       "topicLabel": "Central Banks & BRICS",
       "sentiment": "bullish",
-      "goldImpact": 0.572,
-      "silverImpact": 0.373,
+      "goldImpact": 0.569,
+      "silverImpact": 0.371,
       "sourceTier": 3,
-      "recencyWeight": 0.989,
-      "weight": 0.742,
+      "recencyWeight": 0.984,
+      "weight": 0.738,
+      "clusterCount": 1,
+      "noveltyMult": 1
+    },
+    {
+      "title": "Qatar blames Iran for LNG tanker attack in Strait of Hormuz as exports lag - Al-Monitor",
+      "source": "Al-Monitor",
+      "publishedAt": "2026-12-08T16:59:28.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMFc4NUREZFhocE5XamtTR2JCVE9HS210NGZIc2h1Wlh4ZTJNeHY5UTlUMHA5QzVrS1J0N1Q5dExwaU41ZXNpZU5Md0tTc2ZQdEZkc3JHVEhPZEl2akNZNFN3WDJNLTlkN0VHU2N2Mk4xVVJFQlVRb3llU1VpVk5CTGVmNlowSERES0FobDVROVFBcUhrYUR0aGxFcUs1bzkxNjR0YjloemFndw?oc=5",
+      "driver": "geopolitics",
+      "driverLabel": "Geopolitics",
+      "topic": "geo_space",
+      "topicLabel": "World & Space",
+      "sentiment": "bullish",
+      "goldImpact": 0.569,
+      "silverImpact": 0.371,
+      "sourceTier": 3,
+      "recencyWeight": 0.984,
+      "weight": 0.738,
       "clusterCount": 1,
       "noveltyMult": 1
     },
@@ -8437,29 +8455,11 @@
       "topic": "tech_solar_ai",
       "topicLabel": "Solar, AI & EV Tech",
       "sentiment": "bearish",
-      "goldImpact": -0.202,
-      "silverImpact": -0.577,
+      "goldImpact": -0.201,
+      "silverImpact": -0.574,
       "sourceTier": 3,
-      "recencyWeight": 0.957,
-      "weight": 0.718,
-      "clusterCount": 1,
-      "noveltyMult": 1
-    },
-    {
-      "title": "Tanker Attacks Spread Beyond the Strait of Hormuz to UAE Anchorages - Windward",
-      "source": "Windward",
-      "publishedAt": "2026-12-08T15:16:51.000Z",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcVp4NjdvWkw4aTU2eVE0YjE4X1VHTTRsbVg5aFZxWU1jZHFBaDlkZ25qLWxzaUNISGRXSHVSOGNHV0Etai10UVl1MkY5Sktfc2FuYW91RV9jSnhOS3BSWGNhMEhHc3pQcnFvUHdNYUszdkJRbWZNblFXNmVlWElmdXhZbDdBUkVzVkVtWjU3Q0V1MWx2VEtRTA?oc=5",
-      "driver": "geopolitics",
-      "driverLabel": "Geopolitics",
-      "topic": "geo_space",
-      "topicLabel": "World & Space",
-      "sentiment": "bullish",
-      "goldImpact": 0.563,
-      "silverImpact": 0.367,
-      "sourceTier": 3,
-      "recencyWeight": 0.975,
-      "weight": 0.731,
+      "recencyWeight": 0.952,
+      "weight": 0.714,
       "clusterCount": 1,
       "noveltyMult": 1
     },
@@ -8473,11 +8473,29 @@
       "topic": "central_banks",
       "topicLabel": "Central Banks & BRICS",
       "sentiment": "bullish",
-      "goldImpact": 0.639,
-      "silverImpact": 0.427,
+      "goldImpact": 0.636,
+      "silverImpact": 0.425,
       "sourceTier": 3,
-      "recencyWeight": 0.852,
-      "weight": 0.639,
+      "recencyWeight": 0.848,
+      "weight": 0.636,
+      "clusterCount": 1,
+      "noveltyMult": 1
+    },
+    {
+      "title": "Tanker Attacks Spread Beyond the Strait of Hormuz to UAE Anchorages - Windward",
+      "source": "Windward",
+      "publishedAt": "2026-12-08T15:16:51.000Z",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcVp4NjdvWkw4aTU2eVE0YjE4X1VHTTRsbVg5aFZxWU1jZHFBaDlkZ25qLWxzaUNISGRXSHVSOGNHV0Etai10UVl1MkY5Sktfc2FuYW91RV9jSnhOS3BSWGNhMEhHc3pQcnFvUHdNYUszdkJRbWZNblFXNmVlWElmdXhZbDdBUkVzVkVtWjU3Q0V1MWx2VEtRTA?oc=5",
+      "driver": "geopolitics",
+      "driverLabel": "Geopolitics",
+      "topic": "geo_space",
+      "topicLabel": "World & Space",
+      "sentiment": "bullish",
+      "goldImpact": 0.558,
+      "silverImpact": 0.364,
+      "sourceTier": 3,
+      "recencyWeight": 0.965,
+      "weight": 0.724,
       "clusterCount": 1,
       "noveltyMult": 1
     },
@@ -8491,11 +8509,11 @@
       "topic": "tech_solar_ai",
       "topicLabel": "Solar, AI & EV Tech",
       "sentiment": "bullish",
-      "goldImpact": 0.2,
-      "silverImpact": 0.572,
+      "goldImpact": 0.199,
+      "silverImpact": 0.569,
       "sourceTier": 3,
-      "recencyWeight": 0.949,
-      "weight": 0.712,
+      "recencyWeight": 0.944,
+      "weight": 0.708,
       "clusterCount": 1,
       "noveltyMult": 1
     },
@@ -8509,29 +8527,11 @@
       "topic": "geo_space",
       "topicLabel": "World & Space",
       "sentiment": "bullish",
-      "goldImpact": 0.558,
-      "silverImpact": 0.364,
+      "goldImpact": 0.552,
+      "silverImpact": 0.36,
       "sourceTier": 3,
-      "recencyWeight": 0.966,
-      "weight": 0.724,
-      "clusterCount": 1,
-      "noveltyMult": 1
-    },
-    {
-      "title": "Strait of Hormuz disruptions delay Qatar’s LNG expansion plans - safety4sea",
-      "source": "safety4sea",
-      "publishedAt": "2026-12-08T14:14:44.000Z",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUHE0TzFaWVFkSkRtZjhNbHQ5ODJDVzE3LXIzU3JxWUlpbUpvekNCOXJFRHF4aHBpa2tmc3NyQzdGXzB0V0UxaUNCUVhhMTVfRmpMOFhZM1lhSmd3R1JfdjRCQXQ2eHRhMjhDUmhEV1MwOVdtdHJjNHdPXzBYaHdDOXZLZl9DNldNQzRUaEN3?oc=5",
-      "driver": "geopolitics",
-      "driverLabel": "Geopolitics",
-      "topic": "geo_space",
-      "topicLabel": "World & Space",
-      "sentiment": "bullish",
-      "goldImpact": 0.556,
-      "silverImpact": 0.363,
-      "sourceTier": 3,
-      "recencyWeight": 0.963,
-      "weight": 0.722,
+      "recencyWeight": 0.956,
+      "weight": 0.717,
       "clusterCount": 1,
       "noveltyMult": 1
     },
@@ -8545,11 +8545,29 @@
       "topic": "central_banks",
       "topicLabel": "Central Banks & BRICS",
       "sentiment": "bullish",
-      "goldImpact": 0.554,
-      "silverImpact": 0.361,
+      "goldImpact": 0.552,
+      "silverImpact": 0.36,
       "sourceTier": 3,
-      "recencyWeight": 0.959,
-      "weight": 0.719,
+      "recencyWeight": 0.955,
+      "weight": 0.716,
+      "clusterCount": 1,
+      "noveltyMult": 1
+    },
+    {
+      "title": "Strait of Hormuz disruptions delay Qatar’s LNG expansion plans - safety4sea",
+      "source": "safety4sea",
+      "publishedAt": "2026-12-08T14:14:44.000Z",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUHE0TzFaWVFkSkRtZjhNbHQ5ODJDVzE3LXIzU3JxWUlpbUpvekNCOXJFRHF4aHBpa2tmc3NyQzdGXzB0V0UxaUNCUVhhMTVfRmpMOFhZM1lhSmd3R1JfdjRCQXQ2eHRhMjhDUmhEV1MwOVdtdHJjNHdPXzBYaHdDOXZLZl9DNldNQzRUaEN3?oc=5",
+      "driver": "geopolitics",
+      "driverLabel": "Geopolitics",
+      "topic": "geo_space",
+      "topicLabel": "World & Space",
+      "sentiment": "bullish",
+      "goldImpact": 0.551,
+      "silverImpact": 0.359,
+      "sourceTier": 3,
+      "recencyWeight": 0.953,
+      "weight": 0.715,
       "clusterCount": 1,
       "noveltyMult": 1
     },
@@ -8563,11 +8581,11 @@
       "topic": "miners_supply",
       "topicLabel": "Mines & Energy",
       "sentiment": "bullish",
-      "goldImpact": 0.299,
-      "silverImpact": 0.575,
+      "goldImpact": 0.297,
+      "silverImpact": 0.571,
       "sourceTier": 3,
-      "recencyWeight": 0.915,
-      "weight": 0.686,
+      "recencyWeight": 0.91,
+      "weight": 0.682,
       "clusterCount": 1,
       "noveltyMult": 1
     },
@@ -8581,11 +8599,11 @@
       "topic": "macro_debt",
       "topicLabel": "Macro, Debt & Banks",
       "sentiment": "bearish",
-      "goldImpact": -0.592,
-      "silverImpact": -0.592,
+      "goldImpact": -0.587,
+      "silverImpact": -0.587,
       "sourceTier": 3,
-      "recencyWeight": 0.887,
-      "weight": 0.665,
+      "recencyWeight": 0.879,
+      "weight": 0.659,
       "clusterCount": 1,
       "noveltyMult": 1
     },
@@ -8599,11 +8617,11 @@
       "topic": "geo_space",
       "topicLabel": "World & Space",
       "sentiment": "bullish",
-      "goldImpact": 0.547,
-      "silverImpact": 0.357,
+      "goldImpact": 0.541,
+      "silverImpact": 0.353,
       "sourceTier": 3,
-      "recencyWeight": 0.946,
-      "weight": 0.71,
+      "recencyWeight": 0.936,
+      "weight": 0.702,
       "clusterCount": 1,
       "noveltyMult": 1
     },
@@ -8617,47 +8635,11 @@
       "topic": "tech_solar_ai",
       "topicLabel": "Solar, AI & EV Tech",
       "sentiment": "bullish",
-      "goldImpact": 0.231,
-      "silverImpact": 0.619,
+      "goldImpact": 0.23,
+      "silverImpact": 0.616,
       "sourceTier": 3,
-      "recencyWeight": 0.826,
-      "weight": 0.619,
-      "clusterCount": 1,
-      "noveltyMult": 1
-    },
-    {
-      "title": "Arizona launches bold plan to lead space economy - AZ Big Media",
-      "source": "AZ Big Media",
-      "publishedAt": "2026-12-07T23:19:19.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaUVYQXBCWjdld0Zub25WNG4tOEZTVGNhX0g3S3BpYWRzQnp3amJFNTNIQ0plLW9IcEpLWDZ4LWp5T1hzdzVsbTA0TG9ScnoyTE9GbUhvSEFyVkdseXVxMV82LXlHXzUzZ1hoRkVESy01SDhUbzZieGhOX0RrQmNOb2x4OU5oME91?oc=5",
-      "driver": "mining_supply",
-      "driverLabel": "Mining / Supply",
-      "topic": "miners_supply",
-      "topicLabel": "Mines & Energy",
-      "sentiment": "bullish",
-      "goldImpact": 0.294,
-      "silverImpact": 0.566,
-      "sourceTier": 3,
-      "recencyWeight": 0.901,
-      "weight": 0.676,
-      "clusterCount": 1,
-      "noveltyMult": 1
-    },
-    {
-      "title": "A RMB 600 Billion Disruptor on a Budget: How DeepSeek’s Open-Source Model Outpaced Closed-Source Rivals - 巴士的報",
-      "source": "巴士的報",
-      "publishedAt": "2026-12-08T02:38:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxObmJGVjhOZUJILS01ZzZWbm91M0xmM0s4c0RLXzctMmtrUlRvdVlxamtMa0paVE5RT1lqdlNjV09lbVFFXzRNMm9ENGpqTGNSendZaGR5YVJmQ2c0cU9vcS0zUVo4NmhZV1BWdE1wc2p3dlQ0V0lSYTJTcjhQaW5VdU1BbjJUWmxlT25hYzZ1cjJONzNhVERpeEtNTVhPNDAzeGlTNV9BaWl2YkE1TXJSR0tPYjlROUxZWGhTU1o1dlpFS2RnZFVyRE5qMDYtOHNoUHhnbkYxX0hnMXFTREJQbUVWLVVHWDlR?oc=5",
-      "driver": "mining_supply",
-      "driverLabel": "Mining / Supply",
-      "topic": "tech_solar_ai",
-      "topicLabel": "Solar, AI & EV Tech",
-      "sentiment": "bullish",
-      "goldImpact": 0.194,
-      "silverImpact": 0.554,
-      "sourceTier": 3,
-      "recencyWeight": 0.918,
-      "weight": 0.689,
+      "recencyWeight": 0.822,
+      "weight": 0.616,
       "clusterCount": 1,
       "noveltyMult": 1
     },
@@ -8671,11 +8653,47 @@
       "topic": "central_banks",
       "topicLabel": "Central Banks & BRICS",
       "sentiment": "bullish",
-      "goldImpact": 0.542,
-      "silverImpact": 0.354,
+      "goldImpact": 0.54,
+      "silverImpact": 0.352,
       "sourceTier": 3,
-      "recencyWeight": 0.938,
-      "weight": 0.704,
+      "recencyWeight": 0.934,
+      "weight": 0.701,
+      "clusterCount": 1,
+      "noveltyMult": 1
+    },
+    {
+      "title": "Arizona launches bold plan to lead space economy - AZ Big Media",
+      "source": "AZ Big Media",
+      "publishedAt": "2026-12-07T23:19:19.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaUVYQXBCWjdld0Zub25WNG4tOEZTVGNhX0g3S3BpYWRzQnp3amJFNTNIQ0plLW9IcEpLWDZ4LWp5T1hzdzVsbTA0TG9ScnoyTE9GbUhvSEFyVkdseXVxMV82LXlHXzUzZ1hoRkVESy01SDhUbzZieGhOX0RrQmNOb2x4OU5oME91?oc=5",
+      "driver": "mining_supply",
+      "driverLabel": "Mining / Supply",
+      "topic": "miners_supply",
+      "topicLabel": "Mines & Energy",
+      "sentiment": "bullish",
+      "goldImpact": 0.293,
+      "silverImpact": 0.563,
+      "sourceTier": 3,
+      "recencyWeight": 0.896,
+      "weight": 0.672,
+      "clusterCount": 1,
+      "noveltyMult": 1
+    },
+    {
+      "title": "A RMB 600 Billion Disruptor on a Budget: How DeepSeek’s Open-Source Model Outpaced Closed-Source Rivals - 巴士的報",
+      "source": "巴士的報",
+      "publishedAt": "2026-12-08T02:38:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxObmJGVjhOZUJILS01ZzZWbm91M0xmM0s4c0RLXzctMmtrUlRvdVlxamtMa0paVE5RT1lqdlNjV09lbVFFXzRNMm9ENGpqTGNSendZaGR5YVJmQ2c0cU9vcS0zUVo4NmhZV1BWdE1wc2p3dlQ0V0lSYTJTcjhQaW5VdU1BbjJUWmxlT25hYzZ1cjJONzNhVERpeEtNTVhPNDAzeGlTNV9BaWl2YkE1TXJSR0tPYjlROUxZWGhTU1o1dlpFS2RnZFVyRE5qMDYtOHNoUHhnbkYxX0hnMXFTREJQbUVWLVVHWDlR?oc=5",
+      "driver": "mining_supply",
+      "driverLabel": "Mining / Supply",
+      "topic": "tech_solar_ai",
+      "topicLabel": "Solar, AI & EV Tech",
+      "sentiment": "bullish",
+      "goldImpact": 0.193,
+      "silverImpact": 0.551,
+      "sourceTier": 3,
+      "recencyWeight": 0.913,
+      "weight": 0.685,
       "clusterCount": 1,
       "noveltyMult": 1
     },
@@ -8689,29 +8707,11 @@
       "topic": "tech_solar_ai",
       "topicLabel": "Solar, AI & EV Tech",
       "sentiment": "bearish",
-      "goldImpact": -0.23,
-      "silverImpact": -0.615,
+      "goldImpact": -0.228,
+      "silverImpact": -0.61,
       "sourceTier": 2,
-      "recencyWeight": 0.615,
-      "weight": 0.615,
-      "clusterCount": 1,
-      "noveltyMult": 1
-    },
-    {
-      "title": "LNG tanker catches fire following attack in Strait of Hormuz - safety4sea",
-      "source": "safety4sea",
-      "publishedAt": "2026-12-08T11:03:37.000Z",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOV1NUaExBM3VoX2FBWldjdElwak9aUU15bHBBZ2VkNzFaZlRWSXZEclU2bGFRLUh6ZEdKbmRTUUZGRnpPVnlhVnNIQUN0M2JUMUNpSjEzQWFtOEo2ckhELTBiYjI4WGR6NFFPRTdld2JxS0loVVVKV0hFQnREcEtRQm5BZHREQjhFY2R1Sw?oc=5",
-      "driver": "geopolitics",
-      "driverLabel": "Geopolitics",
-      "topic": "geo_space",
-      "topicLabel": "World & Space",
-      "sentiment": "bullish",
-      "goldImpact": 0.537,
-      "silverImpact": 0.35,
-      "sourceTier": 3,
-      "recencyWeight": 0.929,
-      "weight": 0.697,
+      "recencyWeight": 0.61,
+      "weight": 0.61,
       "clusterCount": 1,
       "noveltyMult": 1
     },
@@ -8725,11 +8725,29 @@
       "topic": "geo_space",
       "topicLabel": "World & Space",
       "sentiment": "bullish",
-      "goldImpact": 0.29,
-      "silverImpact": 0.559,
+      "goldImpact": 0.289,
+      "silverImpact": 0.556,
       "sourceTier": 3,
-      "recencyWeight": 0.89,
-      "weight": 0.667,
+      "recencyWeight": 0.885,
+      "weight": 0.664,
+      "clusterCount": 1,
+      "noveltyMult": 1
+    },
+    {
+      "title": "LNG tanker catches fire following attack in Strait of Hormuz - safety4sea",
+      "source": "safety4sea",
+      "publishedAt": "2026-12-08T11:03:37.000Z",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOV1NUaExBM3VoX2FBWldjdElwak9aUU15bHBBZ2VkNzFaZlRWSXZEclU2bGFRLUh6ZEdKbmRTUUZGRnpPVnlhVnNIQUN0M2JUMUNpSjEzQWFtOEo2ckhELTBiYjI4WGR6NFFPRTdld2JxS0loVVVKV0hFQnREcEtRQm5BZHREQjhFY2R1Sw?oc=5",
+      "driver": "geopolitics",
+      "driverLabel": "Geopolitics",
+      "topic": "geo_space",
+      "topicLabel": "World & Space",
+      "sentiment": "bullish",
+      "goldImpact": 0.531,
+      "silverImpact": 0.346,
+      "sourceTier": 3,
+      "recencyWeight": 0.919,
+      "weight": 0.689,
       "clusterCount": 1,
       "noveltyMult": 1
     },
@@ -8743,11 +8761,11 @@
       "topic": "central_banks",
       "topicLabel": "Central Banks & BRICS",
       "sentiment": "bullish",
-      "goldImpact": 0.528,
-      "silverImpact": 0.344,
+      "goldImpact": 0.525,
+      "silverImpact": 0.343,
       "sourceTier": 3,
-      "recencyWeight": 0.913,
-      "weight": 0.685,
+      "recencyWeight": 0.909,
+      "weight": 0.682,
       "clusterCount": 1,
       "noveltyMult": 1
     },
@@ -8761,11 +8779,11 @@
       "topic": "geo_space",
       "topicLabel": "World & Space",
       "sentiment": "bullish",
-      "goldImpact": 0.525,
-      "silverImpact": 0.343,
+      "goldImpact": 0.52,
+      "silverImpact": 0.339,
       "sourceTier": 3,
-      "recencyWeight": 0.909,
-      "weight": 0.682,
+      "recencyWeight": 0.9,
+      "weight": 0.675,
       "clusterCount": 1,
       "noveltyMult": 1
     },
@@ -8779,11 +8797,11 @@
       "topic": "macro_debt",
       "topicLabel": "Macro, Debt & Banks",
       "sentiment": "bearish",
-      "goldImpact": -0.476,
-      "silverImpact": -0.476,
+      "goldImpact": -0.472,
+      "silverImpact": -0.472,
       "sourceTier": 3,
-      "recencyWeight": 0.947,
-      "weight": 0.71,
+      "recencyWeight": 0.939,
+      "weight": 0.704,
       "clusterCount": 1,
       "noveltyMult": 1
     },
@@ -8797,13 +8815,31 @@
       "topic": "central_banks",
       "topicLabel": "Central Banks & BRICS",
       "sentiment": "bearish",
-      "goldImpact": -0.53,
-      "silverImpact": -0.53,
+      "goldImpact": -0.525,
+      "silverImpact": -0.525,
       "sourceTier": 3,
-      "recencyWeight": 0.844,
-      "weight": 0.633,
+      "recencyWeight": 0.836,
+      "weight": 0.627,
       "clusterCount": 4,
       "noveltyMult": 1.25
+    },
+    {
+      "title": "Gold Price Slips Below $3,800 After Brief Spike as Strong Dollar and Looming Fed Rate Hike Weigh on Bullion - International Business Times Australia",
+      "source": "International Business Times Australia",
+      "publishedAt": "2026-12-07T09:57:57.000Z",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9zLVFWZUpFaHVmanFhejk5bnU1UENOejZiTVJ2S0NXYk94ZUY2VnlZM2tMY3o1QWVvZlRnOU9GMkQ1U3lmMzdrRmJFR1VXLWVGd0IwUGUyMzhCSmNDMGZhVy1ncTV1RzJKZ3hDeWVvdVpBM29Bdm5qZHNucw?oc=5",
+      "driver": "rates_usd",
+      "driverLabel": "Real Yields",
+      "topic": "macro_debt",
+      "topicLabel": "Macro, Debt & Banks",
+      "sentiment": "bearish",
+      "goldImpact": -0.549,
+      "silverImpact": -0.549,
+      "sourceTier": 3,
+      "recencyWeight": 0.732,
+      "weight": 0.549,
+      "clusterCount": 1,
+      "noveltyMult": 1
     },
     {
       "title": "The Reserve Bank of Australia holds rates steady after five consecutive hikes! A rate hike by the Federal Reserve this week is all but certain; will it provide clues about rate cuts next year? - Moomoo",
@@ -8815,11 +8851,11 @@
       "topic": "macro_debt",
       "topicLabel": "Macro, Debt & Banks",
       "sentiment": "bearish",
-      "goldImpact": -0.452,
-      "silverImpact": -0.452,
+      "goldImpact": -0.448,
+      "silverImpact": -0.448,
       "sourceTier": 3,
-      "recencyWeight": 0.899,
-      "weight": 0.674,
+      "recencyWeight": 0.891,
+      "weight": 0.668,
       "clusterCount": 1,
       "noveltyMult": 1
     },
@@ -8828,24 +8864,6 @@
       "source": "Crux Investor",
       "publishedAt": "2026-12-04T11:11:17.000Z",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQa1Ztcl8zdndNRlN2cW4tVnNER3FIU0pvZzlsMmZXalBOTFRyaHFQQ1E5WkRWVUgwaW93YjQwSWlQZmRZcGZQOFA3endVOTV3bnVpbTJ0LUpPdTBDX09IRUtsRS04aGpDNDkwc2VtNUQ4c1d1SHJrWmFGOHRLZVRmRVlYUHE1aDh1am5Bd2hpNUJOVi1rSEJJeGt3TU85NzFwekJsa1JCeXFfaUNM?oc=5",
-      "driver": "central_banks",
-      "driverLabel": "Central Banks",
-      "topic": "central_banks",
-      "topicLabel": "Central Banks & BRICS",
-      "sentiment": "bullish",
-      "goldImpact": 0.471,
-      "silverImpact": 0.307,
-      "sourceTier": 2,
-      "recencyWeight": 0.611,
-      "weight": 0.611,
-      "clusterCount": 1,
-      "noveltyMult": 1
-    },
-    {
-      "title": "Central Bank Gold Buying Marches On In October - Seeking Alpha",
-      "source": "Seeking Alpha",
-      "publishedAt": "2026-12-04T10:10:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYmEyRU55YUMyODZqUWpnVk4wdzBCamt3VkFFek1FV01Sc0F1eFlkR0FfZURwbWdZN0RxeUVQWTdCbGpWWE53RkpKM0VTSlpuSnl2am5OaVZET0huRWF6OXFFRkZ4MjlkNm5XcnJBS2Y3V25mQ2pWbExYUmQ5M2d1OFVPRnUxeGRFY0VTUQ?oc=5",
       "driver": "central_banks",
       "driverLabel": "Central Banks",
       "topic": "central_banks",
@@ -8860,6 +8878,24 @@
       "noveltyMult": 1
     },
     {
+      "title": "Central Bank Gold Buying Marches On In October - Seeking Alpha",
+      "source": "Seeking Alpha",
+      "publishedAt": "2026-12-04T10:10:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYmEyRU55YUMyODZqUWpnVk4wdzBCamt3VkFFek1FV01Sc0F1eFlkR0FfZURwbWdZN0RxeUVQWTdCbGpWWE53RkpKM0VTSlpuSnl2am5OaVZET0huRWF6OXFFRkZ4MjlkNm5XcnJBS2Y3V25mQ2pWbExYUmQ5M2d1OFVPRnUxeGRFY0VTUQ?oc=5",
+      "driver": "central_banks",
+      "driverLabel": "Central Banks",
+      "topic": "central_banks",
+      "topicLabel": "Central Banks & BRICS",
+      "sentiment": "bullish",
+      "goldImpact": 0.466,
+      "silverImpact": 0.304,
+      "sourceTier": 2,
+      "recencyWeight": 0.605,
+      "weight": 0.605,
+      "clusterCount": 1,
+      "noveltyMult": 1
+    },
+    {
       "title": "Dubai gold prices fall Dh3.5 per gram as stronger dollar weighs on market - Khaleej Times",
       "source": "Khaleej Times",
       "publishedAt": "2026-12-07T05:24:51.000Z",
@@ -8869,29 +8905,11 @@
       "topic": "asia_retail",
       "topicLabel": "India, China & Retail",
       "sentiment": "bearish",
-      "goldImpact": -0.472,
-      "silverImpact": -0.472,
+      "goldImpact": -0.467,
+      "silverImpact": -0.467,
       "sourceTier": 3,
-      "recencyWeight": 0.707,
-      "weight": 0.53,
-      "clusterCount": 1,
-      "noveltyMult": 1
-    },
-    {
-      "title": "Nio to Take Retail Investors’ Questions as U.S. Stock Sinks to 2020 Low - Electric Vehicles",
-      "source": "Electric Vehicles",
-      "publishedAt": "2026-12-08T09:41:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSV9vSVZUXzF1OG1VU0FoQlctUjdoWi1BZ19nRzZ3TzFMeEROMUUzaGdEYWtWYWtPMEpXbEIzakQySk9ENFk2RHdPcWJKWlJqOWNZTk1VVnVIUUtfT2ZmQUdaLVJnMVNWUXVaRnBxRlZWTDlIZ2dpbUhKaFRqOVRDM2FFUC1WQThkZzZCSlZENDRacHVPYXRZQWNOZG5jMVA4NXNaNWtn?oc=5",
-      "driver": "equities",
-      "driverLabel": "Equities",
-      "topic": "tech_solar_ai",
-      "topicLabel": "Solar, AI & EV Tech",
-      "sentiment": "bullish",
-      "goldImpact": 0.156,
-      "silverImpact": 0.447,
-      "sourceTier": 3,
-      "recencyWeight": 0.741,
-      "weight": 0.556,
+      "recencyWeight": 0.7,
+      "weight": 0.525,
       "clusterCount": 1,
       "noveltyMult": 1
     },
@@ -8905,11 +8923,11 @@
       "topic": "macro_debt",
       "topicLabel": "Macro, Debt & Banks",
       "sentiment": "bullish",
-      "goldImpact": 0.413,
-      "silverImpact": 0.138,
+      "goldImpact": 0.398,
+      "silverImpact": 0.133,
       "sourceTier": 1,
-      "recencyWeight": 0.47,
-      "weight": 0.587,
+      "recencyWeight": 0.453,
+      "weight": 0.566,
       "clusterCount": 1,
       "noveltyMult": 1
     },
@@ -8923,11 +8941,11 @@
       "topic": "macro_debt",
       "topicLabel": "Macro, Debt & Banks",
       "sentiment": "bullish",
-      "goldImpact": 0.389,
-      "silverImpact": 0.389,
+      "goldImpact": 0.385,
+      "silverImpact": 0.385,
       "sourceTier": 3,
-      "recencyWeight": 0.774,
-      "weight": 0.581,
+      "recencyWeight": 0.767,
+      "weight": 0.575,
       "clusterCount": 1,
       "noveltyMult": 1
     },
@@ -8941,11 +8959,11 @@
       "topic": "macro_debt",
       "topicLabel": "Macro, Debt & Banks",
       "sentiment": "bearish",
-      "goldImpact": -0.387,
-      "silverImpact": -0.387,
+      "goldImpact": -0.383,
+      "silverImpact": -0.383,
       "sourceTier": 3,
-      "recencyWeight": 0.77,
-      "weight": 0.578,
+      "recencyWeight": 0.763,
+      "weight": 0.572,
       "clusterCount": 1,
       "noveltyMult": 1
     },
@@ -8959,11 +8977,11 @@
       "topic": "geo_space",
       "topicLabel": "World & Space",
       "sentiment": "bearish",
-      "goldImpact": -0.433,
-      "silverImpact": -0.433,
+      "goldImpact": -0.429,
+      "silverImpact": -0.429,
       "sourceTier": 3,
-      "recencyWeight": 0.648,
-      "weight": 0.486,
+      "recencyWeight": 0.642,
+      "weight": 0.482,
       "clusterCount": 1,
       "noveltyMult": 1
     },
@@ -8977,11 +8995,11 @@
       "topic": "macro_debt",
       "topicLabel": "Macro, Debt & Banks",
       "sentiment": "bearish",
-      "goldImpact": -0.375,
-      "silverImpact": -0.375,
+      "goldImpact": -0.371,
+      "silverImpact": -0.371,
       "sourceTier": 3,
-      "recencyWeight": 0.746,
-      "weight": 0.559,
+      "recencyWeight": 0.739,
+      "weight": 0.554,
       "clusterCount": 1,
       "noveltyMult": 1
     },
@@ -8995,11 +9013,11 @@
       "topic": "geo_space",
       "topicLabel": "World & Space",
       "sentiment": "bullish",
-      "goldImpact": 0.375,
-      "silverImpact": 0.375,
+      "goldImpact": 0.371,
+      "silverImpact": 0.371,
       "sourceTier": 3,
-      "recencyWeight": 0.746,
-      "weight": 0.559,
+      "recencyWeight": 0.739,
+      "weight": 0.554,
       "clusterCount": 1,
       "noveltyMult": 1
     },
@@ -9013,11 +9031,29 @@
       "topic": "central_banks",
       "topicLabel": "Central Banks & BRICS",
       "sentiment": "bullish",
-      "goldImpact": 0.442,
-      "silverImpact": 0.295,
+      "goldImpact": 0.44,
+      "silverImpact": 0.294,
       "sourceTier": 3,
-      "recencyWeight": 0.589,
-      "weight": 0.442,
+      "recencyWeight": 0.586,
+      "weight": 0.44,
+      "clusterCount": 1,
+      "noveltyMult": 1
+    },
+    {
+      "title": "MDA’s busy week includes satellite launch, annual report - Vancouver Sun",
+      "source": "Vancouver Sun",
+      "publishedAt": "2026-12-05T10:17:27.000Z",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRWx4eHMwNEtDR2xOMXpEWFROcmxGUl92UVpfVXdWNzFXTzk0cENGcjhLSGNCakxHdFhVdGY4TGxNdnNEZjdkYnl1WHZwQ1dxd0ZvYThPUnFjbmJJZFJzLTF4MkstLXQ0OURxdzhIQ1JscW5xTjdKZWhPUGw5WWE2SDNSN3FZTFBfaFFESVpB?oc=5",
+      "driver": "mining_supply",
+      "driverLabel": "Mining / Supply",
+      "topic": "geo_space",
+      "topicLabel": "World & Space",
+      "sentiment": "bullish",
+      "goldImpact": 0.206,
+      "silverImpact": 0.396,
+      "sourceTier": 3,
+      "recencyWeight": 0.63,
+      "weight": 0.473,
       "clusterCount": 1,
       "noveltyMult": 1
     },
@@ -9031,11 +9067,11 @@
       "topic": "geo_space",
       "topicLabel": "World & Space",
       "sentiment": "bullish",
-      "goldImpact": 0.375,
-      "silverImpact": 0.245,
+      "goldImpact": 0.371,
+      "silverImpact": 0.242,
       "sourceTier": 3,
-      "recencyWeight": 0.649,
-      "weight": 0.487,
+      "recencyWeight": 0.642,
+      "weight": 0.482,
       "clusterCount": 1,
       "noveltyMult": 1
     },
@@ -9049,47 +9085,11 @@
       "topic": "geo_space",
       "topicLabel": "World & Space",
       "sentiment": "bullish",
-      "goldImpact": 0.291,
-      "silverImpact": 0.326,
+      "goldImpact": 0.288,
+      "silverImpact": 0.322,
       "sourceTier": 3,
-      "recencyWeight": 0.72,
-      "weight": 0.54,
-      "clusterCount": 1,
-      "noveltyMult": 1
-    },
-    {
-      "title": "Today's USD exchange rate (December 7): The USD continues to be supported by expectations of monetary tightening. - Vietnam.vn",
-      "source": "Vietnam.vn",
-      "publishedAt": "2026-12-06T23:50:34.000Z",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdTZaLVdUOVpSNlNQRWNQdy1nb1hwSjdTZHJSdzVtRnZlUnVCa2lkTElCaU9ic3Rtc2NVZ21iVk5SbkQ4RUVnTTNPb1ZEMEtJVmZ5bFFudDdzcEs3RTNxYTZhSEhNdEZFckgybDgxVmVWMkRfQVpTeEprXzhVOWM3REJTNjRrNTVSTktBdEV3UldtcEtWcXM1UWxJUDA2Tkt3Z0k3b3dMZUswNnNabms4?oc=5",
-      "driver": "rates_usd",
-      "driverLabel": "Real Yields",
-      "topic": "macro_debt",
-      "topicLabel": "Macro, Debt & Banks",
-      "sentiment": "bearish",
-      "goldImpact": -0.337,
-      "silverImpact": -0.337,
-      "sourceTier": 3,
-      "recencyWeight": 0.67,
-      "weight": 0.503,
-      "clusterCount": 1,
-      "noveltyMult": 1
-    },
-    {
-      "title": "Trump calls for ‘giant’ rate cut ahead of Federal Reserve meeting - Al Jazeera",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-06T23:31:47.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMHpRZEt2d3dEa0dnQUNhc2JpczBERmEtV184dThWRlYyb0hOWkhQSFVEY0hOZ0NiZTl4eFFrd0JrblRiM2FweC1SRjZMWUZidjZxbzQxOG5mYmtyUG9iR0d3cTVzNXVTMjBUWEpuX2pncVZROFdvVmpHb3pQM0Rabm1tUjlyX2lMSlJZQ3VpT1lVWjBISnNUaFhkR2VUQ2o2bm9GZkw3LWlkRkXSAbABQVVfeXFMUE41SFhhcGJMVWduV3lsSS12bjFRQ3YtNnJPb2NYZWowb0F2OGxydFMzVDZnOUdrUmlGZ2s3OGVOZk5OWWNQbjZBZFZwX0s3ZVVIdFREQU9ETWhzY1Qyc0Z2NHoyLWJ6dWFRRW85Q0pJU0thaWlSYTlIX2lqd3c4N29VWnNXbkJ1MDB5QXNlV1pFRFAtVFpFdGNoVkNTbHU0b1hFVnRCWWh0bDVHa0lRLXM",
-      "driver": "rates_usd",
-      "driverLabel": "Real Yields",
-      "topic": "macro_debt",
-      "topicLabel": "Macro, Debt & Banks",
-      "sentiment": "bullish",
-      "goldImpact": 0.336,
-      "silverImpact": 0.336,
-      "sourceTier": 3,
-      "recencyWeight": 0.668,
-      "weight": 0.501,
+      "recencyWeight": 0.712,
+      "weight": 0.534,
       "clusterCount": 1,
       "noveltyMult": 1
     },
@@ -9106,10 +9106,28 @@
       "goldImpact": 0,
       "silverImpact": 0,
       "sourceTier": 1,
-      "recencyWeight": 0.894,
-      "weight": 1.117,
+      "recencyWeight": 0.889,
+      "weight": 1.111,
       "clusterCount": 2,
       "noveltyMult": 1.125
+    },
+    {
+      "title": "Trump calls for ‘giant’ rate cut ahead of Federal Reserve meeting - Al Jazeera",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-06T23:31:47.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMHpRZEt2d3dEa0dnQUNhc2JpczBERmEtV184dThWRlYyb0hOWkhQSFVEY0hOZ0NiZTl4eFFrd0JrblRiM2FweC1SRjZMWUZidjZxbzQxOG5mYmtyUG9iR0d3cTVzNXVTMjBUWEpuX2pncVZROFdvVmpHb3pQM0Rabm1tUjlyX2lMSlJZQ3VpT1lVWjBISnNUaFhkR2VUQ2o2bm9GZkw3LWlkRkXSAbABQVVfeXFMUE41SFhhcGJMVWduV3lsSS12bjFRQ3YtNnJPb2NYZWowb0F2OGxydFMzVDZnOUdrUmlGZ2s3OGVOZk5OWWNQbjZBZFZwX0s3ZVVIdFREQU9ETWhzY1Qyc0Z2NHoyLWJ6dWFRRW85Q0pJU0thaWlSYTlIX2lqd3c4N29VWnNXbkJ1MDB5QXNlV1pFRFAtVFpFdGNoVkNTbHU0b1hFVnRCWWh0bDVHa0lRLXM",
+      "driver": "rates_usd",
+      "driverLabel": "Real Yields",
+      "topic": "macro_debt",
+      "topicLabel": "Macro, Debt & Banks",
+      "sentiment": "bullish",
+      "goldImpact": 0.333,
+      "silverImpact": 0.333,
+      "sourceTier": 3,
+      "recencyWeight": 0.662,
+      "weight": 0.497,
+      "clusterCount": 1,
+      "noveltyMult": 1
     },
     {
       "title": "Eutelsat Prepares First 32-Satellite Launch for OneWeb Renewal Fleet - SatNews Publishers",
@@ -9121,11 +9139,11 @@
       "topic": "geo_space",
       "topicLabel": "World & Space",
       "sentiment": "bullish",
-      "goldImpact": 0.193,
-      "silverImpact": 0.372,
+      "goldImpact": 0.192,
+      "silverImpact": 0.37,
       "sourceTier": 3,
-      "recencyWeight": 0.592,
-      "weight": 0.444,
+      "recencyWeight": 0.589,
+      "weight": 0.442,
       "clusterCount": 1,
       "noveltyMult": 1
     },
@@ -9139,11 +9157,11 @@
       "topic": "central_banks",
       "topicLabel": "Central Banks & BRICS",
       "sentiment": "bullish",
-      "goldImpact": 0.341,
-      "silverImpact": 0.223,
+      "goldImpact": 0.339,
+      "silverImpact": 0.221,
       "sourceTier": 3,
-      "recencyWeight": 0.59,
-      "weight": 0.443,
+      "recencyWeight": 0.587,
+      "weight": 0.44,
       "clusterCount": 1,
       "noveltyMult": 1
     },
@@ -9158,18 +9176,18 @@
       "topicLabel": "Solar, AI & EV Tech",
       "sentiment": "bullish",
       "goldImpact": 0.12,
-      "silverImpact": 0.344,
+      "silverImpact": 0.343,
       "sourceTier": 2,
-      "recencyWeight": 0.428,
-      "weight": 0.428,
+      "recencyWeight": 0.426,
+      "weight": 0.426,
       "clusterCount": 1,
       "noveltyMult": 1
     },
     {
-      "title": "Nvidia chip sellers favor U.S. data center deals as China curbs hit, sources tell CNBC - CNBC",
+      "title": "Nvidia chip sellers target U.S. data center deals as China curbs hit - CNBC",
       "source": "CNBC",
       "publishedAt": "2026-12-08T11:51:46.000Z",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1KVUhKWlpadXBRTFhjb3dtYTRSVjl5b2dsS1V6eS1fUWJRbzMwV0xMSHNCandJV0VlZW01WDJsVXFpRGh5cjgxZnZQU1RQNzM0SDVGaU5tRDJtbHJlbUs1Yklqci1zSDVqYnFqdFVROW5GbEZNRUFGSTNLSG7SAYIBQVVfeXFMUGoyeFNWMVlVdkQ5NGlzNlZMNjZjRDdMVEp5Y3gwVU5scjlLOVJWcnB0LUNkemRCYWdxdTZMaVlxU2x3LVJHNGY4SzdEek92NFdwczFKa25oQ0VwaDNQWkJnUmh6cVlmSzZZYWwwRk1ybld4YVh1NE9QVkpCOHBvVXAxZw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1KVUhKWlpadXBRTFhjb3dtYTRSVjl5b2dsS1V6eS1fUWJRbzMwV0xMSHNCandJV0VlZW01WDJsVXFpRGh5cjgxZnZQU1RQNzM0SDVGaU5tRDJtbHJlbUs1Yklqci1zSDVqYnFqdFVROW5GbEZNRUFGSTNLSG4?oc=5",
       "driver": "mining_supply",
       "driverLabel": "Mining / Supply",
       "topic": "tech_solar_ai",
@@ -9178,26 +9196,26 @@
       "goldImpact": 0,
       "silverImpact": 0,
       "sourceTier": 2,
-      "recencyWeight": 0.968,
-      "weight": 0.968,
+      "recencyWeight": 0.963,
+      "weight": 0.963,
       "clusterCount": 1,
       "noveltyMult": 1
     },
     {
-      "title": "China’s DeepSeek Doubles Down On Domestic AI Hardware With Massive 160,000 Huawei Ascend Chip Cluster For Gigawatt Computing Center, Leaving NVIDIA In The Dust - Wccftech",
-      "source": "Wccftech",
-      "publishedAt": "2026-12-03T18:02:21.000Z",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPelZ5UERPRHI1eWlzdTVTUEpTeGE3VjZyZkptUmVlem1qVUdLS215WThBUmpncG4taFFHR2xSNmhDcFZKbzlnM0pucGtqLWhEN0prcTJSaGVlTGQzT3hqQTQ5V0tYWHA3aC16ejJDWWFISFhzUDJHZFNDSmU1cldXdFJXYnNHc3BHaW1OUjFnSjFaNHY30gGaAUFVX3lxTE9HRnpLT1N1Q0ZNZG9SQW92bVZjOXBZVHpGZVBWZl9EYXhpRzloM2ZsYzBfWFpDRktQWEY5UmVLQ0F5RmNNWHhfX0ktaEoxdl9yZ3QtbmRubTU3bDNzRjJ3amFWeWd4aElwcVB6bWNkcUtGWm5EX0EzN2JYMXQ4NWJoZ1lyaEdFdkJON21iMXA0TWVlTlc2cGhlbXc?oc=5",
+      "title": "Why Bloom Energy Stock Is Gaining Attention Over A SpaceX Data Center Proposal - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "publishedAt": "2026-12-08T02:08:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNc2dNQ0JrMkFjcVh6c0hFUGYtSGVyeDZpQWlvV1Y3M2hFQ2VjU0lvUXlzQW5VZ25CYzhyZ0VmZTBEdjRzMzBzSEp1NUdzb0xKeExmU0V3TzVfclItN0RVekdodjlfSHNZeVQ1c3UxZzBSN29WakQtWDBnUVNESUxkVlF4enU0VG1xZ09pcjQ3S0hnUHJGTGI5ZS1yaw?oc=5",
       "driver": "mining_supply",
       "driverLabel": "Mining / Supply",
-      "topic": "tech_solar_ai",
-      "topicLabel": "Solar, AI & EV Tech",
-      "sentiment": "bullish",
-      "goldImpact": 0.141,
-      "silverImpact": 0.377,
-      "sourceTier": 3,
-      "recencyWeight": 0.502,
-      "weight": 0.377,
+      "topic": "geo_space",
+      "topicLabel": "World & Space",
+      "sentiment": "neutral",
+      "goldImpact": 0,
+      "silverImpact": 0,
+      "sourceTier": 2,
+      "recencyWeight": 0.91,
+      "weight": 0.91,
       "clusterCount": 1,
       "noveltyMult": 1
     },
@@ -9212,10 +9230,10 @@
       "topicLabel": "Solar, AI & EV Tech",
       "sentiment": "bullish",
       "goldImpact": 0.116,
-      "silverImpact": 0.332,
+      "silverImpact": 0.33,
       "sourceTier": 3,
-      "recencyWeight": 0.551,
-      "weight": 0.413,
+      "recencyWeight": 0.548,
+      "weight": 0.411,
       "clusterCount": 1,
       "noveltyMult": 1
     },
@@ -9229,19 +9247,19 @@
       "topic": "tech_solar_ai",
       "topicLabel": "Solar, AI & EV Tech",
       "sentiment": "bullish",
-      "goldImpact": 0.11,
-      "silverImpact": 0.314,
+      "goldImpact": 0.109,
+      "silverImpact": 0.313,
       "sourceTier": 1,
-      "recencyWeight": 0.312,
-      "weight": 0.39,
+      "recencyWeight": 0.311,
+      "weight": 0.389,
       "clusterCount": 1,
       "noveltyMult": 1
     },
     {
-      "title": "SMIC Co-Founder Predicts China’s Semiconductor Industry Will Stand “Shoulder To Shoulder” With The U.S. By 2032, Despite Being Unable To Scale Past The 7nm Barrier - Wccftech",
-      "source": "Wccftech",
-      "publishedAt": "2026-12-08T16:58:10.000Z",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdEdwaGxWRVhVUG9GSGZoVjd0ampraWN5ZzRZVEctRVhEblByYTJ4VGNNYmtVT2sxVlE2SUdPLTJTY2k1STN0YnhPQVJiTS00U2QtbmNaYXU4UW5YMDhheGRRSDdkSTFtS1Bud1ZnY252OG1UaTlaX1hRMEhtMVFYaThRaDZDTWlJdWhDetIBkgFBVV95cUxNWE9ZN2Q4VFhaLTRhM2lHNGozVTBtYVFYcl9oM2s5aTdFWHQ1QmhIQkN0TG1YVFFPRFZtdXVaOWwteHBLa1dfdTFYdUhObU10aXA1Z2V6R3hWb1VyS3g2dkNCclNOajBYTVh6ektOZ1hQOTk5c0ItZVYwLVJFOF9rSVV3UnBwZnJqd25fWFZmVFZzQQ?oc=5",
+      "title": "Nvidia’s top lawyer tells Congress Huawei is the real threat to US AI leadership - Crypto Briefing",
+      "source": "Crypto Briefing",
+      "publishedAt": "2026-12-08T17:18:37.000Z",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1LbExtZVMybm1waUdyZGFaWE92aUY2TTROcEx0bzZiTWpfNzZMVmhZeHJud3F2V2d4OEhyUXNTTzB3X1FHRVlaYTlhdFdjZGFxT0F5ZHBaUUZiZkdPVnFjakNid3RTb1QzYUNhQ2Jn?oc=5",
       "driver": "mining_supply",
       "driverLabel": "Mining / Supply",
       "topic": "tech_solar_ai",
@@ -9250,8 +9268,8 @@
       "goldImpact": 0,
       "silverImpact": 0,
       "sourceTier": 3,
-      "recencyWeight": 0.997,
-      "weight": 0.748,
+      "recencyWeight": 0.994,
+      "weight": 0.746,
       "clusterCount": 1,
       "noveltyMult": 1
     },
@@ -9268,8 +9286,26 @@
       "goldImpact": 0,
       "silverImpact": 0,
       "sourceTier": 3,
-      "recencyWeight": 0.998,
-      "weight": 0.748,
+      "recencyWeight": 0.992,
+      "weight": 0.744,
+      "clusterCount": 1,
+      "noveltyMult": 1
+    },
+    {
+      "title": "SMIC Co-Founder Predicts China’s Semiconductor Industry Will Stand “Shoulder To Shoulder” With The U.S. By 2032, Despite Being Unable To Scale Past The 7nm Barrier - Wccftech",
+      "source": "Wccftech",
+      "publishedAt": "2026-12-08T16:58:10.000Z",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdEdwaGxWRVhVUG9GSGZoVjd0ampraWN5ZzRZVEctRVhEblByYTJ4VGNNYmtVT2sxVlE2SUdPLTJTY2k1STN0YnhPQVJiTS00U2QtbmNaYXU4UW5YMDhheGRRSDdkSTFtS1Bud1ZnY252OG1UaTlaX1hRMEhtMVFYaThRaDZDTWlJdWhDetIBkgFBVV95cUxNWE9ZN2Q4VFhaLTRhM2lHNGozVTBtYVFYcl9oM2s5aTdFWHQ1QmhIQkN0TG1YVFFPRFZtdXVaOWwteHBLa1dfdTFYdUhObU10aXA1Z2V6R3hWb1VyS3g2dkNCclNOajBYTVh6ektOZ1hQOTk5c0ItZVYwLVJFOF9rSVV3UnBwZnJqd25fWFZmVFZzQQ?oc=5",
+      "driver": "mining_supply",
+      "driverLabel": "Mining / Supply",
+      "topic": "tech_solar_ai",
+      "topicLabel": "Solar, AI & EV Tech",
+      "sentiment": "neutral",
+      "goldImpact": 0,
+      "silverImpact": 0,
+      "sourceTier": 3,
+      "recencyWeight": 0.992,
+      "weight": 0.744,
       "clusterCount": 1,
       "noveltyMult": 1
     },
@@ -9286,8 +9322,8 @@
       "goldImpact": 0,
       "silverImpact": 0,
       "sourceTier": 3,
-      "recencyWeight": 0.994,
-      "weight": 0.746,
+      "recencyWeight": 0.989,
+      "weight": 0.742,
       "clusterCount": 1,
       "noveltyMult": 1
     },
@@ -9304,8 +9340,8 @@
       "goldImpact": 0,
       "silverImpact": 0,
       "sourceTier": 3,
-      "recencyWeight": 0.99,
-      "weight": 0.742,
+      "recencyWeight": 0.985,
+      "weight": 0.739,
       "clusterCount": 1,
       "noveltyMult": 1
     },
@@ -9322,8 +9358,8 @@
       "goldImpact": 0,
       "silverImpact": 0,
       "sourceTier": 3,
-      "recencyWeight": 0.982,
-      "weight": 0.736,
+      "recencyWeight": 0.976,
+      "weight": 0.732,
       "clusterCount": 1,
       "noveltyMult": 1
     },
@@ -9340,10 +9376,10 @@
       "goldImpact": 0,
       "silverImpact": 0,
       "sourceTier": 3,
-      "recencyWeight": 0.979,
-      "weight": 0.734,
-      "clusterCount": 2,
-      "noveltyMult": 1.125
+      "recencyWeight": 0.974,
+      "weight": 0.73,
+      "clusterCount": 1,
+      "noveltyMult": 1
     },
     {
       "title": "AG Mayes battles Cochise County officials in SpaceX data center fight - Axios",
@@ -9358,26 +9394,8 @@
       "goldImpact": 0,
       "silverImpact": 0,
       "sourceTier": 3,
-      "recencyWeight": 0.977,
-      "weight": 0.733,
-      "clusterCount": 1,
-      "noveltyMult": 1
-    },
-    {
-      "title": "BYD's Flash-Charging Network Reaches China's Far North - Gasgoo",
-      "source": "Gasgoo",
-      "publishedAt": "2026-12-08T13:14:13.000Z",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYnpJMWJ2cktnWWx3SkU0ckhTeWl1OWM4WTllS2xtbWJNVnVKUG4tOFh6Tmtzdkl2eG5yTnJNQ3pVakhxSVpDdlNqNTJrSGZqeDhzMERhWDBXczhRR3UxYl9SMS1SaGF3WXFIY1VFb3pWbC10SDlLa3ZwY0dDUFJ3bWVkZmx1czhnU1lYU3Zfa2NVSTVDWHh0ODJHY1lBdDdHVmRmSU9GUXptZmtkZ28zSzVn?oc=5",
-      "driver": "mining_supply",
-      "driverLabel": "Mining / Supply",
-      "topic": "tech_solar_ai",
-      "topicLabel": "Solar, AI & EV Tech",
-      "sentiment": "neutral",
-      "goldImpact": 0,
-      "silverImpact": 0,
-      "sourceTier": 3,
-      "recencyWeight": 0.976,
-      "weight": 0.732,
+      "recencyWeight": 0.971,
+      "weight": 0.728,
       "clusterCount": 1,
       "noveltyMult": 1
     },
@@ -9394,26 +9412,26 @@
       "goldImpact": 0,
       "silverImpact": 0,
       "sourceTier": 3,
-      "recencyWeight": 0.975,
-      "weight": 0.731,
+      "recencyWeight": 0.97,
+      "weight": 0.728,
       "clusterCount": 1,
       "noveltyMult": 1
     },
     {
-      "title": "SpaceX’s Million-Satellite AI Vision: Is the Next Data Center Supply Chain in Orbit? - ARC Advisory",
-      "source": "ARC Advisory",
-      "publishedAt": "2026-12-08T12:00:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdWpxc0EzSnYweERYOFhKZ2lXeWZTQVlXTjltRFBTek53OXc0Y3lRRFNQVjNrWXdzalVXN1Rzc1Zvd0tKaVM4MG1ESkRRVzFZanVZdkVncHFjNERqUWdpR29YMEhjSmxHenJxTmRIb0E2UnZLNGc3UGRnbnIxNFNhWTk5OWNnTVhJNldJWFRId19GbFNLTmJHYkdEc1UzZlZm?oc=5",
+      "title": "BYD's Flash-Charging Network Reaches China's Far North - Gasgoo",
+      "source": "Gasgoo",
+      "publishedAt": "2026-12-08T13:14:13.000Z",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYnpJMWJ2cktnWWx3SkU0ckhTeWl1OWM4WTllS2xtbWJNVnVKUG4tOFh6Tmtzdkl2eG5yTnJNQ3pVakhxSVpDdlNqNTJrSGZqeDhzMERhWDBXczhRR3UxYl9SMS1SaGF3WXFIY1VFb3pWbC10SDlLa3ZwY0dDUFJ3bWVkZmx1czhnU1lYU3Zfa2NVSTVDWHh0ODJHY1lBdDdHVmRmSU9GUXptZmtkZ28zSzVn?oc=5",
       "driver": "mining_supply",
       "driverLabel": "Mining / Supply",
-      "topic": "geo_space",
-      "topicLabel": "World & Space",
+      "topic": "tech_solar_ai",
+      "topicLabel": "Solar, AI & EV Tech",
       "sentiment": "neutral",
       "goldImpact": 0,
       "silverImpact": 0,
       "sourceTier": 3,
-      "recencyWeight": 0.969,
-      "weight": 0.727,
+      "recencyWeight": 0.971,
+      "weight": 0.728,
       "clusterCount": 1,
       "noveltyMult": 1
     },
@@ -9430,8 +9448,8 @@
       "goldImpact": 0,
       "silverImpact": 0,
       "sourceTier": 3,
-      "recencyWeight": 0.963,
-      "weight": 0.722,
+      "recencyWeight": 0.958,
+      "weight": 0.718,
       "clusterCount": 1,
       "noveltyMult": 1
     },
@@ -9448,8 +9466,8 @@
       "goldImpact": 0,
       "silverImpact": 0,
       "sourceTier": 3,
-      "recencyWeight": 0.954,
-      "weight": 0.716,
+      "recencyWeight": 0.949,
+      "weight": 0.712,
       "clusterCount": 1,
       "noveltyMult": 1
     },
@@ -9466,8 +9484,8 @@
       "goldImpact": 0,
       "silverImpact": 0,
       "sourceTier": 3,
-      "recencyWeight": 0.928,
-      "weight": 0.696,
+      "recencyWeight": 0.923,
+      "weight": 0.692,
       "clusterCount": 1,
       "noveltyMult": 1
     },
@@ -9484,8 +9502,8 @@
       "goldImpact": 0,
       "silverImpact": 0,
       "sourceTier": 3,
-      "recencyWeight": 0.91,
-      "weight": 0.682,
+      "recencyWeight": 0.905,
+      "weight": 0.679,
       "clusterCount": 1,
       "noveltyMult": 1
     },
@@ -9502,8 +9520,8 @@
       "goldImpact": 0,
       "silverImpact": 0,
       "sourceTier": 3,
-      "recencyWeight": 0.908,
-      "weight": 0.681,
+      "recencyWeight": 0.903,
+      "weight": 0.677,
       "clusterCount": 1,
       "noveltyMult": 1
     },
@@ -9520,8 +9538,8 @@
       "goldImpact": 0,
       "silverImpact": 0,
       "sourceTier": 3,
-      "recencyWeight": 0.902,
-      "weight": 0.676,
+      "recencyWeight": 0.897,
+      "weight": 0.673,
       "clusterCount": 1,
       "noveltyMult": 1
     },
@@ -9538,8 +9556,8 @@
       "goldImpact": 0,
       "silverImpact": 0,
       "sourceTier": 3,
-      "recencyWeight": 0.897,
-      "weight": 0.673,
+      "recencyWeight": 0.892,
+      "weight": 0.669,
       "clusterCount": 1,
       "noveltyMult": 1
     },
@@ -9556,8 +9574,8 @@
       "goldImpact": 0,
       "silverImpact": 0,
       "sourceTier": 3,
-      "recencyWeight": 0.883,
-      "weight": 0.662,
+      "recencyWeight": 0.878,
+      "weight": 0.658,
       "clusterCount": 1,
       "noveltyMult": 1
     },
@@ -9574,8 +9592,8 @@
       "goldImpact": 0,
       "silverImpact": 0,
       "sourceTier": 3,
-      "recencyWeight": 0.824,
-      "weight": 0.618,
+      "recencyWeight": 0.82,
+      "weight": 0.615,
       "clusterCount": 1,
       "noveltyMult": 1
     },
@@ -9592,8 +9610,8 @@
       "goldImpact": 0,
       "silverImpact": 0,
       "sourceTier": 3,
-      "recencyWeight": 0.798,
-      "weight": 0.599,
+      "recencyWeight": 0.794,
+      "weight": 0.596,
       "clusterCount": 1,
       "noveltyMult": 1
     },
@@ -9610,8 +9628,26 @@
       "goldImpact": 0,
       "silverImpact": 0,
       "sourceTier": 3,
-      "recencyWeight": 0.628,
-      "weight": 0.471,
+      "recencyWeight": 0.625,
+      "weight": 0.469,
+      "clusterCount": 1,
+      "noveltyMult": 1
+    },
+    {
+      "title": "Earth-facing sunspot blasts M-class solar flare - Yahoo",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-04T19:00:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdXF3dG8zRVB6RW9FTDVaV1FsYkQwUC1QblczeThGakRWWEdzaDdYVGtXbFVsV3hZWFVfakNxSmJzSzY2ZUhYcGdDcFk3N0xwRzdrbl96MllKUzZSU3dMbVNXMkJpbHlwVjZrb01XQXUwVEtNaGN0Wk5ITEtxQURaRHBCVnI?oc=5",
+      "driver": "geopolitics",
+      "driverLabel": "Geopolitics",
+      "topic": "geo_space",
+      "topicLabel": "World & Space",
+      "sentiment": "bullish",
+      "goldImpact": 0.179,
+      "silverImpact": 0.2,
+      "sourceTier": 2,
+      "recencyWeight": 0.332,
+      "weight": 0.332,
       "clusterCount": 1,
       "noveltyMult": 1
     },
@@ -9628,26 +9664,8 @@
       "goldImpact": 0,
       "silverImpact": 0,
       "sourceTier": 3,
-      "recencyWeight": 0.552,
-      "weight": 0.414,
-      "clusterCount": 1,
-      "noveltyMult": 1
-    },
-    {
-      "title": "Chinese AI turns away from Nvidia - Asian Tech Roundup - Computing UK",
-      "source": "Computing UK",
-      "publishedAt": "2026-12-04T08:02:10.000Z",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZ0pkb3hKMWhoRHVTYURLbm9CNkpxOGhxSE5aUmpNeUhZXzZXOEljU3JVVU9CTm5nWWNkdVNrYXJyZ2ZCWGZyZnl4dU11WjZMcTNfcWh5MFN3WXk0UWlfQWQ2UU1LVXlzTVhkbkcycHRIRUN5UEtUMUtqYmRuQ2dFUlJIUHBFaWNzRkdvMllKTmE3bm8?oc=5",
-      "driver": "mining_supply",
-      "driverLabel": "Mining / Supply",
-      "topic": "tech_solar_ai",
-      "topicLabel": "Solar, AI & EV Tech",
-      "sentiment": "neutral",
-      "goldImpact": 0,
-      "silverImpact": 0,
-      "sourceTier": 3,
-      "recencyWeight": 0.544,
-      "weight": 0.408,
+      "recencyWeight": 0.549,
+      "weight": 0.412,
       "clusterCount": 1,
       "noveltyMult": 1
     },
@@ -9664,8 +9682,8 @@
       "goldImpact": 0,
       "silverImpact": 0,
       "sourceTier": 3,
-      "recencyWeight": 0.543,
-      "weight": 0.407,
+      "recencyWeight": 0.54,
+      "weight": 0.405,
       "clusterCount": 1,
       "noveltyMult": 1
     },
@@ -9682,8 +9700,8 @@
       "goldImpact": 0,
       "silverImpact": 0,
       "sourceTier": 3,
-      "recencyWeight": 0.525,
-      "weight": 0.394,
+      "recencyWeight": 0.522,
+      "weight": 0.392,
       "clusterCount": 1,
       "noveltyMult": 1
     },
@@ -9700,8 +9718,8 @@
       "goldImpact": 0,
       "silverImpact": 0,
       "sourceTier": 3,
-      "recencyWeight": 0.511,
-      "weight": 0.383,
+      "recencyWeight": 0.508,
+      "weight": 0.381,
       "clusterCount": 1,
       "noveltyMult": 1
     },
@@ -9718,8 +9736,8 @@
       "goldImpact": 0,
       "silverImpact": 0,
       "sourceTier": 3,
-      "recencyWeight": 0.494,
-      "weight": 0.37,
+      "recencyWeight": 0.492,
+      "weight": 0.369,
       "clusterCount": 1,
       "noveltyMult": 1
     },
@@ -9733,29 +9751,11 @@
       "topic": "geo_space",
       "topicLabel": "World & Space",
       "sentiment": "bullish",
-      "goldImpact": 0.148,
-      "silverImpact": 0.166,
+      "goldImpact": 0.147,
+      "silverImpact": 0.164,
       "sourceTier": 3,
-      "recencyWeight": 0.367,
-      "weight": 0.275,
-      "clusterCount": 1,
-      "noveltyMult": 1
-    },
-    {
-      "title": "Gold Price Forecast — XAU/USD ($4,053) Hot 0.3% Core CPI Lifts Fed Hike Odds — $4,360 Upside Target - TradingNEWS",
-      "source": "TradingNEWS",
-      "publishedAt": "2026-12-03T23:37:16.000Z",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOUtKREh3akZyRWNwNWxNbTU4YkRoakd6NDMwT0lDVjJUV1hPUmtpNkJmSkhfT2trMjRaV0xXUFRxZlpLX3JxRUdUTmF0V1BzeWJpWE1zVUh4VzVuTGxOWHduQUFHSU1TeE1tQ29KSF9YZi0xcmFTN195MlZmYVVwbHhib0V5am9SbHFFbTkzX1J5aU5WVEdrb1h3?oc=5",
-      "driver": "inflation",
-      "driverLabel": "Inflation",
-      "topic": "macro_debt",
-      "topicLabel": "Macro, Debt & Banks",
-      "sentiment": "bullish",
-      "goldImpact": 0.168,
-      "silverImpact": 0.168,
-      "sourceTier": 3,
-      "recencyWeight": 0.334,
-      "weight": 0.251,
+      "recencyWeight": 0.363,
+      "weight": 0.272,
       "clusterCount": 1,
       "noveltyMult": 1
     },
@@ -9778,6 +9778,24 @@
       "noveltyMult": 1
     },
     {
+      "title": "Gold Price Forecast — XAU/USD ($4,053) Hot 0.3% Core CPI Lifts Fed Hike Odds — $4,360 Upside Target - TradingNEWS",
+      "source": "TradingNEWS",
+      "publishedAt": "2026-12-03T23:37:16.000Z",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOUtKREh3akZyRWNwNWxNbTU4YkRoakd6NDMwT0lDVjJUV1hPUmtpNkJmSkhfT2trMjRaV0xXUFRxZlpLX3JxRUdUTmF0V1BzeWJpWE1zVUh4VzVuTGxOWHduQUFHSU1TeE1tQ29KSF9YZi0xcmFTN195MlZmYVVwbHhib0V5am9SbHFFbTkzX1J5aU5WVEdrb1h3?oc=5",
+      "driver": "inflation",
+      "driverLabel": "Inflation",
+      "topic": "macro_debt",
+      "topicLabel": "Macro, Debt & Banks",
+      "sentiment": "bullish",
+      "goldImpact": 0.166,
+      "silverImpact": 0.166,
+      "sourceTier": 3,
+      "recencyWeight": 0.331,
+      "weight": 0.248,
+      "clusterCount": 1,
+      "noveltyMult": 1
+    },
+    {
       "title": "Beach Weather heads into 2027 with melancholy and hazy dreams in the shape of a new single, \"Solar Flare\" - MELODIC Magazine",
       "source": "MELODIC Magazine",
       "publishedAt": "2026-12-04T22:46:15.000Z",
@@ -9787,11 +9805,11 @@
       "topic": "geo_space",
       "topicLabel": "World & Space",
       "sentiment": "bullish",
-      "goldImpact": 0.142,
-      "silverImpact": 0.159,
+      "goldImpact": 0.14,
+      "silverImpact": 0.157,
       "sourceTier": 3,
-      "recencyWeight": 0.351,
-      "weight": 0.263,
+      "recencyWeight": 0.347,
+      "weight": 0.26,
       "clusterCount": 1,
       "noveltyMult": 1
     },
@@ -9841,11 +9859,11 @@
       "topic": "asia_retail",
       "topicLabel": "India, China & Retail",
       "sentiment": "bullish",
-      "goldImpact": 0.149,
-      "silverImpact": 0.149,
+      "goldImpact": 0.147,
+      "silverImpact": 0.147,
       "sourceTier": 3,
-      "recencyWeight": 0.296,
-      "weight": 0.222,
+      "recencyWeight": 0.292,
+      "weight": 0.219,
       "clusterCount": 1,
       "noveltyMult": 1
     },
@@ -9944,24 +9962,6 @@
       "source": "Yahoo Finance",
       "publishedAt": "2026-11-03T08:00:00.000Z",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTHIyZXQxa0sxWmVucURIVlZOeXlnRVRubHA2am1hbWNVTkx1OXUyOWtfUnZ4R1hVaVZfRnZxaThJUnFNME44VHJhckFxTzBiOW93MFJHR21BQXlUU3V6bE9UMF9nZ3p4czI4a2hKQTJzbE1ucmpiYjlhb094bXNlc0paSDAyb3ROTF8yZWZvYS1HRmFX?oc=5",
-      "driver": "mining_supply",
-      "driverLabel": "Mining / Supply",
-      "topic": "tech_solar_ai",
-      "topicLabel": "Solar, AI & EV Tech",
-      "sentiment": "bullish",
-      "goldImpact": 0.056,
-      "silverImpact": 0.161,
-      "sourceTier": 2,
-      "recencyWeight": 0.2,
-      "weight": 0.2,
-      "clusterCount": 1,
-      "noveltyMult": 1
-    },
-    {
-      "title": "Is Infineon’s 800 VDC AI Data Center Breaker Role Altering The Investment Case For Infineon Technologies (XTRA:IFX)? - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "publishedAt": "2026-09-16T07:00:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPLV83cnhvbVRNRVpzVENLMDRyMV9MS0dNUTJlYVpid29KUEt2N000SHB2ZG1EdHhBcWw4dUd1cXJCbHgtVXVRRG1FdGJrcnRsU0JUa3Q0YVAwell4R2lhZmU1dmNYaXZ3WUhMc2tMcHlqVFNvTTNFYTBUWEtkU3FfbUt5U252YTYwNW9KaVh1RE9Gdw?oc=5",
       "driver": "mining_supply",
       "driverLabel": "Mining / Supply",
       "topic": "tech_solar_ai",
