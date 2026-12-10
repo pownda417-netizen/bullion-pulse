@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T05:25:45.659Z",
+  "updatedAt": "2026-12-10T07:17:22.646Z",
   "liveFetched": true,
   "oiLive": true,
   "vaultLive": true,
@@ -48,7 +48,7 @@
     "registered30dPct": -24.2,
     "paperToRegisteredRatio": 7,
     "paperToTotalRatio": 6.78,
-    "signal": 0.353,
+    "signal": 0.671,
     "jumpBoost": 0.267,
     "regime": "Physical Squeeze Stress",
     "date": "2026-12-01",
