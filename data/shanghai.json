@@ -1,25 +1,25 @@
 {
   "source": "Shanghai Gold Exchange (SGE)",
-  "updatedAt": "2026-12-14T13:56:56.897Z",
-  "usdCny": 6.6803,
+  "updatedAt": "2026-12-14T15:58:55.667Z",
+  "usdCny": 6.6833,
   "gold": {
     "contract": "Au99.99",
-    "cnyPerG": 799,
+    "cnyPerG": 793.5,
     "openCnyPerG": 794.31,
-    "pct": 0.59,
-    "usdPerOz": 3720.14,
-    "premiumUsdOz": 10.69,
-    "premiumPct": 0.29
+    "pct": -0.1,
+    "usdPerOz": 3692.88,
+    "premiumUsdOz": 25.04,
+    "premiumPct": 0.68
   },
   "silver": {
     "contract": "Ag(T+D)",
-    "cnyPerKg": 10203,
+    "cnyPerKg": 10053,
     "openCnyPerKg": 10130,
-    "pct": 0.72,
-    "usdPerOz": 47.51,
-    "exVatUsdPerOz": 42.04,
-    "spreadUsdOz": 4.28,
-    "exVatPremiumUsdOz": -1.19
+    "pct": -0.76,
+    "usdPerOz": 46.79,
+    "exVatUsdPerOz": 41.4,
+    "spreadUsdOz": 4.62,
+    "exVatPremiumUsdOz": -0.77
   },
   "benchmarks": null
 }
