@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T13:35:34.612Z",
+  "updatedAt": "2026-12-17T14:28:16.250Z",
   "liveFetched": true,
   "oiLive": true,
   "vaultLive": true,
@@ -27,7 +27,7 @@
     "jumpBoost": 0.1,
     "regime": "Balanced",
     "date": "2026-12-14",
-    "source": "Public COMEX Mirror"
+    "source": "CFTC Live OI + Public COMEX Mirror"
   },
   "silver": {
     "metal": "silver",
@@ -48,7 +48,7 @@
     "registered30dPct": -28.7,
     "paperToRegisteredRatio": 7.87,
     "paperToTotalRatio": 7.75,
-    "signal": 0.444,
+    "signal": 0.782,
     "jumpBoost": 0.325,
     "regime": "Physical Squeeze Stress",
     "date": "2026-12-14",
