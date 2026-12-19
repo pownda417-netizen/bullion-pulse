@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T03:24:25.204Z",
+  "updatedAt": "2026-12-19T04:12:59.133Z",
   "liveFetched": true,
   "oiLive": true,
   "vaultLive": true,
@@ -52,6 +52,6 @@
     "jumpBoost": 0.321,
     "regime": "Physical Squeeze Stress",
     "date": "2026-12-16",
-    "source": "Public COMEX Mirror"
+    "source": "CFTC Live OI + Public COMEX Mirror"
   }
 }
