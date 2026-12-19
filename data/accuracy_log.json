@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-19T00:00:16.884Z",
+  "updatedAt": "2026-12-19T01:01:53.677Z",
   "scorecard": {
     "live7d": {
-      "count": 34,
-      "dirHitPct": 56,
+      "count": 36,
+      "dirHitPct": 53,
       "inConePct": 94,
-      "avgErrPct": 4.1,
-      "rmsePct": 4.93,
-      "conformalRadiusPct": 5.06,
-      "signedBiasPct": -0.93
+      "avgErrPct": 4.05,
+      "rmsePct": 4.85,
+      "conformalRadiusPct": 4.91,
+      "signedBiasPct": -1.07
     },
     "live30d": {
       "count": 0,
@@ -21,12 +21,32 @@
     },
     "coneMultiplier": 0.92,
     "pendingStatus": {
-      "pending7dCount": 16,
+      "pending7dCount": 14,
       "pending30dCount": 50,
-      "next7dInDays": 1,
+      "next7dInDays": 2,
       "next30dInDays": 2
     },
     "recentGrades": [
+      {
+        "date": "2026-12-12",
+        "metal": "silver",
+        "signal": "Bullish",
+        "predictedPct": 1.56,
+        "actualPct": -2.14,
+        "absErrorPct": 3.7,
+        "directionCorrect": false,
+        "insideCone": true
+      },
+      {
+        "date": "2026-12-12",
+        "metal": "gold",
+        "signal": "Bullish",
+        "predictedPct": 0.98,
+        "actualPct": -1.97,
+        "absErrorPct": 2.95,
+        "directionCorrect": false,
+        "insideCone": true
+      },
       {
         "date": "2026-12-11",
         "metal": "silver",
@@ -64,26 +84,6 @@
         "predictedPct": 0.75,
         "actualPct": -4.39,
         "absErrorPct": 5.14,
-        "directionCorrect": false,
-        "insideCone": true
-      },
-      {
-        "date": "2026-12-09",
-        "metal": "silver",
-        "signal": "Bullish",
-        "predictedPct": 1.45,
-        "actualPct": -6.7,
-        "absErrorPct": 8.15,
-        "directionCorrect": false,
-        "insideCone": true
-      },
-      {
-        "date": "2026-12-09",
-        "metal": "gold",
-        "signal": "Bullish",
-        "predictedPct": 0.8,
-        "actualPct": -2.45,
-        "absErrorPct": 3.25,
         "directionCorrect": false,
         "insideCone": true
       }
@@ -26626,7 +26626,15 @@
           }
         ]
       },
-      "graded7d": null,
+      "graded7d": {
+        "actualSpot": 3657.75,
+        "actualPct": -1.97,
+        "directionCorrect": false,
+        "insideCone": true,
+        "signedErrorPct": -2.95,
+        "absErrorPct": 2.95,
+        "gradedAt": "2026-12-19T01:01:53.677Z"
+      },
       "graded30d": null
     },
     {
@@ -27520,7 +27528,15 @@
           }
         ]
       },
-      "graded7d": null,
+      "graded7d": {
+        "actualSpot": 42.91,
+        "actualPct": -2.14,
+        "directionCorrect": false,
+        "insideCone": true,
+        "signedErrorPct": -3.7,
+        "absErrorPct": 3.7,
+        "gradedAt": "2026-12-19T01:01:53.677Z"
+      },
       "graded30d": null
     },
     {
