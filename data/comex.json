@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-19T22:00:03.957Z",
+  "updatedAt": "2026-12-19T22:34:29.128Z",
   "liveFetched": true,
-  "oiLive": true,
+  "oiLive": false,
   "vaultLive": true,
-  "source": "Live CFTC OI · Live COMEX Vaults",
+  "source": "Cached OI · Live COMEX Vaults",
   "gold": {
     "metal": "gold",
     "contractCode": "GC",
@@ -27,7 +27,7 @@
     "jumpBoost": 0.1,
     "regime": "Balanced",
     "date": "2026-12-16",
-    "source": "CFTC Live OI + Public COMEX Mirror"
+    "source": "Public COMEX Mirror"
   },
   "silver": {
     "metal": "silver",
@@ -52,6 +52,6 @@
     "jumpBoost": 0.321,
     "regime": "Physical Squeeze Stress",
     "date": "2026-12-16",
-    "source": "CFTC Live OI + Public COMEX Mirror"
+    "source": "Public COMEX Mirror"
   }
 }
