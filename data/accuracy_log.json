@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T21:24:12.634Z",
+  "updatedAt": "2026-12-21T00:39:10.198Z",
   "scorecard": {
     "live7d": {
       "count": 38,
@@ -21,8 +21,8 @@
     },
     "coneMultiplier": 0.92,
     "pendingStatus": {
-      "pending7dCount": 14,
-      "pending30dCount": 50,
+      "pending7dCount": 16,
+      "pending30dCount": 52,
       "next7dInDays": 1,
       "next30dInDays": 1
     },
@@ -41890,6 +41890,1794 @@
             "weight": 0.09,
             "dir": "flat",
             "score": 4
+          }
+        ]
+      },
+      "graded7d": null,
+      "graded30d": null
+    },
+    {
+      "id": "2026-12-21-gold",
+      "createdAt": "2026-12-21T00:39:10.198Z",
+      "metal": "gold",
+      "spotAtForecast": 3684.78,
+      "score": 13,
+      "signal": "Neutral",
+      "horizon7d": {
+        "bear": 3492.67,
+        "base": 3696.71,
+        "bull": 3900.75,
+        "bearPct": -5.21,
+        "expectedPct": 0.32,
+        "bullPct": 5.86
+      },
+      "horizon30d": {
+        "bear": 3220.65,
+        "base": 3691.27,
+        "bull": 4097.11,
+        "bearPct": -12.6,
+        "expectedPct": 0.18,
+        "bullPct": 11.19,
+        "unit30d": 0.032,
+        "score30d": 3,
+        "probHigherPct": 51,
+        "agreementPct": 40,
+        "agreeCount": 2,
+        "hurst": 0.44,
+        "hurstLabel": "Mean-Reverting",
+        "leadLag": {
+          "score": -0.102,
+          "label": "Lead Signals Balanced",
+          "components": {
+            "minersLead": -0.49,
+            "shanghaiLead": 0.288,
+            "backwardationLead": 0,
+            "physicalPremLead": 0.01,
+            "aiDatacenterLead": 0.331,
+            "ratioLead": -0.25
+          }
+        },
+        "seasonality": {
+          "blendedPct": 2.54,
+          "unitTilt": 0.14,
+          "windowLabel": "Dec–Jan",
+          "label": "Seasonal Tailwind"
+        },
+        "historicalTwins": {
+          "count": 4,
+          "matchPct": 67,
+          "avgReturnPct": -11.64,
+          "upPct": 0,
+          "unitTilt": -0.35
+        },
+        "spectral": {
+          "available": true,
+          "samples": 251,
+          "sampleLabel": "days",
+          "spectralUnitScore": -0.019,
+          "expected7dPct": 0.26,
+          "expected30dPct": -0.82,
+          "clarityScore": 0.19,
+          "clarityLabel": "Weak / Drift-Dominated",
+          "confidence": 0.16,
+          "spectralEntropy": 0.9,
+          "peakSnr": 5.44,
+          "rSquared": 0.21,
+          "oosDirHitPct": 40,
+          "oosSamples": 10,
+          "dominantCycles": [
+            {
+              "rank": 1,
+              "period": 12.5,
+              "marketLabel": "Bi-Weekly Macro",
+              "ampPct": 0.73,
+              "powerSharePct": 41,
+              "snr": 5.44,
+              "phaseDeg": 157,
+              "phaseLabel": "Trough / Bottoming",
+              "direction": "falling",
+              "daysToPeak": 7,
+              "daysToTrough": 0.8
+            },
+            {
+              "rank": 2,
+              "period": 70.3,
+              "marketLabel": "Quarterly Roll",
+              "ampPct": 3.3,
+              "powerSharePct": 31,
+              "snr": 4.1,
+              "phaseDeg": 353,
+              "phaseLabel": "Crest / Peaking",
+              "direction": "rising",
+              "daysToPeak": 1.4,
+              "daysToTrough": 36.6
+            },
+            {
+              "rank": 3,
+              "period": 90,
+              "marketLabel": "Quarterly Roll",
+              "ampPct": 1.71,
+              "powerSharePct": 29,
+              "snr": 3.81,
+              "phaseDeg": 319,
+              "phaseLabel": "Ascending",
+              "direction": "rising",
+              "daysToPeak": 10.3,
+              "daysToTrough": 55.3
+            }
+          ],
+          "spectrum": [
+            {
+              "period": 4,
+              "powerNorm": 0.256,
+              "isPeak": false
+            },
+            {
+              "period": 4.2,
+              "powerNorm": 0.083,
+              "isPeak": false
+            },
+            {
+              "period": 4.4,
+              "powerNorm": 0.013,
+              "isPeak": false
+            },
+            {
+              "period": 4.6,
+              "powerNorm": 0.001,
+              "isPeak": false
+            },
+            {
+              "period": 4.9,
+              "powerNorm": 0.187,
+              "isPeak": false
+            },
+            {
+              "period": 5.1,
+              "powerNorm": 0.666,
+              "isPeak": false
+            },
+            {
+              "period": 5.4,
+              "powerNorm": 0.154,
+              "isPeak": false
+            },
+            {
+              "period": 5.7,
+              "powerNorm": 0.245,
+              "isPeak": false
+            },
+            {
+              "period": 5.9,
+              "powerNorm": 0.154,
+              "isPeak": false
+            },
+            {
+              "period": 6.2,
+              "powerNorm": 0.242,
+              "isPeak": false
+            },
+            {
+              "period": 6.6,
+              "powerNorm": 0.028,
+              "isPeak": false
+            },
+            {
+              "period": 6.9,
+              "powerNorm": 0.058,
+              "isPeak": false
+            },
+            {
+              "period": 7.2,
+              "powerNorm": 0.061,
+              "isPeak": false
+            },
+            {
+              "period": 7.6,
+              "powerNorm": 0.103,
+              "isPeak": false
+            },
+            {
+              "period": 8,
+              "powerNorm": 0.246,
+              "isPeak": false
+            },
+            {
+              "period": 8.4,
+              "powerNorm": 0.149,
+              "isPeak": false
+            },
+            {
+              "period": 8.8,
+              "powerNorm": 0.285,
+              "isPeak": false
+            },
+            {
+              "period": 9.3,
+              "powerNorm": 0.465,
+              "isPeak": false
+            },
+            {
+              "period": 9.7,
+              "powerNorm": 0.092,
+              "isPeak": false
+            },
+            {
+              "period": 10.2,
+              "powerNorm": 0.031,
+              "isPeak": false
+            },
+            {
+              "period": 10.7,
+              "powerNorm": 0.502,
+              "isPeak": false
+            },
+            {
+              "period": 11.3,
+              "powerNorm": 0.947,
+              "isPeak": false
+            },
+            {
+              "period": 11.9,
+              "powerNorm": 0.46,
+              "isPeak": true
+            },
+            {
+              "period": 12.5,
+              "powerNorm": 1,
+              "isPeak": true
+            },
+            {
+              "period": 13.1,
+              "powerNorm": 0.604,
+              "isPeak": true
+            },
+            {
+              "period": 13.8,
+              "powerNorm": 0.217,
+              "isPeak": false
+            },
+            {
+              "period": 14.5,
+              "powerNorm": 0.167,
+              "isPeak": false
+            },
+            {
+              "period": 15.2,
+              "powerNorm": 0.049,
+              "isPeak": false
+            },
+            {
+              "period": 16,
+              "powerNorm": 0.07,
+              "isPeak": false
+            },
+            {
+              "period": 16.8,
+              "powerNorm": 0.063,
+              "isPeak": false
+            },
+            {
+              "period": 17.6,
+              "powerNorm": 0.021,
+              "isPeak": false
+            },
+            {
+              "period": 18.5,
+              "powerNorm": 0.147,
+              "isPeak": false
+            },
+            {
+              "period": 19.4,
+              "powerNorm": 0.061,
+              "isPeak": false
+            },
+            {
+              "period": 20.4,
+              "powerNorm": 0.117,
+              "isPeak": false
+            },
+            {
+              "period": 21.5,
+              "powerNorm": 0.271,
+              "isPeak": false
+            },
+            {
+              "period": 22.6,
+              "powerNorm": 0.236,
+              "isPeak": false
+            },
+            {
+              "period": 23.7,
+              "powerNorm": 0.096,
+              "isPeak": false
+            },
+            {
+              "period": 24.9,
+              "powerNorm": 0.022,
+              "isPeak": false
+            },
+            {
+              "period": 26.2,
+              "powerNorm": 0.147,
+              "isPeak": false
+            },
+            {
+              "period": 27.5,
+              "powerNorm": 0.366,
+              "isPeak": false
+            },
+            {
+              "period": 28.9,
+              "powerNorm": 0.416,
+              "isPeak": false
+            },
+            {
+              "period": 30.3,
+              "powerNorm": 0.281,
+              "isPeak": false
+            },
+            {
+              "period": 31.9,
+              "powerNorm": 0.115,
+              "isPeak": false
+            },
+            {
+              "period": 33.5,
+              "powerNorm": 0.016,
+              "isPeak": false
+            },
+            {
+              "period": 35.2,
+              "powerNorm": 0.011,
+              "isPeak": false
+            },
+            {
+              "period": 37,
+              "powerNorm": 0.089,
+              "isPeak": false
+            },
+            {
+              "period": 38.8,
+              "powerNorm": 0.186,
+              "isPeak": false
+            },
+            {
+              "period": 40.8,
+              "powerNorm": 0.222,
+              "isPeak": false
+            },
+            {
+              "period": 42.9,
+              "powerNorm": 0.172,
+              "isPeak": false
+            },
+            {
+              "period": 45.1,
+              "powerNorm": 0.085,
+              "isPeak": false
+            },
+            {
+              "period": 47.3,
+              "powerNorm": 0.036,
+              "isPeak": false
+            },
+            {
+              "period": 49.7,
+              "powerNorm": 0.07,
+              "isPeak": false
+            },
+            {
+              "period": 52.3,
+              "powerNorm": 0.181,
+              "isPeak": false
+            },
+            {
+              "period": 54.9,
+              "powerNorm": 0.335,
+              "isPeak": false
+            },
+            {
+              "period": 57.7,
+              "powerNorm": 0.493,
+              "isPeak": false
+            },
+            {
+              "period": 60.6,
+              "powerNorm": 0.622,
+              "isPeak": false
+            },
+            {
+              "period": 63.7,
+              "powerNorm": 0.707,
+              "isPeak": false
+            },
+            {
+              "period": 66.9,
+              "powerNorm": 0.747,
+              "isPeak": true
+            },
+            {
+              "period": 70.3,
+              "powerNorm": 0.753,
+              "isPeak": true
+            },
+            {
+              "period": 73.9,
+              "powerNorm": 0.739,
+              "isPeak": true
+            },
+            {
+              "period": 77.6,
+              "powerNorm": 0.718,
+              "isPeak": false
+            },
+            {
+              "period": 81.5,
+              "powerNorm": 0.703,
+              "isPeak": false
+            },
+            {
+              "period": 85.7,
+              "powerNorm": 0.697,
+              "isPeak": true
+            },
+            {
+              "period": 90,
+              "powerNorm": 0.699,
+              "isPeak": true
+            }
+          ],
+          "historicalWave": [
+            {
+              "offset": -44,
+              "actualPct": 2.82,
+              "fitPct": -2.54
+            },
+            {
+              "offset": -43,
+              "actualPct": 2.5,
+              "fitPct": -2.72
+            },
+            {
+              "offset": -42,
+              "actualPct": 2.78,
+              "fitPct": -3.05
+            },
+            {
+              "offset": -41,
+              "actualPct": 0.7,
+              "fitPct": -3.52
+            },
+            {
+              "offset": -40,
+              "actualPct": -0.5,
+              "fitPct": -4.07
+            },
+            {
+              "offset": -39,
+              "actualPct": 0.36,
+              "fitPct": -4.62
+            },
+            {
+              "offset": -38,
+              "actualPct": 1.36,
+              "fitPct": -5.07
+            },
+            {
+              "offset": -37,
+              "actualPct": 0.89,
+              "fitPct": -5.35
+            },
+            {
+              "offset": -36,
+              "actualPct": 0.5,
+              "fitPct": -5.41
+            },
+            {
+              "offset": -35,
+              "actualPct": -2.74,
+              "fitPct": -5.27
+            },
+            {
+              "offset": -34,
+              "actualPct": -0.84,
+              "fitPct": -4.97
+            },
+            {
+              "offset": -33,
+              "actualPct": -1.48,
+              "fitPct": -4.59
+            },
+            {
+              "offset": -32,
+              "actualPct": 1.94,
+              "fitPct": -4.22
+            },
+            {
+              "offset": -31,
+              "actualPct": 3.03,
+              "fitPct": -3.94
+            },
+            {
+              "offset": -30,
+              "actualPct": 2.19,
+              "fitPct": -3.8
+            },
+            {
+              "offset": -29,
+              "actualPct": 3.26,
+              "fitPct": -3.81
+            },
+            {
+              "offset": -28,
+              "actualPct": 1.29,
+              "fitPct": -3.92
+            },
+            {
+              "offset": -27,
+              "actualPct": 0.65,
+              "fitPct": -4.07
+            },
+            {
+              "offset": -26,
+              "actualPct": -2.16,
+              "fitPct": -4.16
+            },
+            {
+              "offset": -25,
+              "actualPct": -2.04,
+              "fitPct": -4.13
+            },
+            {
+              "offset": -24,
+              "actualPct": -2.79,
+              "fitPct": -3.9
+            },
+            {
+              "offset": -23,
+              "actualPct": -2.4,
+              "fitPct": -3.46
+            },
+            {
+              "offset": -22,
+              "actualPct": -5.51,
+              "fitPct": -2.86
+            },
+            {
+              "offset": -21,
+              "actualPct": -6.93,
+              "fitPct": -2.14
+            },
+            {
+              "offset": -20,
+              "actualPct": -11.55,
+              "fitPct": -1.42
+            },
+            {
+              "offset": -19,
+              "actualPct": -7.65,
+              "fitPct": -0.77
+            },
+            {
+              "offset": -18,
+              "actualPct": -10.03,
+              "fitPct": -0.27
+            },
+            {
+              "offset": -17,
+              "actualPct": -10.66,
+              "fitPct": 0.06
+            },
+            {
+              "offset": -16,
+              "actualPct": -7.67,
+              "fitPct": 0.23
+            },
+            {
+              "offset": -15,
+              "actualPct": -6.85,
+              "fitPct": 0.3
+            },
+            {
+              "offset": -14,
+              "actualPct": -7.79,
+              "fitPct": 0.34
+            },
+            {
+              "offset": -13,
+              "actualPct": -6.27,
+              "fitPct": 0.46
+            },
+            {
+              "offset": -12,
+              "actualPct": -3.71,
+              "fitPct": 0.71
+            },
+            {
+              "offset": -11,
+              "actualPct": -3.28,
+              "fitPct": 1.13
+            },
+            {
+              "offset": -10,
+              "actualPct": -3.14,
+              "fitPct": 1.71
+            },
+            {
+              "offset": -9,
+              "actualPct": -2.71,
+              "fitPct": 2.4
+            },
+            {
+              "offset": -8,
+              "actualPct": -2.48,
+              "fitPct": 3.11
+            },
+            {
+              "offset": -7,
+              "actualPct": -3.87,
+              "fitPct": 3.74
+            },
+            {
+              "offset": -6,
+              "actualPct": -3.82,
+              "fitPct": 4.23
+            },
+            {
+              "offset": -5,
+              "actualPct": -5.17,
+              "fitPct": 4.52
+            },
+            {
+              "offset": -4,
+              "actualPct": -3.76,
+              "fitPct": 4.6
+            },
+            {
+              "offset": -3,
+              "actualPct": -6.35,
+              "fitPct": 4.52
+            },
+            {
+              "offset": -2,
+              "actualPct": -3.65,
+              "fitPct": 4.35
+            },
+            {
+              "offset": -1,
+              "actualPct": -5.08,
+              "fitPct": 4.18
+            },
+            {
+              "offset": 0,
+              "actualPct": -4.31,
+              "fitPct": 4.09
+            }
+          ],
+          "projectionWave": [
+            {
+              "step": 0,
+              "dayApprox": 0,
+              "cyclePct": 4.09,
+              "deltaCyclePct": 0,
+              "price": 3702.3
+            },
+            {
+              "step": 1,
+              "dayApprox": 1,
+              "cyclePct": 4.11,
+              "deltaCyclePct": 0.02,
+              "price": 3701.81
+            },
+            {
+              "step": 2,
+              "dayApprox": 3,
+              "cyclePct": 4.16,
+              "deltaCyclePct": 0.07,
+              "price": 3702.88
+            },
+            {
+              "step": 3,
+              "dayApprox": 4,
+              "cyclePct": 4.24,
+              "deltaCyclePct": 0.15,
+              "price": 3704.66
+            },
+            {
+              "step": 4,
+              "dayApprox": 6,
+              "cyclePct": 4.31,
+              "deltaCyclePct": 0.21,
+              "price": 3706.28
+            },
+            {
+              "step": 5,
+              "dayApprox": 7,
+              "cyclePct": 4.35,
+              "deltaCyclePct": 0.26,
+              "price": 3707
+            },
+            {
+              "step": 6,
+              "dayApprox": 9,
+              "cyclePct": 4.35,
+              "deltaCyclePct": 0.26,
+              "price": 3706.37
+            },
+            {
+              "step": 7,
+              "dayApprox": 10,
+              "cyclePct": 4.31,
+              "deltaCyclePct": 0.22,
+              "price": 3704.33
+            },
+            {
+              "step": 8,
+              "dayApprox": 11,
+              "cyclePct": 4.24,
+              "deltaCyclePct": 0.15,
+              "price": 3701.08
+            },
+            {
+              "step": 9,
+              "dayApprox": 13,
+              "cyclePct": 4.15,
+              "deltaCyclePct": 0.06,
+              "price": 3697.06
+            },
+            {
+              "step": 10,
+              "dayApprox": 14,
+              "cyclePct": 4.05,
+              "deltaCyclePct": -0.04,
+              "price": 3692.75
+            },
+            {
+              "step": 11,
+              "dayApprox": 16,
+              "cyclePct": 3.95,
+              "deltaCyclePct": -0.14,
+              "price": 3688.58
+            },
+            {
+              "step": 12,
+              "dayApprox": 17,
+              "cyclePct": 3.86,
+              "deltaCyclePct": -0.23,
+              "price": 3684.85
+            },
+            {
+              "step": 13,
+              "dayApprox": 19,
+              "cyclePct": 3.79,
+              "deltaCyclePct": -0.31,
+              "price": 3681.68
+            },
+            {
+              "step": 14,
+              "dayApprox": 20,
+              "cyclePct": 3.72,
+              "deltaCyclePct": -0.37,
+              "price": 3679
+            },
+            {
+              "step": 15,
+              "dayApprox": 21,
+              "cyclePct": 3.67,
+              "deltaCyclePct": -0.42,
+              "price": 3676.67
+            },
+            {
+              "step": 16,
+              "dayApprox": 23,
+              "cyclePct": 3.62,
+              "deltaCyclePct": -0.47,
+              "price": 3674.46
+            },
+            {
+              "step": 17,
+              "dayApprox": 24,
+              "cyclePct": 3.56,
+              "deltaCyclePct": -0.53,
+              "price": 3672.17
+            },
+            {
+              "step": 18,
+              "dayApprox": 26,
+              "cyclePct": 3.5,
+              "deltaCyclePct": -0.59,
+              "price": 3669.68
+            },
+            {
+              "step": 19,
+              "dayApprox": 27,
+              "cyclePct": 3.43,
+              "deltaCyclePct": -0.66,
+              "price": 3666.93
+            },
+            {
+              "step": 20,
+              "dayApprox": 29,
+              "cyclePct": 3.35,
+              "deltaCyclePct": -0.74,
+              "price": 3663.96
+            },
+            {
+              "step": 21,
+              "dayApprox": 30,
+              "cyclePct": 3.27,
+              "deltaCyclePct": -0.82,
+              "price": 3660.88
+            }
+          ],
+          "nextPeakStep": 5,
+          "nextTroughStep": 21,
+          "summary": "Dominant 12.5d Bi-Weekly Macro cycle is trough / bottoming (157°, next crest ~7d, trough ~0.8d) · SNR 5.4× · Weak / Drift-Dominated."
+        },
+        "milestones": [
+          {
+            "day": 7,
+            "label": "Day 7",
+            "pct": 0.26,
+            "price": 3694.36,
+            "note": "Near-term flow"
+          },
+          {
+            "day": 14,
+            "label": "Day 14",
+            "pct": 0.22,
+            "price": 3692.89,
+            "note": "Mid-month balance"
+          },
+          {
+            "day": 21,
+            "label": "Day 21",
+            "pct": 0.18,
+            "price": 3691.41,
+            "note": "Structural macro build"
+          },
+          {
+            "day": 30,
+            "label": "Day 30",
+            "pct": 0.18,
+            "price": 3691.41,
+            "note": "Seasonal Tailwind"
+          }
+        ],
+        "topDrivers30d": [
+          "Real Yields",
+          "Geopolitics"
+        ],
+        "modelVotes": [
+          {
+            "id": "macro",
+            "label": "Macro & Vaults",
+            "weight": 0.426,
+            "dir": "up",
+            "score": 19
+          },
+          {
+            "id": "leadlag",
+            "label": "Lead-Lag Alpha",
+            "weight": 0.204,
+            "dir": "down",
+            "score": -10
+          },
+          {
+            "id": "hurst",
+            "label": "Hurst & RSI",
+            "weight": 0.148,
+            "dir": "down",
+            "score": -31
+          },
+          {
+            "id": "seasonal",
+            "label": "Seasonal & Twins",
+            "weight": 0.148,
+            "dir": "flat",
+            "score": 0
+          },
+          {
+            "id": "spectral",
+            "label": "Spectral Cycles (FFT)",
+            "weight": 0.075,
+            "dir": "flat",
+            "score": -2
+          }
+        ]
+      },
+      "graded7d": null,
+      "graded30d": null
+    },
+    {
+      "id": "2026-12-21-silver",
+      "createdAt": "2026-12-21T00:39:10.198Z",
+      "metal": "silver",
+      "spotAtForecast": 43.47,
+      "score": 32,
+      "signal": "Bullish",
+      "horizon7d": {
+        "bear": 39.81,
+        "base": 44.11,
+        "bull": 48.4,
+        "bearPct": -8.42,
+        "expectedPct": 1.46,
+        "bullPct": 11.35
+      },
+      "horizon30d": {
+        "bear": 35.06,
+        "base": 44.41,
+        "bull": 53.76,
+        "bearPct": -19.35,
+        "expectedPct": 2.16,
+        "bullPct": 23.68,
+        "unit30d": 0.222,
+        "score30d": 22,
+        "probHigherPct": 57,
+        "agreementPct": 40,
+        "agreeCount": 2,
+        "hurst": 0.45,
+        "hurstLabel": "Balanced",
+        "leadLag": {
+          "score": 0.043,
+          "label": "Lead Signals Balanced",
+          "components": {
+            "minersLead": -0.424,
+            "shanghaiLead": -0.2,
+            "backwardationLead": 0,
+            "physicalPremLead": 0.227,
+            "aiDatacenterLead": 0.92,
+            "ratioLead": 0.395
+          }
+        },
+        "seasonality": {
+          "blendedPct": 2.92,
+          "unitTilt": 0.14,
+          "windowLabel": "Dec–Jan",
+          "label": "Seasonal Tailwind"
+        },
+        "historicalTwins": {
+          "count": 4,
+          "matchPct": 91,
+          "avgReturnPct": -16.58,
+          "upPct": 0,
+          "unitTilt": -0.35
+        },
+        "spectral": {
+          "available": true,
+          "samples": 251,
+          "sampleLabel": "days",
+          "spectralUnitScore": 0.051,
+          "expected7dPct": 1.28,
+          "expected30dPct": 0.77,
+          "clarityScore": 0.6,
+          "clarityLabel": "Strong Cycle Signal",
+          "confidence": 0.57,
+          "spectralEntropy": 0.84,
+          "peakSnr": 9,
+          "rSquared": 0.27,
+          "oosDirHitPct": 50,
+          "oosSamples": 10,
+          "dominantCycles": [
+            {
+              "rank": 1,
+              "period": 77.6,
+              "marketLabel": "Quarterly Roll",
+              "ampPct": 7.82,
+              "powerSharePct": 48,
+              "snr": 9,
+              "phaseDeg": 301,
+              "phaseLabel": "Ascending",
+              "direction": "rising",
+              "daysToPeak": 12.8,
+              "daysToTrough": 51.6
+            },
+            {
+              "rank": 2,
+              "period": 13.1,
+              "marketLabel": "Bi-Weekly Macro",
+              "ampPct": 1.31,
+              "powerSharePct": 36,
+              "snr": 6.79,
+              "phaseDeg": 309,
+              "phaseLabel": "Ascending",
+              "direction": "rising",
+              "daysToPeak": 1.8,
+              "daysToTrough": 8.4
+            },
+            {
+              "rank": 3,
+              "period": 8,
+              "marketLabel": "Bi-Weekly Macro",
+              "ampPct": 0.53,
+              "powerSharePct": 16,
+              "snr": 3.12,
+              "phaseDeg": 121,
+              "phaseLabel": "Descending",
+              "direction": "falling",
+              "daysToPeak": 5.3,
+              "daysToTrough": 1.3
+            }
+          ],
+          "spectrum": [
+            {
+              "period": 4,
+              "powerNorm": 0.023,
+              "isPeak": false
+            },
+            {
+              "period": 4.2,
+              "powerNorm": 0.07,
+              "isPeak": false
+            },
+            {
+              "period": 4.4,
+              "powerNorm": 0.012,
+              "isPeak": false
+            },
+            {
+              "period": 4.6,
+              "powerNorm": 0.003,
+              "isPeak": false
+            },
+            {
+              "period": 4.9,
+              "powerNorm": 0.11,
+              "isPeak": false
+            },
+            {
+              "period": 5.1,
+              "powerNorm": 0.155,
+              "isPeak": false
+            },
+            {
+              "period": 5.4,
+              "powerNorm": 0.166,
+              "isPeak": false
+            },
+            {
+              "period": 5.7,
+              "powerNorm": 0.112,
+              "isPeak": false
+            },
+            {
+              "period": 5.9,
+              "powerNorm": 0.038,
+              "isPeak": false
+            },
+            {
+              "period": 6.2,
+              "powerNorm": 0.014,
+              "isPeak": false
+            },
+            {
+              "period": 6.6,
+              "powerNorm": 0.021,
+              "isPeak": false
+            },
+            {
+              "period": 6.9,
+              "powerNorm": 0.042,
+              "isPeak": false
+            },
+            {
+              "period": 7.2,
+              "powerNorm": 0.054,
+              "isPeak": false
+            },
+            {
+              "period": 7.6,
+              "powerNorm": 0.114,
+              "isPeak": true
+            },
+            {
+              "period": 8,
+              "powerNorm": 0.347,
+              "isPeak": true
+            },
+            {
+              "period": 8.4,
+              "powerNorm": 0.216,
+              "isPeak": true
+            },
+            {
+              "period": 8.8,
+              "powerNorm": 0.256,
+              "isPeak": false
+            },
+            {
+              "period": 9.3,
+              "powerNorm": 0.081,
+              "isPeak": false
+            },
+            {
+              "period": 9.7,
+              "powerNorm": 0.066,
+              "isPeak": false
+            },
+            {
+              "period": 10.2,
+              "powerNorm": 0.061,
+              "isPeak": false
+            },
+            {
+              "period": 10.7,
+              "powerNorm": 0.244,
+              "isPeak": false
+            },
+            {
+              "period": 11.3,
+              "powerNorm": 0.667,
+              "isPeak": false
+            },
+            {
+              "period": 11.9,
+              "powerNorm": 0.35,
+              "isPeak": false
+            },
+            {
+              "period": 12.5,
+              "powerNorm": 0.742,
+              "isPeak": true
+            },
+            {
+              "period": 13.1,
+              "powerNorm": 0.755,
+              "isPeak": true
+            },
+            {
+              "period": 13.8,
+              "powerNorm": 0.303,
+              "isPeak": true
+            },
+            {
+              "period": 14.5,
+              "powerNorm": 0.141,
+              "isPeak": false
+            },
+            {
+              "period": 15.2,
+              "powerNorm": 0.044,
+              "isPeak": false
+            },
+            {
+              "period": 16,
+              "powerNorm": 0.016,
+              "isPeak": false
+            },
+            {
+              "period": 16.8,
+              "powerNorm": 0.001,
+              "isPeak": false
+            },
+            {
+              "period": 17.6,
+              "powerNorm": 0.068,
+              "isPeak": false
+            },
+            {
+              "period": 18.5,
+              "powerNorm": 0.105,
+              "isPeak": false
+            },
+            {
+              "period": 19.4,
+              "powerNorm": 0.065,
+              "isPeak": false
+            },
+            {
+              "period": 20.4,
+              "powerNorm": 0.113,
+              "isPeak": false
+            },
+            {
+              "period": 21.5,
+              "powerNorm": 0.167,
+              "isPeak": false
+            },
+            {
+              "period": 22.6,
+              "powerNorm": 0.177,
+              "isPeak": false
+            },
+            {
+              "period": 23.7,
+              "powerNorm": 0.14,
+              "isPeak": false
+            },
+            {
+              "period": 24.9,
+              "powerNorm": 0.08,
+              "isPeak": false
+            },
+            {
+              "period": 26.2,
+              "powerNorm": 0.085,
+              "isPeak": false
+            },
+            {
+              "period": 27.5,
+              "powerNorm": 0.164,
+              "isPeak": false
+            },
+            {
+              "period": 28.9,
+              "powerNorm": 0.181,
+              "isPeak": false
+            },
+            {
+              "period": 30.3,
+              "powerNorm": 0.106,
+              "isPeak": false
+            },
+            {
+              "period": 31.9,
+              "powerNorm": 0.031,
+              "isPeak": false
+            },
+            {
+              "period": 33.5,
+              "powerNorm": 0.001,
+              "isPeak": false
+            },
+            {
+              "period": 35.2,
+              "powerNorm": 0.008,
+              "isPeak": false
+            },
+            {
+              "period": 37,
+              "powerNorm": 0.025,
+              "isPeak": false
+            },
+            {
+              "period": 38.8,
+              "powerNorm": 0.03,
+              "isPeak": false
+            },
+            {
+              "period": 40.8,
+              "powerNorm": 0.017,
+              "isPeak": false
+            },
+            {
+              "period": 42.9,
+              "powerNorm": 0.002,
+              "isPeak": false
+            },
+            {
+              "period": 45.1,
+              "powerNorm": 0.004,
+              "isPeak": false
+            },
+            {
+              "period": 47.3,
+              "powerNorm": 0.029,
+              "isPeak": false
+            },
+            {
+              "period": 49.7,
+              "powerNorm": 0.078,
+              "isPeak": false
+            },
+            {
+              "period": 52.3,
+              "powerNorm": 0.149,
+              "isPeak": false
+            },
+            {
+              "period": 54.9,
+              "powerNorm": 0.242,
+              "isPeak": false
+            },
+            {
+              "period": 57.7,
+              "powerNorm": 0.358,
+              "isPeak": false
+            },
+            {
+              "period": 60.6,
+              "powerNorm": 0.492,
+              "isPeak": false
+            },
+            {
+              "period": 63.7,
+              "powerNorm": 0.635,
+              "isPeak": false
+            },
+            {
+              "period": 66.9,
+              "powerNorm": 0.771,
+              "isPeak": false
+            },
+            {
+              "period": 70.3,
+              "powerNorm": 0.885,
+              "isPeak": false
+            },
+            {
+              "period": 73.9,
+              "powerNorm": 0.964,
+              "isPeak": true
+            },
+            {
+              "period": 77.6,
+              "powerNorm": 1,
+              "isPeak": true
+            },
+            {
+              "period": 81.5,
+              "powerNorm": 0.995,
+              "isPeak": true
+            },
+            {
+              "period": 85.7,
+              "powerNorm": 0.953,
+              "isPeak": false
+            },
+            {
+              "period": 90,
+              "powerNorm": 0.883,
+              "isPeak": false
+            }
+          ],
+          "historicalWave": [
+            {
+              "offset": -44,
+              "actualPct": 5.31,
+              "fitPct": -1.88
+            },
+            {
+              "offset": -43,
+              "actualPct": 6.84,
+              "fitPct": -2.1
+            },
+            {
+              "offset": -42,
+              "actualPct": 6.6,
+              "fitPct": -2.35
+            },
+            {
+              "offset": -41,
+              "actualPct": 2.11,
+              "fitPct": -2.69
+            },
+            {
+              "offset": -40,
+              "actualPct": 0.42,
+              "fitPct": -3.06
+            },
+            {
+              "offset": -39,
+              "actualPct": 1.41,
+              "fitPct": -3.36
+            },
+            {
+              "offset": -38,
+              "actualPct": 2.01,
+              "fitPct": -3.55
+            },
+            {
+              "offset": -37,
+              "actualPct": 0.71,
+              "fitPct": -3.72
+            },
+            {
+              "offset": -36,
+              "actualPct": -1.44,
+              "fitPct": -4.07
+            },
+            {
+              "offset": -35,
+              "actualPct": -7.3,
+              "fitPct": -4.75
+            },
+            {
+              "offset": -34,
+              "actualPct": -3.79,
+              "fitPct": -5.81
+            },
+            {
+              "offset": -33,
+              "actualPct": -5.8,
+              "fitPct": -7.08
+            },
+            {
+              "offset": -32,
+              "actualPct": -0.56,
+              "fitPct": -8.23
+            },
+            {
+              "offset": -31,
+              "actualPct": -0.1,
+              "fitPct": -8.93
+            },
+            {
+              "offset": -30,
+              "actualPct": -0.67,
+              "fitPct": -8.99
+            },
+            {
+              "offset": -29,
+              "actualPct": 1.04,
+              "fitPct": -8.46
+            },
+            {
+              "offset": -28,
+              "actualPct": -1.53,
+              "fitPct": -7.62
+            },
+            {
+              "offset": -27,
+              "actualPct": 0.24,
+              "fitPct": -6.82
+            },
+            {
+              "offset": -26,
+              "actualPct": -3.26,
+              "fitPct": -6.36
+            },
+            {
+              "offset": -25,
+              "actualPct": -4.91,
+              "fitPct": -6.33
+            },
+            {
+              "offset": -24,
+              "actualPct": -9.34,
+              "fitPct": -6.61
+            },
+            {
+              "offset": -23,
+              "actualPct": -8.02,
+              "fitPct": -6.98
+            },
+            {
+              "offset": -22,
+              "actualPct": -12.73,
+              "fitPct": -7.23
+            },
+            {
+              "offset": -21,
+              "actualPct": -14.01,
+              "fitPct": -7.29
+            },
+            {
+              "offset": -20,
+              "actualPct": -21.45,
+              "fitPct": -7.21
+            },
+            {
+              "offset": -19,
+              "actualPct": -16.18,
+              "fitPct": -7.09
+            },
+            {
+              "offset": -18,
+              "actualPct": -21.62,
+              "fitPct": -6.99
+            },
+            {
+              "offset": -17,
+              "actualPct": -23.12,
+              "fitPct": -6.82
+            },
+            {
+              "offset": -16,
+              "actualPct": -15.38,
+              "fitPct": -6.42
+            },
+            {
+              "offset": -15,
+              "actualPct": -15.7,
+              "fitPct": -5.63
+            },
+            {
+              "offset": -14,
+              "actualPct": -15.73,
+              "fitPct": -4.45
+            },
+            {
+              "offset": -13,
+              "actualPct": -12.17,
+              "fitPct": -3.04
+            },
+            {
+              "offset": -12,
+              "actualPct": -8.17,
+              "fitPct": -1.73
+            },
+            {
+              "offset": -11,
+              "actualPct": -8.45,
+              "fitPct": -0.83
+            },
+            {
+              "offset": -10,
+              "actualPct": -10.52,
+              "fitPct": -0.5
+            },
+            {
+              "offset": -9,
+              "actualPct": -9.62,
+              "fitPct": -0.67
+            },
+            {
+              "offset": -8,
+              "actualPct": -8.17,
+              "fitPct": -1.04
+            },
+            {
+              "offset": -7,
+              "actualPct": -11.41,
+              "fitPct": -1.26
+            },
+            {
+              "offset": -6,
+              "actualPct": -12.56,
+              "fitPct": -1.04
+            },
+            {
+              "offset": -5,
+              "actualPct": -15.99,
+              "fitPct": -0.32
+            },
+            {
+              "offset": -4,
+              "actualPct": -12.88,
+              "fitPct": 0.76
+            },
+            {
+              "offset": -3,
+              "actualPct": -16.32,
+              "fitPct": 1.96
+            },
+            {
+              "offset": -2,
+              "actualPct": -11.48,
+              "fitPct": 3.04
+            },
+            {
+              "offset": -1,
+              "actualPct": -12.57,
+              "fitPct": 3.91
+            },
+            {
+              "offset": 0,
+              "actualPct": -10.09,
+              "fitPct": 4.63
+            }
+          ],
+          "projectionWave": [
+            {
+              "step": 0,
+              "dayApprox": 0,
+              "cyclePct": 4.63,
+              "deltaCyclePct": 0,
+              "price": 43.71
+            },
+            {
+              "step": 1,
+              "dayApprox": 1,
+              "cyclePct": 5.02,
+              "deltaCyclePct": 0.4,
+              "price": 43.85
+            },
+            {
+              "step": 2,
+              "dayApprox": 3,
+              "cyclePct": 5.4,
+              "deltaCyclePct": 0.78,
+              "price": 43.99
+            },
+            {
+              "step": 3,
+              "dayApprox": 4,
+              "cyclePct": 5.7,
+              "deltaCyclePct": 1.09,
+              "price": 44.09
+            },
+            {
+              "step": 4,
+              "dayApprox": 6,
+              "cyclePct": 5.88,
+              "deltaCyclePct": 1.26,
+              "price": 44.14
+            },
+            {
+              "step": 5,
+              "dayApprox": 7,
+              "cyclePct": 5.9,
+              "deltaCyclePct": 1.28,
+              "price": 44.13
+            },
+            {
+              "step": 6,
+              "dayApprox": 9,
+              "cyclePct": 5.82,
+              "deltaCyclePct": 1.2,
+              "price": 44.07
+            },
+            {
+              "step": 7,
+              "dayApprox": 10,
+              "cyclePct": 5.72,
+              "deltaCyclePct": 1.1,
+              "price": 44.01
+            },
+            {
+              "step": 8,
+              "dayApprox": 11,
+              "cyclePct": 5.69,
+              "deltaCyclePct": 1.07,
+              "price": 43.98
+            },
+            {
+              "step": 9,
+              "dayApprox": 13,
+              "cyclePct": 5.8,
+              "deltaCyclePct": 1.18,
+              "price": 44.01
+            },
+            {
+              "step": 10,
+              "dayApprox": 14,
+              "cyclePct": 6.02,
+              "deltaCyclePct": 1.41,
+              "price": 44.09
+            },
+            {
+              "step": 11,
+              "dayApprox": 16,
+              "cyclePct": 6.3,
+              "deltaCyclePct": 1.69,
+              "price": 44.2
+            },
+            {
+              "step": 12,
+              "dayApprox": 17,
+              "cyclePct": 6.55,
+              "deltaCyclePct": 1.94,
+              "price": 44.29
+            },
+            {
+              "step": 13,
+              "dayApprox": 19,
+              "cyclePct": 6.7,
+              "deltaCyclePct": 2.09,
+              "price": 44.35
+            },
+            {
+              "step": 14,
+              "dayApprox": 20,
+              "cyclePct": 6.72,
+              "deltaCyclePct": 2.12,
+              "price": 44.35
+            },
+            {
+              "step": 15,
+              "dayApprox": 21,
+              "cyclePct": 6.63,
+              "deltaCyclePct": 2.03,
+              "price": 44.3
+            },
+            {
+              "step": 16,
+              "dayApprox": 23,
+              "cyclePct": 6.46,
+              "deltaCyclePct": 1.86,
+              "price": 44.22
+            },
+            {
+              "step": 17,
+              "dayApprox": 24,
+              "cyclePct": 6.25,
+              "deltaCyclePct": 1.64,
+              "price": 44.12
+            },
+            {
+              "step": 18,
+              "dayApprox": 26,
+              "cyclePct": 6.03,
+              "deltaCyclePct": 1.41,
+              "price": 44.01
+            },
+            {
+              "step": 19,
+              "dayApprox": 27,
+              "cyclePct": 5.81,
+              "deltaCyclePct": 1.19,
+              "price": 43.91
+            },
+            {
+              "step": 20,
+              "dayApprox": 29,
+              "cyclePct": 5.6,
+              "deltaCyclePct": 0.98,
+              "price": 43.81
+            },
+            {
+              "step": 21,
+              "dayApprox": 30,
+              "cyclePct": 5.4,
+              "deltaCyclePct": 0.77,
+              "price": 43.72
+            }
+          ],
+          "nextPeakStep": 14,
+          "nextTroughStep": 1,
+          "summary": "Dominant 77.6d Quarterly Roll cycle is ascending (301°, next crest ~12.8d, trough ~51.6d) · SNR 9.0× · Strong Cycle Signal."
+        },
+        "milestones": [
+          {
+            "day": 7,
+            "label": "Day 7",
+            "pct": 1.6,
+            "price": 44.17,
+            "note": "Near-term flow"
+          },
+          {
+            "day": 14,
+            "label": "Day 14",
+            "pct": 1.77,
+            "price": 44.24,
+            "note": "Mid-month balance"
+          },
+          {
+            "day": 21,
+            "label": "Day 21",
+            "pct": 1.95,
+            "price": 44.32,
+            "note": "Structural macro build"
+          },
+          {
+            "day": 30,
+            "label": "Day 30",
+            "pct": 2.16,
+            "price": 44.41,
+            "note": "Seasonal Tailwind"
+          }
+        ],
+        "topDrivers30d": [
+          "Mining / Supply",
+          "Real Yields"
+        ],
+        "modelVotes": [
+          {
+            "id": "macro",
+            "label": "Macro & Vaults",
+            "weight": 0.41,
+            "dir": "up",
+            "score": 34
+          },
+          {
+            "id": "leadlag",
+            "label": "Lead-Lag Alpha",
+            "weight": 0.196,
+            "dir": "flat",
+            "score": 4
+          },
+          {
+            "id": "hurst",
+            "label": "Hurst & RSI",
+            "weight": 0.143,
+            "dir": "down",
+            "score": -53
+          },
+          {
+            "id": "seasonal",
+            "label": "Seasonal & Twins",
+            "weight": 0.143,
+            "dir": "up",
+            "score": 11
+          },
+          {
+            "id": "spectral",
+            "label": "Spectral Cycles (FFT)",
+            "weight": 0.108,
+            "dir": "flat",
+            "score": 5
           }
         ]
       },
