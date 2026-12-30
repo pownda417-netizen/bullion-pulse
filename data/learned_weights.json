@@ -1,37 +1,37 @@
 {
   "version": 2,
   "schedule": "5:10 PM ET (10m after close)",
-  "lastLearnedDay": "2026-12-28",
-  "lastUpdatedAt": "2026-12-29T03:43:36.381Z",
-  "totalCycles": 476,
+  "lastLearnedDay": "2026-12-29",
+  "lastUpdatedAt": "2026-12-30T01:53:53.457Z",
+  "totalCycles": 477,
   "activeRegime": "stress",
-  "coneMultiplier": 1.24,
-  "driftBiasGoldPct": -0.222,
-  "driftBiasSilverPct": -0.179,
-  "driftBias30dGoldPct": 0.375,
-  "driftBias30dSilverPct": 0.45,
+  "coneMultiplier": 1.21,
+  "driftBiasGoldPct": -0.35,
+  "driftBiasSilverPct": -0.35,
+  "driftBias30dGoldPct": -0.03,
+  "driftBias30dSilverPct": -0.144,
   "weights": {
     "gold": {
-      "inflation": 0.166,
-      "geopolitics": 0.1519,
-      "rates_usd": 0.1968,
-      "equities": 0.0682,
-      "mining_supply": 0.0503,
-      "central_banks": 0.0787,
-      "shanghai_sge": 0.1017,
-      "positioning_miners": 0.0862,
-      "comex_paper": 0.1002
+      "inflation": 0.1645,
+      "geopolitics": 0.1507,
+      "rates_usd": 0.1985,
+      "equities": 0.0689,
+      "mining_supply": 0.0501,
+      "central_banks": 0.0789,
+      "shanghai_sge": 0.1013,
+      "positioning_miners": 0.0866,
+      "comex_paper": 0.1005
     },
     "silver": {
-      "inflation": 0.1368,
-      "geopolitics": 0.0857,
-      "rates_usd": 0.146,
-      "equities": 0.0911,
-      "mining_supply": 0.1696,
-      "central_banks": 0.0491,
-      "shanghai_sge": 0.112,
-      "positioning_miners": 0.0936,
-      "comex_paper": 0.1161
+      "inflation": 0.1356,
+      "geopolitics": 0.0852,
+      "rates_usd": 0.1471,
+      "equities": 0.0914,
+      "mining_supply": 0.1687,
+      "central_banks": 0.0494,
+      "shanghai_sge": 0.1124,
+      "positioning_miners": 0.094,
+      "comex_paper": 0.1162
     }
   },
   "regimeWeights": {
@@ -61,87 +61,87 @@
     },
     "stress": {
       "gold": {
-        "inflation": 0.166,
-        "geopolitics": 0.1519,
-        "rates_usd": 0.1968,
-        "equities": 0.0682,
-        "mining_supply": 0.0503,
-        "central_banks": 0.0787,
-        "shanghai_sge": 0.1017,
-        "positioning_miners": 0.0862,
-        "comex_paper": 0.1002
+        "inflation": 0.1645,
+        "geopolitics": 0.1507,
+        "rates_usd": 0.1985,
+        "equities": 0.0689,
+        "mining_supply": 0.0501,
+        "central_banks": 0.0789,
+        "shanghai_sge": 0.1013,
+        "positioning_miners": 0.0866,
+        "comex_paper": 0.1005
       },
       "silver": {
-        "inflation": 0.1368,
-        "geopolitics": 0.0857,
-        "rates_usd": 0.146,
-        "equities": 0.0911,
-        "mining_supply": 0.1696,
-        "central_banks": 0.0491,
-        "shanghai_sge": 0.112,
-        "positioning_miners": 0.0936,
-        "comex_paper": 0.1161
+        "inflation": 0.1356,
+        "geopolitics": 0.0852,
+        "rates_usd": 0.1471,
+        "equities": 0.0914,
+        "mining_supply": 0.1687,
+        "central_banks": 0.0494,
+        "shanghai_sge": 0.1124,
+        "positioning_miners": 0.094,
+        "comex_paper": 0.1162
       }
     }
   },
   "weightDeltasFromBase": {
     "gold": {
-      "inflation": 0.6,
-      "geopolitics": -0.81,
-      "rates_usd": 0.68,
-      "equities": -0.18,
-      "mining_supply": 0.03,
-      "central_banks": -0.13,
-      "shanghai_sge": 0.17,
-      "positioning_miners": -0.38,
-      "comex_paper": 0.02
+      "inflation": 0.45,
+      "geopolitics": -0.93,
+      "rates_usd": 0.85,
+      "equities": -0.11,
+      "mining_supply": 0.01,
+      "central_banks": -0.11,
+      "shanghai_sge": 0.13,
+      "positioning_miners": -0.34,
+      "comex_paper": 0.05
     },
     "silver": {
-      "inflation": 0.68,
-      "geopolitics": -0.43,
-      "rates_usd": 0.6,
-      "equities": 0.11,
-      "mining_supply": -0.04,
-      "central_banks": -0.09,
-      "shanghai_sge": 0.2,
-      "positioning_miners": -0.64,
-      "comex_paper": -0.39
+      "inflation": 0.56,
+      "geopolitics": -0.48,
+      "rates_usd": 0.71,
+      "equities": 0.14,
+      "mining_supply": -0.13,
+      "central_banks": -0.06,
+      "shanghai_sge": 0.24,
+      "positioning_miners": -0.6,
+      "comex_paper": -0.38
     }
   },
   "jumpCalibration": {
-    "lambdaMult": 1.35,
-    "sigmaJMult": 1.39,
+    "lambdaMult": 1.32,
+    "sigmaJMult": 1.37,
     "observedTailBreachPct": 5,
     "targetTailBreachPct": 20
   },
   "championChallenger": {
     "status": "challenger_active",
     "evaluatedDays": 20,
-    "learnedPinballLoss": 0.6074,
-    "baselinePinballLoss": 0.6086,
-    "edgePct": 0.2,
+    "learnedPinballLoss": 0.62,
+    "baselinePinballLoss": 0.6206,
+    "edgePct": 0.1,
     "rollbackActive": false
   },
   "pendingSnapshot": {
-    "dayKey": "2026-12-28",
-    "recordedAt": "2026-12-29T03:43:37.016Z",
+    "dayKey": "2026-12-29",
+    "recordedAt": "2026-12-30T01:53:54.297Z",
     "regime": "stress",
-    "goldClose": 3607.52,
-    "silverClose": 42.32,
-    "pred1dGoldPct": 0.124,
-    "pred1dSilverPct": 0.346,
-    "pred5dGoldPct": 0.62,
-    "pred5dSilverPct": 1.73,
-    "pred20dGoldPct": 0.93,
-    "pred20dSilverPct": 2.29,
-    "halfCone1dGoldPct": 2.198,
-    "halfCone1dSilverPct": 3.851,
+    "goldClose": 3552.56,
+    "silverClose": 41.3,
+    "pred1dGoldPct": 0.09,
+    "pred1dSilverPct": 0.266,
+    "pred5dGoldPct": 0.45,
+    "pred5dSilverPct": 1.33,
+    "pred20dGoldPct": 0.86,
+    "pred20dSilverPct": 1.54,
+    "halfCone1dGoldPct": 2.18,
+    "halfCone1dSilverPct": 3.754,
     "drivers": [
       {
         "id": "inflation",
         "shortLabel": "Inflation",
-        "gold": 0.697,
-        "silver": 0.697
+        "gold": 0.709,
+        "silver": 0.709
       },
       {
         "id": "geopolitics",
@@ -152,48 +152,119 @@
       {
         "id": "rates_usd",
         "shortLabel": "Real Yields",
-        "gold": -0.533,
-        "silver": -0.527
+        "gold": -0.492,
+        "silver": -0.523
       },
       {
         "id": "equities",
         "shortLabel": "Equities",
-        "gold": -0.08,
-        "silver": -0.096
+        "gold": -0.082,
+        "silver": -0.068
       },
       {
         "id": "mining_supply",
         "shortLabel": "Mining / Supply",
-        "gold": 0.418,
-        "silver": 0.63
+        "gold": 0.295,
+        "silver": 0.613
       },
       {
         "id": "central_banks",
         "shortLabel": "Central Banks",
-        "gold": 0.029,
-        "silver": -0.24
+        "gold": 0.136,
+        "silver": -0.179
       },
       {
         "id": "shanghai_sge",
         "shortLabel": "Shanghai SGE",
-        "gold": 0.377,
-        "silver": -0.151
+        "gold": 0.354,
+        "silver": -0.007
       },
       {
         "id": "positioning_miners",
         "shortLabel": "COT / Miners",
-        "gold": 0.213,
-        "silver": 0.329
+        "gold": 0.22,
+        "silver": 0.295
       },
       {
         "id": "comex_paper",
         "shortLabel": "COMEX Paper",
-        "gold": 0.053,
-        "silver": 0.481
+        "gold": 0.033,
+        "silver": 0.275
       }
     ]
   },
   "snapshotQueue": [
+    {
+      "dayKey": "2026-12-29",
+      "recordedAt": "2026-12-30T01:53:54.297Z",
+      "regime": "stress",
+      "goldClose": 3552.56,
+      "silverClose": 41.3,
+      "pred1dGoldPct": 0.09,
+      "pred1dSilverPct": 0.266,
+      "pred5dGoldPct": 0.45,
+      "pred5dSilverPct": 1.33,
+      "pred20dGoldPct": 0.86,
+      "pred20dSilverPct": 1.54,
+      "halfCone1dGoldPct": 2.18,
+      "halfCone1dSilverPct": 3.754,
+      "drivers": [
+        {
+          "id": "inflation",
+          "shortLabel": "Inflation",
+          "gold": 0.709,
+          "silver": 0.709
+        },
+        {
+          "id": "geopolitics",
+          "shortLabel": "Geopolitics",
+          "gold": 1,
+          "silver": 1
+        },
+        {
+          "id": "rates_usd",
+          "shortLabel": "Real Yields",
+          "gold": -0.492,
+          "silver": -0.523
+        },
+        {
+          "id": "equities",
+          "shortLabel": "Equities",
+          "gold": -0.082,
+          "silver": -0.068
+        },
+        {
+          "id": "mining_supply",
+          "shortLabel": "Mining / Supply",
+          "gold": 0.295,
+          "silver": 0.613
+        },
+        {
+          "id": "central_banks",
+          "shortLabel": "Central Banks",
+          "gold": 0.136,
+          "silver": -0.179
+        },
+        {
+          "id": "shanghai_sge",
+          "shortLabel": "Shanghai SGE",
+          "gold": 0.354,
+          "silver": -0.007
+        },
+        {
+          "id": "positioning_miners",
+          "shortLabel": "COT / Miners",
+          "gold": 0.22,
+          "silver": 0.295
+        },
+        {
+          "id": "comex_paper",
+          "shortLabel": "COMEX Paper",
+          "gold": 0.033,
+          "silver": 0.275
+        }
+      ]
+    },
     {
       "dayKey": "2026-12-28",
       "recordedAt": "2026-12-29T03:43:37.016Z",
@@ -1853,80 +1924,20 @@
           "silver": -0.814
         }
       ]
-    },
-    {
-      "dayKey": "2026-11-20",
-      "recordedAt": "2026-11-20T22:10:00.000Z",
-      "regime": "stress",
-      "goldClose": 3515.4,
-      "silverClose": 41.03,
-      "pred1dGoldPct": -0.521,
-      "pred1dSilverPct": -1.634,
-      "pred20dGoldPct": -2.34,
-      "pred20dSilverPct": -7.35,
-      "halfCone1dGoldPct": 1.91,
-      "halfCone1dSilverPct": 3.3,
-      "drivers": [
-        {
-          "id": "inflation",
-          "gold": -0.474,
-          "silver": -0.75
-        },
-        {
-          "id": "geopolitics",
-          "gold": 0.4,
-          "silver": 0.209
-        },
-        {
-          "id": "rates_usd",
-          "gold": -0.349,
-          "silver": -0.302
-        },
-        {
-          "id": "equities",
-          "gold": 0.85,
-          "silver": -0.85
-        },
-        {
-          "id": "mining_supply",
-          "gold": -0.8,
-          "silver": -0.85
-        },
-        {
-          "id": "central_banks",
-          "gold": -0.75,
-          "silver": -0.61
-        },
-        {
-          "id": "shanghai_sge",
-          "gold": -0.8,
-          "silver": -0.8
-        },
-        {
-          "id": "positioning_miners",
-          "gold": -0.704,
-          "silver": -0.227
-        },
-        {
-          "id": "comex_paper",
-          "gold": -0.531,
-          "silver": -0.733
-        }
-      ]
     }
   ],
   "summary": {
-    "rollingDirHitGoldPct": 50,
-    "rollingDirHitSilverPct": 55,
+    "rollingDirHitGoldPct": 45,
+    "rollingDirHitSilverPct": 50,
     "rollingInConePct": 93,
-    "avgAbsErrGoldPct": 1.22,
-    "avgAbsErrSilverPct": 2.15,
-    "conformalDailyGoldPct": 1.47,
-    "conformalDailySilverPct": 2.72,
-    "brierScoreGold": 0.25,
-    "brierScoreSilver": 0.248,
-    "brierScoreAvg": 0.249,
-    "precisionScore": 47,
+    "avgAbsErrGoldPct": 1.3,
+    "avgAbsErrSilverPct": 2.24,
+    "conformalDailyGoldPct": 1.65,
+    "conformalDailySilverPct": 2.74,
+    "brierScoreGold": 0.252,
+    "brierScoreSilver": 0.249,
+    "brierScoreAvg": 0.251,
+    "precisionScore": 43,
     "calibrationGrade": "C",
     "streakGold": 0,
     "streakSilver": 0,
@@ -1936,17 +1947,43 @@
       "20D"
     ],
     "topBoostedDriver": {
-      "id": "inflation",
-      "label": "Inflation",
-      "avgDeltaPct": 0.64
+      "id": "rates_usd",
+      "label": "Real Yields",
+      "avgDeltaPct": 0.78
     },
     "topTrimmedDriver": {
       "id": "geopolitics",
       "label": "Geopolitics",
-      "avgDeltaPct": -0.62
+      "avgDeltaPct": -0.71
     }
   },
   "history": [
+    {
+      "date": "2026-12-29",
+      "fromDate": "2026-12-28",
+      "regime": "stress",
+      "horizonsGraded": [
+        "1D",
+        "5D",
+        "20D"
+      ],
+      "goldPredPct": 0.124,
+      "goldActualPct": -1.523,
+      "goldErrPct": -1.647,
+      "dirHitGold": false,
+      "inConeGold": true,
+      "tailBreachGold": false,
+      "brierGold": 0.2643,
+      "silverPredPct": 0.346,
+      "silverActualPct": -2.41,
+      "silverErrPct": -2.756,
+      "dirHitSilver": false,
+      "inConeSilver": true,
+      "tailBreachSilver": false,
+      "brierSilver": 0.273,
+      "learnedPinball": 0.6742,
+      "baselinePinball": 0.6776
+    },
     {
       "date": "2026-12-28",
       "fromDate": "2026-12-24",
@@ -3480,32 +3517,6 @@
       "brierSilver": 0.3681,
       "learnedPinball": 0.4172,
       "baselinePinball": 0.4169
-    },
-    {
-      "date": "2026-10-02",
-      "fromDate": "2026-10-01",
-      "regime": "stress",
-      "horizonsGraded": [
-        "1D",
-        "5D",
-        "20D"
-      ],
-      "goldPredPct": -0.532,
-      "goldActualPct": -0.952,
-      "goldErrPct": -0.42,
-      "dirHitGold": true,
-      "inConeGold": true,
-      "tailBreachGold": false,
-      "brierGold": 0.1738,
-      "silverPredPct": -1.16,
-      "silverActualPct": -1.224,
-      "silverErrPct": -0.064,
-      "dirHitSilver": true,
-      "inConeSilver": true,
-      "tailBreachSilver": false,
-      "brierSilver": 0.1499,
-      "learnedPinball": 0.191,
-      "baselinePinball": 0.1916
     }
   ],
   "walkForwardBacktest": {
